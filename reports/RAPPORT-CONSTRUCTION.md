@@ -17,13 +17,13 @@ Frais de dépose, de prise en charge et de parking sans réservation (turn-up) d
 ## Volumes (check-volumes-pages, KP 2026-12-06)
 803 219 recherches/mois sur 11 requêtes ciblées (`reports/volumes-pages.tsv`) : manchester airport parking et luton airport parking (100 k-1 M), stansted parking, stansted drop off charge, east midlands, liverpool, airport parking (10 k-100 k), cheap airport parking, airport drop off charges, manchester / luton drop off charge (1 k-10 k).
 
-## Contrôles (commit 33c54e6)
+## Contrôles (commit d7b6bb1, version finale testée)
 - `npm run check:statique` : 0 défaut (199 tests, snippets 24/24, seo, unique 0 paire, trame, liens, sources 59 vivantes, simulateurs 22/22, portefeuille, cookies, droits, check-regles 0 KO, motcle 0/22, charte, reste-autre-site).
 - `npm run check:navigateur` (sous verrou) : layout, url-propre, premier écran, nombres, contraste, saisie, rendu à 0.
 - check-regles : plus proche 19 % ; jumeau US ramené sous 30 % (32 % avant), contrôlé des deux côtés.
 
 ## Testeurs naïfs
-Tour 1 (5060b83) : 8/8/8, 8/8/8, 8/7/6. Tour 2 (5084197) : 8/9/8, 9/9/7, 8/8/7. Tour 3 (dernier passage) sur la version finale : voir `test-naif-2026-12-06-tour03`.
+Tour 1 (5060b83) : 8/8/8, 8/8/8, 8/7/6. Tour 2 (5084197) : 8/9/8, 9/9/7, 8/8/7. Tour 3, dernier passage (d7b6bb1, version finale) : 8/9/9, 8/9/8, 8/8/8 ; moyennes 8 / 8,7 / 8,3 ; `check-test-naif.py` : 0 défaut.
 
 ## Domaines
 Voir `DOMAINES.md` : ukairportdropoff.co.uk (préféré), dropoffcharges.co.uk, dropofffees.co.uk — libres, rien acheté.
