@@ -31,7 +31,7 @@ ${tableParkings(h, 'lpl')}
 <h2>The 2-hour rule at Drop Off 2</h2>
 <p>The free 20 minutes work once. A driver who drops a passenger off, leaves, and comes back an hour later to collect someone else pays from the first minute of the second visit, at least £8. If you are doing both runs the same afternoon, plan to use the Express car park for one of them.</p>
 <h2>Why the main site is not the source</h2>
-<p>liverpoolairport.com refused to be read on the day of our visit. The figures here come from the airport's own help centre, written by its staff, and each one was checked again on that page. The airport's payment method and penalty for the Express car park are not stated there, so they are shown as not published.</p>
+<p>These prices come from the airport's own help centre, written by its staff, and each one was checked on that page on ${lu(h)} (the airport's main website could not be opened by our reader that day). The airport's payment method and penalty for the Express car park are not stated there, so they are shown as not published.</p>
 <p>Nearby: ${h.a('manchester-airport-parking-drop-off', 'Manchester Airport drop-off')}.</p>`,
   },
 });

@@ -64,9 +64,9 @@ export default function Calculateur({ id, mode, aeroport: a0, quoi: q0, minutes:
   const h = Math.min(Math.max(Math.round(heures) || 0, 0), 23);
   const hh = j === 0 && h === 0 ? 1 : h;
   const sejour = M.minutesDe(j, hh);
-  const pied = <Note>Charges published by each airport on its own website, read on {lu}; drive-up prices, not online booking.{methodHref && <> <a href={methodHref} className="underline">How we calculate</a>.</>}</Note>;
+  const pied = <Note>Charges published by each airport on its own website, read on {lu}; prices paid on the day, without booking ahead.{methodHref && <> <a href={methodHref} className="underline">How we calculate</a>.</>}</Note>;
   const selectA = <SelectField id={`${id}-a`} label="Airport" value={a} onChange={(v) => { setA(v); t('a'); }} options={OPTIONS} />;
-  const champMinutes = <NumberField id={`${id}-m`} label="Minutes from entering the drop-off zone to leaving it" value={minutes} onChange={(v) => { setMinutes(v); t('m'); }} min={1} max={120} unit="min" help="The clock starts at the entrance barrier or camera. Unloading bags usually takes 5 to 10 minutes." />;
+  const champMinutes = <NumberField id={`${id}-m`} label="Minutes from entering the drop-off zone to leaving it" value={minutes} onChange={(v) => { setMinutes(v); t('m'); }} min={1} max={120} unit="min" help="The clock starts as you enter the zone (at the barrier, or when a camera reads your number plate). Unloading bags usually takes 5 to 10 minutes." />;
   const champsDuree = <>
     <NumberField id={`${id}-d`} label="Days parked" value={jours} onChange={(v) => { setJours(v); t('d'); }} min={0} max={P.joursMax} unit="days" help="Full 24-hour periods: Friday 6 a.m. to Monday 6 a.m. is 3 days." />
     <NumberField id={`${id}-h`} label="Extra hours" value={heures} onChange={(v) => { setHeures(v); t('h'); }} min={0} max={23} unit="hours" help="Hours on top of the days; 0 days and 3 hours for a short visit." />
@@ -175,6 +175,7 @@ export default function Calculateur({ id, mode, aeroport: a0, quoi: q0, minutes:
   const result = (<>
     <Head label={`Dropping off at ${ap.nom} for ${pl(mi, 'minute')}`} value={r.statut === 'no forecourt access' ? 'No kerbside drop-off' : prixOu(c.prix)} sub={c.depasse ? `Longer than the ${r.max_minutes} minutes allowed at the drop-off zone.` : r.ou || undefined} rappel={prixOu(c.prix)} />
     {!c.depasse && <Palier r={r} m={mi} />}
+    {g.economie != null && g.economie > 0 && <Note>The free drop-off saves <strong>{gbp(g.economie)}</strong> on this stop, against the extra time to reach the terminal.</Note>}
     <Rows rows={[['How to pay', r.payer], ['If you do not pay', r.amende], ['Free drop-off', g.libre ? libreTexte(a, mi) : ap.gratuit.statut === 'none' ? 'none published' : 'not published']]} />
     {pied}
   </>);
@@ -185,15 +186,20 @@ export default function Calculateur({ id, mode, aeroport: a0, quoi: q0, minutes:
 /** Warning before the next price step: what one more minute costs. */
 function Palier({ r, m }: { r: M.Regle; m: number }) {
   const p = M.palierSuivant(r, m);
-  if (!p || p.a - m > 60) return null;
-  return <Note><strong>Careful:</strong> {p.prix === null ? `from minute ${p.a} you are over the ${r.max_minutes}-minute limit.` : `at ${pl(p.a, 'minute')} this becomes ${gbp(p.prix)}${p.a > 1 ? `; leave within ${pl(p.a - 1, 'minute')}` : ''}.`}</Note>;
+  const ici = M.coutRegle(r, m).prix;
+  let avant: { a: number; prix: number } | null = null;
+  for (let x = Math.floor(m) - 1; x >= 1 && ici !== null; x--) { const c = M.coutRegle(r, x).prix; if (c !== null && c < ici) { avant = { a: x, prix: c }; break; } }
+  if (!p || p.a - m > 60) return avant ? <Note><strong>Note:</strong> within {pl(avant.a, 'minute')} it would cost {gbp(avant.prix)}, {gbp(ici! - avant.prix)} less.</Note> : null;
+  return <Note><strong>Careful:</strong> {avant && `within ${pl(avant.a, 'minute')} it would cost ${gbp(avant.prix)}, ${gbp(ici! - avant.prix)} less. `}{p.prix === null ? `from minute ${p.a} you are over the ${r.max_minutes}-minute limit.` : `at ${pl(p.a, 'minute')} this becomes ${gbp(p.prix)}${p.a > 1 ? `; leave within ${pl(p.a - 1, 'minute')}` : ''}.`}</Note>;
 }
 /** The free option in words, priced for this stop when it runs past the free time. */
 function libreTexte(a: string, m: number) {
   const g = M.aeroport(a).gratuit;
   let t = g.ou.replace(/\s*\(postcode ([^)]+)\)/, ' (sat-nav $1)');
-  if (g.minutes_gratuites && !/free/i.test(t)) t += `, free for ${g.minutes_gratuites} minutes`;
-  if (g.navette && !/^none/.test(g.navette)) t += `; ${g.navette}`;
+  const bus = g.navette && !/^none/.test(g.navette);
+  if (bus) t = t.replace(/,? then (a )?free shuttle.*$/i, '');
+  if (g.minutes_gratuites && !/free (for|up to)|minutes free/i.test(t)) t += `, free for ${g.minutes_gratuites >= 60 && g.minutes_gratuites % 60 === 0 ? pl(g.minutes_gratuites / 60, 'hour') : pl(g.minutes_gratuites, 'minute')}`;
+  if (bus) t += `; ${g.navette!.replace(/,? one-way car park to terminal/i, '')}`;
   if (g.minutes_gratuites && m > g.minutes_gratuites) { const c = M.coutGratuit(a, m); t += c != null ? `. For ${pl(m, 'minute')} there it costs ${gbp(c)}` : `. Your ${pl(m, 'minute')} are over the free time`; }
   return t;
 }
@@ -208,7 +214,7 @@ function Liste({ titre, rows }: { titre: string; rows: Array<[string, string]> }
   return (
     <div className="mt-6 w-full">
       <p className="text-sm font-semibold text-navy-900">{titre}</p>
-      <div className="lg:grid lg:grid-cols-2 lg:gap-x-8">{rows.length > 6 ? [rows.slice(0, m), rows.slice(m)].map((r, i) => <div key={i} className={`w-full ${i ? '-mt-4 lg:mt-0' : ''}`}><Rows rows={r} /></div>) : <Rows rows={rows} />}</div>
+      <div className="lg:grid lg:grid-cols-2 lg:gap-x-8">{rows.length > 6 ? [rows.slice(0, m), rows.slice(m)].map((r, i) => <div key={i} className={`overflow-x-auto w-full ${i ? '-mt-4 lg:mt-0' : ''}`}><Rows rows={r} /></div>) : <div className="overflow-x-auto w-full"><Rows rows={rows} /></div>}</div>
     </div>
   );
 }

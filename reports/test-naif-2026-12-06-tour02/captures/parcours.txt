@@ -1,0 +1,18 @@
+01 / → /en/
+02 menu ☰ ouvert (rubriques dépliées)
+01 même page, replis ouverts (« 01-accueil-replis-… »)
+03 /en/airport-drop-off-charges/
+03 même page, replis ouverts (« 03-en-airport-drop-off-charges-replis-… »)
+04 /en/free-airport-drop-off/
+04 même page, replis ouverts (« 04-en-free-airport-drop-off-replis-… »)
+05 /en/airport-parking/
+05 même page, replis ouverts (« 05-en-airport-parking-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+06 /en/manchester-airport-parking/ → /en/manchester-airport-parking/?a=man&q=depose&m=8 (gestes : taper=#outil-manchester-airport-parking-drop-off-m=8)
+06 même page, replis ouverts (« 06-en-manchester-airport-parking-8-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+07 /en/stansted-parking/ → /en/stansted-parking/?a=stn&q=depose&m=18 (gestes : taper=#outil-stansted-parking-drop-off-m=18)
+07 même page, replis ouverts (« 07-en-stansted-parking-18-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+08 /en/liverpool-airport-parking/ → /en/liverpool-airport-parking/?a=lpl&q=prise&w=40 (gestes : taper=#outil-liverpool-airport-parking-drop-off-w=40)
+08 même page, replis ouverts (« 08-en-liverpool-airport-parking-40-replis-… »)

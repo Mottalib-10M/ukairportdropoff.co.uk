@@ -4,9 +4,9 @@ import type { Group } from '../lib/guide-types';
 export interface NavLink { href: string; label: string } export interface NavCategory { label: string; links: NavLink[]; sub?: string }
 const CORE: Record<string, string> = { home: 'UK airport drop-off charges', method: 'Method and sources', about: 'About', widget: 'Embed the calculator', contact: 'Contact', editorial: 'Editorial policy', privacy: 'Privacy', terms: 'Legal notice', cookies: 'Cookies' };
 /** Menu labels: one or two words (§10.3), each section with a short line saying what is in it. */
-const GROUP_LABEL: Record<Group, string> = { london: 'London', england: 'England', nations: 'Scotland, Wales, NI', guides: 'Guides' };
+const GROUP_LABEL: Record<Group, string> = { london: 'London', england: 'England', nations: 'Scotland, Wales, islands', guides: 'Guides' };
 const GROUP_SUB: Record<Group, string> = { london: 'Stansted, Luton, Southend', england: 'Manchester, Liverpool, East Midlands, Southampton, Exeter, Norwich', nations: 'Aberdeen, Prestwick, Inverness, Cardiff, Jersey, Guernsey, Isle of Man', guides: 'Drop-off table, free drop-off, price rises' };
-const GROUP_LONG: Record<Group, string> = { london: 'London airports', england: 'Airports in England', nations: 'Scotland, Wales, Northern Ireland and the islands', guides: 'Guides and price history' };
+const GROUP_LONG: Record<Group, string> = { london: 'London airports', england: 'Airports in England', nations: 'Scotland, Wales and the islands', guides: 'Guides and price history' };
 export const label = (id: string, _lang: Locale = 'en') => CORE[id] ?? pageById(id)?.en.nav ?? id;
 const link = (id: string, lang: Locale): NavLink => ({ href: route(id, lang), label: label(id, lang) });
 /** Short menu only: pages a first-time visitor rarely needs stay in the footer. */
