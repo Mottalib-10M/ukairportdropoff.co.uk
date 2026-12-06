@@ -1,0 +1,11 @@
+1/3 check:statique : déjà vert sur ce code (33c54e6), sauté (--sans-statique)
+2/3 check:navigateur (sous verrou) → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/ukairportdropoff.co.uk/reports/logs/ukairportdropoff.co.uk-navigateur-2026-12-06T14-59-01.log
+port libre : 51082
+3/3 captures → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/ukairportdropoff.co.uk/reports/logs/ukairportdropoff.co.uk-captures-2026-12-06T14-59-01.log
+captures : / → /en/, déjà capturée : ignorée
+découpe : pages coupées au plafond : 01-accueil-replis, 03-en-airport-drop-off-charges-replis, 04-en-free-airport-drop-off-replis, 05-en-airport-parking-replis, 06-en-manchester-airport-parking-8-replis, 07-en-stansted-parking-18-replis, 08-en-liverpool-airport-parking-40-replis
+découpe : 75 image(s), 0 vide(s) retirée(s)
+découpe : 3 lot(s) de testeur écrits (lot-testeur-K.txt : son cas + accueil + menu + 3 page(s), le reste en référence)
+captures : 18 écran(s) de départ dans /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/ukairportdropoff.co.uk/reports/test-naif-2026-12-06-tour03/captures · en-GB Europe/London · erreurs JS : 0
+Consignes : D=$(mktemp -d) ; $D/consigne-ukairportdropoff.co.uk-testeur-K.txt ; python3 /Users/mottalib/Documents/GitHub/_trame/test-naif/check-consigne.py $D/consigne-ukairportdropoff.co.uk-testeur-K.txt --site=ukairportdropoff.co.uk
+rc=0

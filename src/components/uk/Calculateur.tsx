@@ -190,7 +190,7 @@ function Palier({ r, m }: { r: M.Regle; m: number }) {
   let avant: { a: number; prix: number } | null = null;
   for (let x = Math.floor(m) - 1; x >= 1 && ici !== null; x--) { const c = M.coutRegle(r, x).prix; if (c !== null && c < ici) { avant = { a: x, prix: c }; break; } }
   if (!p || p.a - m > 60) return avant ? <Note><strong>Note:</strong> within {pl(avant.a, 'minute')} it would cost {gbp(avant.prix)}, {gbp(ici! - avant.prix)} less.</Note> : null;
-  return <Note><strong>Careful:</strong> {avant && `within ${pl(avant.a, 'minute')} it would cost ${gbp(avant.prix)}, ${gbp(ici! - avant.prix)} less. `}{p.prix === null ? `from minute ${p.a} you are over the ${r.max_minutes}-minute limit.` : `at ${pl(p.a, 'minute')} this becomes ${gbp(p.prix)}${p.a > 1 ? `; leave within ${pl(p.a - 1, 'minute')}` : ''}.`}</Note>;
+  return <Note><strong>Careful:</strong> {avant && `within ${pl(avant.a, 'minute')} it would cost ${gbp(avant.prix)}, ${gbp(ici! - avant.prix)} less. `}{p.prix === null ? `${avant ? 'From' : 'from'} minute ${p.a} you are over the ${r.max_minutes}-minute limit.` : `${avant ? 'At' : 'at'} ${pl(p.a, 'minute')} this becomes ${gbp(p.prix)}${p.a > 1 ? `; leave within ${pl(p.a - 1, 'minute')}` : ''}.`}</Note>;
 }
 /** The free option in words, priced for this stop when it runs past the free time. */
 function libreTexte(a: string, m: number) {

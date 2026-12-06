@@ -7,57 +7,57 @@ check-code : 0 défaut (barre en bas, formateurs, tests sur dist/)
 > ukairportdropoff.co.uk@0.1.0 build
 > astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
 
-14:58:20 [types] Generated 58ms
-14:58:20 [build] output: "static"
-14:58:20 [build] mode: "static"
-14:58:20 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/ukairportdropoff.co.uk/dist/
-14:58:20 [build] Collecting build info...
-14:58:20 [build] ✓ Completed in 90ms.
-14:58:20 [build] Building static entrypoints...
-14:58:22 [vite] ✓ built in 1.62s
-14:58:23 [vite] ✓ built in 535ms
-14:58:23 [build] Rearranging server assets...
+15:03:41 [types] Generated 45ms
+15:03:41 [build] output: "static"
+15:03:41 [build] mode: "static"
+15:03:41 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/ukairportdropoff.co.uk/dist/
+15:03:41 [build] Collecting build info...
+15:03:41 [build] ✓ Completed in 63ms.
+15:03:41 [build] Building static entrypoints...
+15:03:42 [vite] ✓ built in 1.55s
+15:03:43 [vite] ✓ built in 735ms
+15:03:43 [build] Rearranging server assets...
 
  generating static routes 
-14:58:23   ├─ /404.html (+11ms) 
-14:58:23   ├─ /embed/airport-drop-off-calculator/index.html (+16ms) 
-14:58:23   ├─ /en/about/index.html (+7ms) 
-14:58:23   ├─ /en/contact/index.html (+6ms) 
-14:58:23   ├─ /en/cookies/index.html (+7ms) 
-14:58:23   ├─ /en/editorial-policy/index.html (+4ms) 
-14:58:23   ├─ /en/legal-notice/index.html (+4ms) 
-14:58:23   ├─ /en/method/index.html (+10ms) 
-14:58:23   ├─ /en/privacy/index.html (+5ms) 
-14:58:23   ├─ /en/widget/index.html (+5ms) 
-14:58:23   ├─ /en/index.html (+14ms) 
-14:58:23   ├─ /en/aberdeen-airport-drop-off/index.html (+7ms) 
-14:58:23   ├─ /en/manchester-airport-parking/index.html (+6ms) 
-14:58:23   ├─ /en/stansted-parking/index.html (+7ms) 
-14:58:23   ├─ /en/liverpool-airport-parking/index.html (+4ms) 
-14:58:23   ├─ /en/luton-airport-parking/index.html (+4ms) 
-14:58:23   ├─ /en/prestwick-airport-drop-off/index.html (+9ms) 
-14:58:23   ├─ /en/east-midlands-airport-parking/index.html (+5ms) 
-14:58:23   ├─ /en/inverness-airport-drop-off/index.html (+4ms) 
-14:58:23   ├─ /en/southend-airport-drop-off/index.html (+4ms) 
-14:58:23   ├─ /en/cardiff-airport-drop-off/index.html (+3ms) 
-14:58:23   ├─ /en/southampton-airport-drop-off/index.html (+4ms) 
-14:58:23   ├─ /en/exeter-airport-drop-off/index.html (+4ms) 
-14:58:23   ├─ /en/jersey-airport-parking/index.html (+3ms) 
-14:58:23   ├─ /en/guernsey-airport-parking/index.html (+3ms) 
-14:58:23   ├─ /en/norwich-airport-drop-off/index.html (+5ms) 
-14:58:23   ├─ /en/isle-of-man-airport-parking/index.html (+4ms) 
-14:58:23   ├─ /en/airport-drop-off-charges/index.html (+4ms) 
-14:58:23   ├─ /en/free-airport-drop-off/index.html (+3ms) 
-14:58:23   ├─ /en/airport-parking/index.html (+3ms) 
-14:58:23   ├─ /en/cheap-airport-parking/index.html (+5ms) 
-14:58:23   ├─ /en/airport-drop-off-charge-increases/index.html (+4ms) 
-14:58:23   ├─ /index.html (+5ms) 
-14:58:23 ✓ Completed in 233ms.
+15:03:43   ├─ /404.html (+14ms) 
+15:03:43   ├─ /embed/airport-drop-off-calculator/index.html (+19ms) 
+15:03:43   ├─ /en/about/index.html (+13ms) 
+15:03:43   ├─ /en/contact/index.html (+8ms) 
+15:03:43   ├─ /en/cookies/index.html (+6ms) 
+15:03:43   ├─ /en/editorial-policy/index.html (+5ms) 
+15:03:43   ├─ /en/legal-notice/index.html (+7ms) 
+15:03:43   ├─ /en/method/index.html (+16ms) 
+15:03:43   ├─ /en/privacy/index.html (+9ms) 
+15:03:43   ├─ /en/widget/index.html (+7ms) 
+15:03:43   ├─ /en/index.html (+18ms) 
+15:03:43   ├─ /en/aberdeen-airport-drop-off/index.html (+8ms) 
+15:03:43   ├─ /en/manchester-airport-parking/index.html (+7ms) 
+15:03:43   ├─ /en/stansted-parking/index.html (+13ms) 
+15:03:43   ├─ /en/liverpool-airport-parking/index.html (+7ms) 
+15:03:43   ├─ /en/luton-airport-parking/index.html (+7ms) 
+15:03:43   ├─ /en/prestwick-airport-drop-off/index.html (+11ms) 
+15:03:43   ├─ /en/east-midlands-airport-parking/index.html (+6ms) 
+15:03:43   ├─ /en/inverness-airport-drop-off/index.html (+5ms) 
+15:03:43   ├─ /en/southend-airport-drop-off/index.html (+5ms) 
+15:03:43   ├─ /en/cardiff-airport-drop-off/index.html (+5ms) 
+15:03:43   ├─ /en/southampton-airport-drop-off/index.html (+5ms) 
+15:03:43   ├─ /en/exeter-airport-drop-off/index.html (+6ms) 
+15:03:43   ├─ /en/jersey-airport-parking/index.html (+7ms) 
+15:03:43   ├─ /en/guernsey-airport-parking/index.html (+8ms) 
+15:03:43   ├─ /en/norwich-airport-drop-off/index.html (+7ms) 
+15:03:43   ├─ /en/isle-of-man-airport-parking/index.html (+5ms) 
+15:03:43   ├─ /en/airport-drop-off-charges/index.html (+7ms) 
+15:03:43   ├─ /en/free-airport-drop-off/index.html (+6ms) 
+15:03:43   ├─ /en/airport-parking/index.html (+5ms) 
+15:03:43   ├─ /en/cheap-airport-parking/index.html (+5ms) 
+15:03:43   ├─ /en/airport-drop-off-charge-increases/index.html (+8ms) 
+15:03:43   ├─ /index.html (+10ms) 
+15:03:43 ✓ Completed in 340ms.
 
-14:58:23 [build] ✓ Completed in 2.47s.
-14:58:23 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
-14:58:23 [build] 33 page(s) built in 2.59s
-14:58:23 [build] Complete!
+15:03:43 [build] ✓ Completed in 2.70s.
+15:03:43 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+15:03:43 [build] 33 page(s) built in 2.80s
+15:03:43 [build] Complete!
 typo-nbsp: 10 espace(s) rendue(s) insécable(s) dans 23 page(s)
 typo-nbsp: 189 tiret(s) cadratin remplacé(s) par une virgule
 check-snippets : 24 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes
@@ -67,8 +67,8 @@ check-snippets : 24 pages indexables, titres 50-60, descriptions 150-160, ordre 
 
  Test Files  14 passed (14)
       Tests  199 passed (199)
-   Start at  14:58:29
-   Duration  1.38s (transform 2.59s, setup 0ms, import 4.47s, tests 1.79s, environment 4ms)
+   Start at  15:03:50
+   Duration  2.13s (transform 4.14s, setup 0ms, import 6.88s, tests 2.46s, environment 2ms)
 
 typo-nbsp: 0 espace(s) à corriger dans 0 page(s)
 typo-nbsp: 0 décimale(s) avec un point dans une langue à virgule
@@ -117,4 +117,4 @@ check-regles : 349 accueils comparés, 0 règle(s) KO ou à revoir
 check-motcle : 0/22 page(s) où le terme-clé du titre manque {}
 check-charte : 40 fichier(s), 24 couleur(s) de la charte, 0 couple(s) fond / texte trop pâle(s)
 check-reste-autre-site : 9 page(s) de service et légales, 7 fichier(s) du gabarit, 0 reste(s) d’un autre site
-relever-statique : check:statique vert relevé pour 5084197 (reports/logs/.statique-ok)
+relever-statique : check:statique vert relevé pour 33c54e6 (reports/logs/.statique-ok)
