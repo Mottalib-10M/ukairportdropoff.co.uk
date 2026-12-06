@@ -31,34 +31,35 @@ export const HOME: Home = {
       const d = a.dropoff, g = a.gratuit;
       const quoi = d.statut === 'free' ? 'free drop-off outside the terminal' : d.statut === 'not published' ? 'no published drop-off price' : `${kerb(h, a.id, 10)} for a 10-minute drop-off`;
       const libre = g.statut === 'free' ? `free option: ${g.ou.charAt(0).toLowerCase()}${g.ou.slice(1)}` : g.statut === 'none' ? 'no free option' : 'free option not stated';
-      return `<li>${h.a(PAGE_AEROPORT[a.id], a.nom)}: ${quoi}; ${libre}.</li>`;
-    }).join('');
+      return { n: ['Jersey', 'Guernsey', 'Isle of Man'].includes(a.nation) ? 'Crown Dependencies' : a.nation, li: `<li>${h.a(PAGE_AEROPORT[a.id], a.nom)}: ${quoi}; ${libre}.</li>` };
+    });
+    const nations = [...new Set(parties.map((x) => x.n))].map((n) => `<h3>${n}</h3><ol>${parties.filter((x) => x.n === n).map((x) => x.li).join('')}</ol>`).join('\n');
     return `<h2>Airport drop-off charges at a glance</h2>
 <p>The table ranks every airport we could read by the price of a ${e.minutes}-minute stop, the time it usually takes to unload two suitcases and say goodbye. A few minutes more can change the order: some airports charge per minute after the first block, others jump straight to a much higher band.</p>
 ${tableDeposes(h, e.minutes)}
 <h2>Three ways UK airports charge at the kerb</h2>
 <p>The charges look alike in the news, but the rules behind them differ, and that is what decides your bill.</p>
-<ul><li><strong>A fixed block, then per minute.</strong> Luton charges ${kerb(h, 'ltn', 12)} for the first 12 minutes and £1 for every minute after, up to a 30-minute limit. East Midlands works the same way with a 10-minute block. Running late by five minutes costs five pounds, not a new block.</li>
+<ol><li><strong>A fixed block, then per minute.</strong> Luton charges ${kerb(h, 'ltn', 12)} for the first 12 minutes and £1 for every minute after, up to a 30-minute limit. East Midlands works the same way with a 10-minute block. Running late by five minutes costs five pounds, not a new block.</li>
 <li><strong>A short block, then a jump.</strong> Stansted charges ${kerb(h, 'stn', 15)} for up to 15 minutes and ${kerb(h, 'stn', 16)} from the 16th minute. Manchester charges ${kerb(h, 'man', 5)} for 5 minutes, ${kerb(h, 'man', 10)} for 10, then ${kerb(h, 'man', 11)} as soon as you pass 10 minutes. Here the clock matters more than anywhere else.</li>
-<li><strong>A car park tariff.</strong> At Southampton, Exeter, Norwich, Liverpool, Glasgow Prestwick and Inverness, the drop-off happens in a short stay car park with a barrier, so you take a ticket and pay by card on the way out. Prestwick's first hour costs ${kerb(h, 'pik', 60)}, the cheapest paid drop-off on this site for a long goodbye.</li></ul>
+<li><strong>A car park tariff.</strong> At Southampton, Exeter, Norwich, Liverpool, Glasgow Prestwick and Inverness, the drop-off happens in a short stay car park with a barrier, so you take a ticket and pay by card on the way out. Prestwick's first hour costs ${kerb(h, 'pik', 60)}, the cheapest paid drop-off on this site for a long goodbye.</li></ol>
 <h2>Free drop-off: where it is and what it costs you in time</h2>
 <p>Most airports that charge at the terminal also offer a free alternative, usually a stay of up to an hour in a car park further out, linked to the terminal by a free bus. It is free in money, not in time: count the drive round to the car park, the wait for the bus and the ride. At Luton the bus runs every 20 minutes and takes about 10; at Manchester the JetParks 1 bus takes about 6 minutes; at Stansted about 7. At East Midlands the shuttle to Long Stay 2 is suspended until spring 2027, so the free drop-off means a 15 to 20 minute walk with your bags. Our ${h.a('free-airport-drop-off', 'free drop-off guide')} compares the two airport by airport.</p>
 <h2>Every airport on this site</h2>
-<ul>${parties}</ul>
+${nations}
 <h2>Picking someone up</h2>
 <p>Picking up is where people pay most without noticing, because nobody controls when the plane lands or how long the bags take. A 15-minute pick-up limit, as at Manchester's Express Pick Up, is tight for an international arrival. Where the pick-up is in a short stay car park, the price climbs by the half hour: at Stansted ${kerb(h, 'stn', 30, true)} for 30 minutes and ${kerb(h, 'stn', 60, true)} for an hour; at East Midlands ${kerb(h, 'ema', 30, true)} and ${kerb(h, 'ema', 60, true)}. Waiting at a free car park until your passenger calls, then driving round, is usually the cheapest way. Choose “Picking someone up” in the calculator to price your own wait.</p>
 <h2>Parking on the day, without booking</h2>
 <p>Airports publish a turn-up price, the price at the barrier when you have not booked, and sell the same spaces online for less. The turn-up price is the one that does not change with the date, so it is the only one this site shows. For ${e.jours} days, the cheapest turn-up car park on this site ranges as shown below.</p>
-${tableParkingTous(h, e.jours, `Cheapest turn-up car park for ${e.jours} days at each airport, read on ${lu(h)}.`)}
+<figure>${tableParkingTous(h, e.jours, `Cheapest turn-up car park for ${e.jours} days at each airport, read on ${lu(h)}.`)}</figure>
 <p>Booking online is often much cheaper: Stansted says it saves “up to 80%”, East Midlands “up to 76%”. We cannot check those figures for your dates, and we sell nothing, so the honest advice is simple: if you know your dates, compare the airport's own booking price with the turn-up price shown here before you leave. Our ${h.a('airport-parking', 'airport parking guide')} explains which car park suits which trip.</p>
 <h2>How to avoid a drop-off penalty</h2>
-<ul><li>Check the sign as you enter: the time allowed and the price are posted at the entrance of every zone.</li>
+<ol><li>Check the sign as you enter: the time allowed and the price are posted at the entrance of every zone.</li>
 <li>Pay the same day. With barrier-free zones, a payment made after midnight the next day is too late, and the charge becomes a penalty of £95 to £100.</li>
 <li>Do not wait in a drop-off lane. Manchester charges £100 for picking up in the drop-off zone.</li>
-<li>If you have a Blue Badge, read the airport's own rule: some zones exempt you, others, such as Stansted's Express Set Down, do not.</li></ul>
+<li>If you have a Blue Badge, read the airport's own rule: some zones exempt you, others, such as Stansted's Express Set Down, do not.</li></ol>
 <h2>What has changed and when</h2>
 <p>Drop-off charges arrived in 2021 and have risen since. Heathrow's own press release announced a £5 charge for every visit from 1 November 2021; Gatwick introduced £5 for 10 minutes at its North Terminal on 8 March 2021. Stansted's current £10 and £28 took effect on 19 March 2026, and Inverness raised its short stay tariff on 1 June 2026. Each dated change, with its source, is in the ${h.a('airport-drop-off-charge-increases', 'price history')}.</p>
-<h2>Why some airports are missing</h2>
-<p>This site only prints a figure it could read on the airport's own website. ${h.P.ecartes.length} busy airports, including Heathrow, Gatwick, Edinburgh, Birmingham and Bristol, refused automated reading on the day of our visit, so their current charges could not be checked at the source. Newspapers quote figures for them, sometimes contradictory, and we would rather leave a gap than print a number we cannot trace. They will be added when their pages can be read.</p>`;
+<aside><h2>Why some airports are missing</h2>
+<p>This site only prints a figure it could read on the airport's own website. ${h.P.ecartes.length} busy airports, including Heathrow, Gatwick, Edinburgh, Birmingham and Bristol, refused automated reading on the day of our visit, so their current charges could not be checked at the source. Newspapers quote figures for them, sometimes contradictory, and we would rather leave a gap than print a number we cannot trace. They will be added when their pages can be read.</p></aside>`;
   },
 };

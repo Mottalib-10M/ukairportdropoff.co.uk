@@ -1,0 +1,10 @@
+
+> ukairportdropoff.co.uk@0.1.0 check:navigateur
+> $HOME/Documents/GitHub/_trame/avec-verrou-playwright.sh sh -c 'node scripts/check-layout.mjs . && node scripts/check-url-propre.mjs . && node scripts/check-premier-ecran.mjs . && node scripts/check-nombres.mjs . && node scripts/check-contraste.mjs . && node scripts/check-saisie.mjs . && node scripts/check-rendu.mjs .'
+
+check-layout: 24 pages × 4 largeurs, 0 défaut(s)
+check-url-propre: 24 page(s) du sitemap, 4 défaut(s)
+  /en/manchester-airport-parking/ — répond 404
+  /en/manchester-airport-parking/ — pas de balise canonical
+  /en/prestwick-airport-drop-off/ — répond 404
+  /en/prestwick-airport-drop-off/ — pas de balise canonical
