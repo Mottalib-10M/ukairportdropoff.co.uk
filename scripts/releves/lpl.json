@@ -53,7 +53,7 @@
   },
   "pickup": {
     "statut": "car park",
-    "ou": "Express Drop Off & Pick Up car park (same tariff as drop-off)",
+    "ou": "Express Drop Off & Pick Up car park (same price for dropping off or picking up)",
     "grille": [
       {
         "a": 10,

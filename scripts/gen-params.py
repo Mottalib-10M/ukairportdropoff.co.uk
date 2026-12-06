@@ -48,6 +48,9 @@ for f in sorted(glob.glob(os.path.join(ICI, 'releves/*.json'))):
     for h in r.get('hist', []):
         HIST.append({'date': h['date'], 'aeroport': i, 'nom': r['nom'], 'quoi': h['quoi'], 'avant': h['avant'], 'apres': h['apres'], 'source': h['source'], 'montants': h.get('montants')})
     for x in r.get('retires', []): RET.append({'aeroport': i, 'nom': x['nom'], 'raison': x['raison']})
+# Car park where the free option is, to price a stop longer than the free time (tour 1 des testeurs).
+GRAT_PARK = {'man': None, 'stn': 'stn-mid', 'ltn': 'ltn-long', 'lpl': 'lpl-dropoff2', 'abz': 'abz-long', 'jer': 'jer-long', 'gci': 'gci-carparks', 'iom': 'iom-standard', 'ext': 'ext-p4'}
+for a in AER: a['gratuit']['parking'] = GRAT_PARK.get(a['id'])
 AER.sort(key=lambda a: a['rang']); HIST.sort(key=lambda h: h['date'], reverse=True); ECA.sort(key=lambda e: e['rang'])
 # Contrôles : chaque source citée existe, chaque grille est croissante.
 cles = set(SOURCES)
@@ -60,6 +63,7 @@ for p in PARK:
     for s in p['grille']:
         n = s.get('a', s.get('jusqua')); assert n is None or n > t, p['id']; t = n or t
 for h in HIST: assert h['source'] in cles, h
+for a in AER: assert a['gratuit']['parking'] in (None, *[p['id'] for p in PARK]), a['id']
 out = {'year': 2026, 'retrieved_at': D, 'valid_from': D, 'valid_to': '2027-12-31', 'sources': SOURCES,
   'classement': {'source': 'caa2025', 'annee': 2025},
   'aeroports': AER, 'parkings': PARK, 'historique': HIST, 'retires': RET, 'ecartes': ECA,

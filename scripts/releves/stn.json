@@ -41,7 +41,7 @@
   },
   "dropoff": {
     "statut": "charged",
-    "ou": "Express Set Down (barrierless, ANPR), outside the terminal",
+    "ou": "Express Set Down, right outside the terminal (no barrier, cameras read your number plate)",
     "grille": [
       {
         "a": 15,

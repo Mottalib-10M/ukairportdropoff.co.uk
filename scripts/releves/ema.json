@@ -26,7 +26,7 @@
   },
   "dropoff": {
     "statut": "charged",
-    "ou": "Rapid Drop Off, directly outside the terminal (barrierless, drop off only)",
+    "ou": "Rapid Drop Off, directly outside the terminal (no barrier, drop-off only)",
     "grille": [
       {
         "a": 10,

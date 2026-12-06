@@ -65,3 +65,11 @@ describe('turn-up car parks', () => {
     expect(P('jer-long', 0, 2)).toBe(2);
   });
 });
+
+describe('tour 1 des testeurs : palier suivant et option gratuite chiffrée', () => {
+  it('Manchester 8 min : £25 à la 11e minute', () => expect(M.palierSuivant(M.aeroport('man').dropoff, 8)).toEqual({ a: 11, prix: 25 }));
+  it('Stansted 18 min : limite à la 31e minute', () => expect(M.palierSuivant(M.aeroport('stn').dropoff, 18)).toEqual({ a: 31, prix: null }));
+  it('Liverpool Drop Off 2, 40 min : £8', () => expect(M.coutGratuit('lpl', 40)).toBe(8));
+  it('Liverpool Drop Off 2, 15 min : gratuit', () => expect(M.coutGratuit('lpl', 15)).toBe(0));
+  it('Manchester : pas de parking lié', () => expect(M.coutGratuit('man', 90)).toBeNull());
+});

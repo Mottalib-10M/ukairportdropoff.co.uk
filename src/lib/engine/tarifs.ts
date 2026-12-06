@@ -14,7 +14,7 @@ export interface Regle {
   statut: Statut; ou: string; grille: Marche[]; max_minutes: number | null;
   payer: string; amende: string; source: string | null;
 }
-export interface Gratuit { statut: 'free' | 'none' | 'not published'; ou: string; minutes_gratuites: number | null; navette: string | null; source: string | null }
+export interface Gratuit { statut: 'free' | 'none' | 'not published'; ou: string; minutes_gratuites: number | null; navette: string | null; source: string | null; parking: string | null }
 export interface Aeroport {
   id: string; code: string; nom: string; ville: string; nation: string; rang: number; passagers: number;
   dropoff: Regle; pickup: Regle; gratuit: Gratuit; prebook: string | null; notes: string | null;
@@ -68,6 +68,23 @@ export function coutRegle(r: Regle, m: number): Cout {
 }
 export const coutDepose = (a: string, m: number) => coutRegle(aeroport(a).dropoff, m);
 export const coutPrise = (a: string, m: number) => coutRegle(aeroport(a).pickup, m);
+/** First minute after m where the charge changes, and the new price (null: over the limit or not published). */
+export function palierSuivant(r: Regle, m: number): { a: number; prix: number | null } | null {
+  const ici = coutRegle(r, m).prix;
+  if (ici === null) return null;
+  for (let x = Math.floor(m) + 1; x <= 1440; x++) {
+    const c = coutRegle(r, x);
+    if (c.depasse) return { a: x, prix: null };
+    if (c.prix !== ici) return { a: x, prix: c.prix };
+  }
+  return null;
+}
+/** Price of the free option's car park for m minutes (null if not linked or not published). */
+export function coutGratuit(a: string, m: number): number | null {
+  const id = aeroport(a).gratuit.parking;
+  const p = id ? PARKINGS.find((x) => x.id === id) : undefined;
+  return p ? coutParking(p, m) : null;
+}
 /** Drop-off and its free option: what the free car park saves, and the minutes it allows. */
 export function gratuitContre(a: string, m: number) {
   const x = aeroport(a);

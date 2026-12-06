@@ -64,7 +64,7 @@
       }
     ],
     "max_minutes": 30,
-    "payer": "Online only (or by phone 0333 200 8608), by midnight the following day; barrier-free ANPR",
+    "payer": "Online only (or by phone 0333 200 8608), by midnight the following day; no barrier, cameras read your number plate",
     "amende": "£95 enforcement charge for staying past 30 minutes, reduced to £55 if paid within 14 days",
     "source": "ltnDropoff",
     "citation": "Drop Off Zone Charges Up to 12 minutes £9 12 minutes and above £1 per minute thereafter (max stay 30 minutes) [...] Payment methods Online only Up to midnight the following day [...] There is a maximum stay of 30 minutes in the Express Drop Off Zone. An £95.00 enforcement charge is payable by drivers who stay past 30 minutes. This charge is reduced to £55.00 if paid within 14 days."

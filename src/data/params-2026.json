@@ -362,7 +362,7 @@
    "passagers": 32061307,
    "dropoff": {
     "statut": "charged",
-    "ou": "Terminal 2 Drop Off (upper forecourt next to check-in, or lower forecourt on Arrivals level) and Terminal 3 Drop Off; barrierless, ANPR",
+    "ou": "Terminal 2 Drop Off (upper level by check-in, or lower level by Arrivals) and Terminal 3 Drop Off; no barrier, cameras read your number plate",
     "grille": [
      {
       "a": 5,
@@ -379,7 +379,7 @@
     ],
     "max_minutes": 30,
     "payer": "Online after exit (pay.manchesterairport.co.uk) by midnight the following day, or AutoPay account; no payment in the zone, no cash",
-    "amende": "£100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days; £100 charge for picking up passengers in the Drop Off zone",
+    "amende": "£100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days; picking someone up in the Drop Off zone is a separate £100 charge (use Express Pick Up)",
     "source": "manPudo"
    },
    "pickup": {
@@ -401,7 +401,8 @@
     "ou": "Free Drop Off area in JetParks 1 (postcode M90 5AZ), then free shuttle bus to the terminal (one-way)",
     "minutes_gratuites": 60,
     "navette": "free shuttle bus 24/7, journeys around 6 minutes, one-way car park to terminal",
-    "source": "manPudo"
+    "source": "manPudo",
+    "parking": null
    },
    "prebook": "Pre-book and save up to 77%; 'we strongly recommend that you book your parking in advance to get the best price'",
    "notes": "Terminal 1 no longer has its own drop-off (former T1 Multi Storey is now Mid Stay Multi Storey P12 for T2). Drop-off grille identical at T2 and T3. The pick-up figure (£6.60/15 min) equals the first step of the multi-storey turn-up tariff: pick-up is in the P3 / T3 multi-storey area. Blue Badge holders: forecourt drop-off free. No official dated increase found on the airport's own pages (press coverage not used). VAT treatment not stated on the page."
@@ -416,7 +417,7 @@
    "passagers": 29758490,
    "dropoff": {
     "statut": "charged",
-    "ou": "Express Set Down (barrierless, ANPR), outside the terminal",
+    "ou": "Express Set Down, right outside the terminal (no barrier, cameras read your number plate)",
     "grille": [
      {
       "a": 15,
@@ -463,7 +464,8 @@
     "ou": "Mid Stay car park, free for the first 60 minutes, then free shuttle bus to the terminal",
     "minutes_gratuites": 60,
     "navette": "free shuttle bus 24/7, about 7 minutes",
-    "source": "stnPickUpDropOff"
+    "source": "stnPickUpDropOff",
+    "parking": "stn-mid"
    },
    "prebook": "we strongly recommend that you book your parking in advance to get the best price; Save up to 80% on parking by booking in advance",
    "notes": "Express Set Down: no Blue Badge exemption ('All vehicles using the Express Set Down area must pay for their visit'). £28 re-entry charge within 30 minutes applies to Express Set Down. Local residents discount scheme exists (amount not on the page)."
@@ -491,7 +493,7 @@
      }
     ],
     "max_minutes": 30,
-    "payer": "Online only (or by phone 0333 200 8608), by midnight the following day; barrier-free ANPR",
+    "payer": "Online only (or by phone 0333 200 8608), by midnight the following day; no barrier, cameras read your number plate",
     "amende": "£95 enforcement charge for staying past 30 minutes, reduced to £55 if paid within 14 days",
     "source": "ltnDropoff"
    },
@@ -519,7 +521,8 @@
     "ou": "Long Stay Car Park, free for up to 2 hours, then free shuttle bus to the terminal (Bus Bay B)",
     "minutes_gratuites": 120,
     "navette": "free shuttle 24 h a day, every 20 minutes, about 10 minutes",
-    "source": "ltnDropoff"
+    "source": "ltnDropoff",
+    "parking": "ltn-long"
    },
    "prebook": "you can save up to 65% if you pre-book (subject to availability)",
    "notes": "Contradiction on the official site: the taxi page still says 'The Drop Off Zone is £7 for 10 minutes and £1 per minute thereafter' while the dropping-off, picking-up, parking and passenger-info pages say £9 for 12 minutes; passenger-info says the charge 'is changing to £9 for 12 minutes' without an effective date, so the increase is not recorded in hist. No Blue Badge concession in the Drop Off zone (30 min free in Terminal Car Park 1 instead). Car park gate prices effective from 22 June 2026 (previous prices not published)."
@@ -560,7 +563,7 @@
    },
    "pickup": {
     "statut": "car park",
-    "ou": "Express Drop Off & Pick Up car park (same tariff as drop-off)",
+    "ou": "Express Drop Off & Pick Up car park (same price for dropping off or picking up)",
     "grille": [
      {
       "a": 10,
@@ -589,7 +592,8 @@
     "ou": "Drop Off 2 car park, a short walk from the terminal",
     "minutes_gratuites": 20,
     "navette": null,
-    "source": "lplPudo"
+    "source": "lplPudo",
+    "parking": "lpl-dropoff2"
    },
    "prebook": "Coaches: 'must pre-book online to avoid higher charges'; car parks 'can be booked online'",
    "notes": "Main site blocked (403); data from the airport's own Help Center (Picking Up & Dropping Off article dated September 1, 2026). Blue Badge: 'Travelling passengers with a valid Blue Badge can claim up to 40 minutes of free parking in our Express Drop Off & Pick Up car park' (refund on request within 28 days). FAQ: 'All prices include VAT AT 20%.' Coaches: pre-booked £20, non pre-booked £35 per drop-off/pick-up; minibus £10/1 h, £15/2 h. Payment method and penalty for the Express zone not stated on readable pages."
@@ -604,7 +608,7 @@
    "passagers": 3955756,
    "dropoff": {
     "statut": "charged",
-    "ou": "Rapid Drop Off, directly outside the terminal (barrierless, drop off only)",
+    "ou": "Rapid Drop Off, directly outside the terminal (no barrier, drop-off only)",
     "grille": [
      {
       "a": 10,
@@ -652,7 +656,8 @@
     "ou": "Long Stay 2 car park, 15-20 minute walk from the terminal (shuttle currently unavailable)",
     "minutes_gratuites": 60,
     "navette": "shuttle currently unavailable, expected to resume in spring 2027; 15-20 minute walk",
-    "source": "emaPudo"
+    "source": "emaPudo",
+    "parking": null
    },
    "prebook": "Pre-book your parking and save up to 76%",
    "notes": "The Car Parking FAQs page still carries old, contradictory figures ('Short Stay car park: 30 minutes' stay for £6', 'Short Stay: ... park here for up to 30 mins for free', 'The Rapid Drop off fee is £5 for 15 minutes', 'Rapid drop-off: £8 for 10 minutes and £1 for every minute thereafter'); figures recorded here come from the dedicated Pick Up & Drop Off and Turn Up and Park pages. Mid Stay 3 'each additional day' (£65) is higher than the first-day rate (£50), recorded as published. Lost Chip Coin: full day rate plus £5. FAQ: shuttle to Long Stay 2 'won't operate 1 November - 31 March'."
@@ -716,7 +721,8 @@
     "ou": "Long Stay car park, free for up to 1 hour, then free shuttle bus to the terminal",
     "minutes_gratuites": 60,
     "navette": "free on-demand shuttle bus, usually less than 5 minutes to the terminal",
-    "source": "abzDropoff"
+    "source": "abzDropoff",
+    "parking": "abz-long"
    },
    "prebook": "Book in advance and save up to 60% on turn-up prices for a duration greater than 24 hours",
    "notes": "Express Drop Off: £7 for 15 min, then £1/min to 30 min (i.e. up to £22 at 30 min), then flat £50 beyond 30 min (upper limit of the flat charge not published). The date of the move from £4/10 min (2022) to £7/15 min is not published on any official page found. Blue Badge holders must not use Express Drop Off; 30 min free in Short Stay. All car parks cashless. The 2022 release mentioned free first 10 min for registered EVs; current drop-off page does not mention it (not recorded as current)."
@@ -757,7 +763,8 @@
     "ou": "Long Stay car park (3 to 5 minute walk from Departures Terminal), free for the first 45 minutes",
     "minutes_gratuites": 45,
     "navette": null,
-    "source": "jerInfo"
+    "source": "jerInfo",
+    "parking": "jer-long"
    },
    "prebook": "Pre-book parking is the best way to plan your travel to the airport ... Promotional rates are only available on pre-booked parking. Overstay charge of £1 per hour on pre-bookings.",
    "notes": "Lost ticket: charged at current tariffs plus £25 surcharge (T&C). 'Increased our free parking to 45 minutes' is not dated on the official page, so no hist entry. Prices include GST (stated on pre-book page). Jersey is a Crown Dependency, not UK."
@@ -823,7 +830,8 @@
     "ou": "",
     "minutes_gratuites": null,
     "navette": null,
-    "source": "cwlPark"
+    "source": "cwlPark",
+    "parking": null
    },
    "prebook": "Parking bookings are processed by our partner, Holiday Extras. You will be redirected to their website to complete your booking.",
    "notes": "Drop-off: £4.50 per started 10 minutes with no published maximum stay or cap. Pick-up zone tariff runs to multi-day stays. Payment method and penalty for stopping elsewhere are not published on the parking page; the car parking T&C PDF only says the fee is 'displayed on the tariff board at the Car Park'. No dated increase found on official pages."
@@ -869,7 +877,8 @@
     "ou": "",
     "minutes_gratuites": null,
     "navette": null,
-    "source": "souPudo"
+    "source": "souPudo",
+    "parking": null
    },
    "prebook": "Book in advance for some of our most attractive rates and a guaranteed space for a duration greater than 24 hours",
    "notes": "The £10/£18/£30/£60 table on the pick-up/drop-off page is for bus operators (Information for Bus Operators, Pay With Your Plates), not cars. Blue Badge holders: 30 minutes free in the short stay car park after validation. No dated increase found on official pages."
@@ -955,7 +964,8 @@
     "ou": "Free Drop Off area in a Short Stay car park, 15 minutes free, no return within one hour",
     "minutes_gratuites": 15,
     "navette": "none (about 5 minutes' walk)",
-    "source": "invInfo"
+    "source": "invInfo",
+    "parking": null
    },
    "prebook": "For best value, pre-book online for the latest price.",
    "notes": "Operator HIAL. The 2026 PDF's download slug says '2025' but its title reads 'from 1 June 2026'; it was the latest Inverness tariff found on hial.co.uk. Up to 30 min is £3.90 in both 2025 and 2026. The 2026 sheet lists 'Up to 30 mins £3.90' after the free 15 min (2025 wording: '15 to 30 mins'). 'No return within one hour' after a free stay. The 'Premium, Accessible & Drop Off' car park is a charged alternative in front of the terminal. Beyond 24 h short stay/premium scales repeat. Payment: pay-on-foot (cash or card) or card at barrier. [2026-12-06 relecture] Drop-off/pick-up : 15 min gratuites puis tarif Short Stay, codé « charged » avec un premier palier gratuit."
@@ -1001,7 +1011,8 @@
     "ou": "",
     "minutes_gratuites": null,
     "navette": null,
-    "source": "senParking"
+    "source": "senParking",
+    "parking": null
    },
    "prebook": "Save up to 60% when you pre-book",
    "notes": "Car parks renamed (Superior = Short Stay, Budget = Mid Stay, Standard = Long Stay). No free drop-off option found on the official pages. PCN amount not on the pages read (see parking T&C). 'No stopping' zone with PCNs on approach roads."
@@ -1037,7 +1048,8 @@
     "ou": "Both airport car parks, close to the terminal: free for the first 30 minutes",
     "minutes_gratuites": 30,
     "navette": null,
-    "source": "gciParking"
+    "source": "gciParking",
+    "parking": "gci-carparks"
    },
    "prebook": null,
    "notes": "No charge is mentioned for the kerbside drop-off/pick-up zones, but the page does not say they are free either, hence 'not published'. Lost ticket: tariff plus £10 surcharge (T&C 2026). Guernsey is a Crown Dependency, not UK."
@@ -1115,7 +1127,8 @@
     "ou": "No free drop-off for the general public; Blue Badge holders only: up to 30 minutes free",
     "minutes_gratuites": null,
     "navette": null,
-    "source": "pikParking"
+    "source": "pikParking",
+    "parking": null
    },
    "prebook": "If pre-booking you must book at least 2 hours in advance.",
    "notes": "Prices labelled 'Price as of 01 April 26' but previous prices are not published, so no hist entry. Car park 1 is height-limited to 2.2 m. Lost ticket fee £25 (terms). All payments cashless. Penalty for drop-off not published."
@@ -1151,7 +1164,8 @@
     "ou": "Standard Parking (Green Zone), a short walk to the terminal: free up to 30 minutes with a displayed parking disc (Premium Red Zone: 15 minutes)",
     "minutes_gratuites": 30,
     "navette": null,
-    "source": "iomParking"
+    "source": "iomParking",
+    "parking": "iom-standard"
    },
    "prebook": "You can purchase car parking at the airport in advance by pre-booking on the RingGo app (T&C 1.1); no separate online price published.",
    "notes": "Blue Badge: free up to 1 hour (badge + disc). Failure to pay: 'May result in a £60 penalty or vehicle removal'. No cash: RingGo app/online/phone 01624 825717/info desk card only. No dated official increase readable (gov.im press releases blocked). Isle of Man is a Crown Dependency, not UK."
@@ -1237,7 +1251,8 @@
     "ou": "Car Park P4, free for up to 30 minutes for dropping off or picking up",
     "minutes_gratuites": 30,
     "navette": null,
-    "source": "extPark"
+    "source": "extPark",
+    "parking": "ext-p4"
    },
    "prebook": "Whether you're heading off on holiday or travelling for business, enjoy the peace of mind that comes with pre-booking your official airport parking with us. [...] Book as early as possible to secure the best rates",
    "notes": "Access mode of car parks (walk/shuttle) is not stated on the page; 'walk' assumed (on-site car parks, no shuttle mentioned). Blue Badge holders: up to 4 hours at the 15-minute rate in P1/P2 after validation. No price history found on official pages. Viewing in P4: £5 for up to 4 hours (special events)."
@@ -1315,7 +1330,8 @@
     "ou": "",
     "minutes_gratuites": null,
     "navette": null,
-    "source": "nwiPark"
+    "source": "nwiPark",
+    "parking": null
    },
    "prebook": "If you’re not able to pre-book your parking, you can simply turn-up and park. However, if you want to guarantee your space then we do recommend that you pre-book.",
    "notes": "No free drop-off option published. Car park access mode not stated; 'walk' assumed. Blue Badge holders: up to 4 hours at the 20-minute rate in Car Park 1 after validation. Pre-booked overstay: £30 per day or part thereof. No price history found on official pages."
@@ -2248,7 +2264,7 @@
    ],
    "jour": 63.4,
    "source": "manTurnUp",
-   "note": "Turn Up & Park tab 'T2 West Multi Storey and Pick Up'; barrierless, pay online by midnight the day after; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
+   "note": "Turn Up & Park tab 'T2 West Multi Storey and Pick Up'; no barrier, pay online by midnight the day after; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
   },
   {
    "id": "man-t3-ms",

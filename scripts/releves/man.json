@@ -36,7 +36,7 @@
   },
   "dropoff": {
     "statut": "charged",
-    "ou": "Terminal 2 Drop Off (upper forecourt next to check-in, or lower forecourt on Arrivals level) and Terminal 3 Drop Off; barrierless, ANPR",
+    "ou": "Terminal 2 Drop Off (upper level by check-in, or lower level by Arrivals) and Terminal 3 Drop Off; no barrier, cameras read your number plate",
     "grille": [
       {
         "a": 5,
@@ -53,7 +53,7 @@
     ],
     "max_minutes": 30,
     "payer": "Online after exit (pay.manchesterairport.co.uk) by midnight the following day, or AutoPay account; no payment in the zone, no cash",
-    "amende": "£100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days; £100 charge for picking up passengers in the Drop Off zone",
+    "amende": "£100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days; picking someone up in the Drop Off zone is a separate £100 charge (use Express Pick Up)",
     "source": "manPudo",
     "citation": "5 minutes £5.50 | 10 minutes £6.50 | Up to 30 minutes £25 [same table for Terminal 2 and Terminal 3] — Maximum stay is 30 minutes. Payments must be made online by midnight the following day. Please note: A £100 charge will be applied to those attempting to pick up passengers in the Drop Off zone. — If payment is not received by midnight the following day, a £100.00 Parking Charge Notice will be issued, which will be reduced to £60.00 if paid within 14 days."
   },
@@ -119,7 +119,7 @@
       "jour": 63.4,
       "source": "manTurnUp",
       "citation": "Up to 15 mins £6.60 | Up to 30 mins £8.60 | Up to 45 mins £10.10 | Up to 1 hour £13.20 | Up to 2 hours £21.90 | Up to 3 hours £32.90 | Up to 24 hours and for each 24 hours thereafter £63.40",
-      "note": "Turn Up & Park tab 'T2 West Multi Storey and Pick Up'; barrierless, pay online by midnight the day after; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
+      "note": "Turn Up & Park tab 'T2 West Multi Storey and Pick Up'; no barrier, pay online by midnight the day after; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
     },
     {
       "id": "man-t3-ms",
