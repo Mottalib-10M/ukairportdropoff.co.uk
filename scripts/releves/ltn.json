@@ -1,0 +1,223 @@
+{
+  "code": "LTN",
+  "id": "ltn",
+  "nom": "London Luton",
+  "ville": "Luton",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "ltnDropoff": {
+      "url": "https://www.london-luton.co.uk/to-and-from-lla/dropping-off",
+      "label": "London Luton Airport — Dropping off",
+      "published": null
+    },
+    "ltnPickup": {
+      "url": "https://www.london-luton.co.uk/to-and-from-lla/picking-up",
+      "label": "London Luton Airport — Picking up",
+      "published": null
+    },
+    "ltnPassengerInfo": {
+      "url": "https://www.london-luton.co.uk/passenger-info",
+      "label": "London Luton Airport — Passenger information",
+      "published": null
+    },
+    "ltnTaxi": {
+      "url": "https://www.london-luton.co.uk/to-and-from-lla/taxi",
+      "label": "London Luton Airport — Taxi",
+      "published": null
+    },
+    "ltnTcp1": {
+      "url": "https://www.london-luton.co.uk/parking/terminal-car-park-1",
+      "label": "London Luton Airport — Terminal Car Park 1",
+      "published": "2026-06-22"
+    },
+    "ltnTcp2": {
+      "url": "https://www.london-luton.co.uk/parking/terminal-car-park-2",
+      "label": "London Luton Airport — Terminal Car Park 2",
+      "published": "2026-06-22"
+    },
+    "ltnMid": {
+      "url": "https://www.london-luton.co.uk/parking/mid-stay-car-park",
+      "label": "London Luton Airport — Mid Stay Car Park",
+      "published": "2026-06-22"
+    },
+    "ltnLong": {
+      "url": "https://www.london-luton.co.uk/parking/long-stay-car-park",
+      "label": "London Luton Airport — Long Stay Car Park",
+      "published": "2026-06-22"
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Drop Off and Pick Up Zone (ground floor of Terminal Car Park 2), about 5 minutes' walk to the terminal",
+    "grille": [
+      {
+        "a": 12,
+        "prix": 9.0
+      },
+      {
+        "chaque": 1,
+        "prix": 1.0,
+        "jusqua": 30
+      }
+    ],
+    "max_minutes": 30,
+    "payer": "Online only (or by phone 0333 200 8608), by midnight the following day; barrier-free ANPR",
+    "amende": "£95 enforcement charge for staying past 30 minutes, reduced to £55 if paid within 14 days",
+    "source": "ltnDropoff",
+    "citation": "Drop Off Zone Charges Up to 12 minutes £9 12 minutes and above £1 per minute thereafter (max stay 30 minutes) [...] Payment methods Online only Up to midnight the following day [...] There is a maximum stay of 30 minutes in the Express Drop Off Zone. An £95.00 enforcement charge is payable by drivers who stay past 30 minutes. This charge is reduced to £55.00 if paid within 14 days."
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Drop Off and Pick Up Zone (same area)",
+    "grille": [
+      {
+        "a": 12,
+        "prix": 9.0
+      },
+      {
+        "chaque": 1,
+        "prix": 1.0,
+        "jusqua": 30
+      }
+    ],
+    "max_minutes": 30,
+    "payer": "Online, by midnight the following day",
+    "amende": "£95, reduced to £55 if paid within 14 days (stay past 30 minutes)",
+    "source": "ltnPickup",
+    "citation": "Our Pick Up (and Drop Off Zone) is the most convenient option for passengers looking to be picked up, located just a short walk away from the terminal, costing £9 for 12 minutes . [...] Up to 12 minutes £9 12 minutes and above £1 per minute (max stay 30 minutes)"
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay Car Park, free for up to 2 hours, then free shuttle bus to the terminal (Bus Bay B)",
+    "minutes_gratuites": 120,
+    "navette": "free shuttle 24 h a day, every 20 minutes, about 10 minutes",
+    "source": "ltnDropoff",
+    "citation": "Passengers have 2 hours to be dropped off for FREE in our Long Stay Car Park. [...] Passengers can take the FREE shuttle bus, which takes around 10 minutes. Buses operate to and from the terminal 24 hours a day, every 20 minutes."
+  },
+  "parkings": [
+    {
+      "id": "ltn-tcp1",
+      "nom": "Terminal Car Park 1",
+      "type": "multi",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 15.0
+        },
+        {
+          "a": 60,
+          "prix": 21.5
+        },
+        {
+          "a": 180,
+          "prix": 30.5
+        },
+        {
+          "a": 300,
+          "prix": 39.0
+        },
+        {
+          "a": 540,
+          "prix": 61.0
+        },
+        {
+          "a": 1440,
+          "prix": 75.0
+        }
+      ],
+      "jour": 75.0,
+      "source": "ltnTcp1",
+      "citation": "Terminal Car Park 1 On-The-Day Prices Duration Gate Price Up to 30 minutes £15.00 Up to 60 minutes £21.50 1 to 3 hours £30.50 3 to 5 hours £39.00 5 to 9 hours £61.00 9 to 24 hours £75.00 Each additional day, or part of a day £75.00 Prices effective from 22nd June 2026.",
+      "note": "Closed 2 November to 15 December (2026) for maintenance per passenger-info page. Gate price."
+    },
+    {
+      "id": "ltn-tcp2",
+      "nom": "Terminal Car Park 2",
+      "type": "multi",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 15.0
+        },
+        {
+          "a": 60,
+          "prix": 21.5
+        },
+        {
+          "a": 180,
+          "prix": 30.5
+        },
+        {
+          "a": 300,
+          "prix": 39.0
+        },
+        {
+          "a": 540,
+          "prix": 61.0
+        },
+        {
+          "a": 1440,
+          "prix": 75.0
+        }
+      ],
+      "jour": 75.0,
+      "source": "ltnTcp2",
+      "citation": "Terminal Car Park 2 charges at London Luton Airport Duration Gate Price Up to 30 minutes £15.00 30 to 60 minutes £21.50 1 to 3 hours £30.50 3 to 5 hours £39.00 5 to 9 hours £61.00 9 to 24 hours £75.00 Each additional day, or part of a day £75.00 Prices effective from 22nd June 2026.",
+      "note": "Gate price."
+    },
+    {
+      "id": "ltn-mid",
+      "nom": "Mid Stay Car Park",
+      "type": "mid",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 60,
+          "prix": 15.0
+        }
+      ],
+      "jour": 40.0,
+      "source": "ltnMid",
+      "citation": "MID STAY CAR PARK ON-THE-DAY PRICES DURATION GATE PRICE Up to 60 minutes £15.00 Each subsequent day & part of a day £40.00 Prices effective from 22nd June 2026.",
+      "note": "Ambiguous: the page gives no price for 1 h to 24 h; '£40 each subsequent day & part of a day' presumably applies from 60 minutes onwards."
+    },
+    {
+      "id": "ltn-long",
+      "nom": "Long Stay Car Park",
+      "type": "long",
+      "acces": "shuttle",
+      "grille": [
+        {
+          "a": 120,
+          "prix": 0.0
+        },
+        {
+          "a": 180,
+          "prix": 7.0
+        },
+        {
+          "a": 1440,
+          "prix": 35.0
+        }
+      ],
+      "jour": 35.0,
+      "source": "ltnLong",
+      "citation": "LONG STAY CAR PARK ON-THE-DAY PRICES DURATION GATE PRICE Up to 2 hours FREE 2 to 3 hours £7.00 First day £35.00 Each subsequent day & part of a day £35.00 Prices effective from 22nd June 2026.",
+      "note": "3 h to 24 h read as 'First day £35'."
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Drop & Go / Priority Parking",
+      "raison": "booking only, no gate tariff published"
+    }
+  ],
+  "prebook": "you can save up to 65% if you pre-book (subject to availability)",
+  "notes": "Contradiction on the official site: the taxi page still says 'The Drop Off Zone is £7 for 10 minutes and £1 per minute thereafter' while the dropping-off, picking-up, parking and passenger-info pages say £9 for 12 minutes; passenger-info says the charge 'is changing to £9 for 12 minutes' without an effective date, so the increase is not recorded in hist. No Blue Badge concession in the Drop Off zone (30 min free in Terminal Car Park 1 instead). Car park gate prices effective from 22 June 2026 (previous prices not published)."
+}

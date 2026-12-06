@@ -1,0 +1,137 @@
+{
+  "code": "JER",
+  "id": "jer",
+  "nom": "Jersey",
+  "ville": "St Peter",
+  "nation": "Jersey",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "jerInfo": {
+      "url": "https://www.jerseyairport.com/parking/information/",
+      "label": "Jersey Airport (Ports of Jersey) — Parking information",
+      "published": null
+    },
+    "jerArrivals": {
+      "url": "https://www.jerseyairport.com/parking/arrivals/",
+      "label": "Jersey Airport — Arrivals parking",
+      "published": null
+    },
+    "jerLongStay": {
+      "url": "https://www.jerseyairport.com/parking/long-stay/",
+      "label": "Jersey Airport — Pre-book parking and save",
+      "published": null
+    },
+    "jerGD1": {
+      "url": "https://cdn.ports.je/web/Airport-General-Direction-No-1-Parking-Speed-and-Traffic-Restrictions-Final.pdf",
+      "label": "Airport General Direction No 1 — Parking, Speed and Traffic Restrictions (Issue 2)",
+      "published": "2023-10-30"
+    },
+    "jerTC": {
+      "url": "https://pojcdn.blob.core.windows.net/web/JAPparkingTandCs.pdf",
+      "label": "Jersey Airport car park terms and conditions",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "not published",
+    "ou": "Passenger drop off zone in front of the Departures Terminal",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "Possible fine or tow-away; contravening an airport direction: fine of level 2 on the Jersey standard scale (amount not stated)",
+    "source": "jerArrivals",
+    "citation": "A passenger drop off zone is available in front of the Departures’ Terminal. Cars must not park in this location for any length of time as they may incur a fine or be towed away. | GD1: \"Public drop-off zone, vehicles must not remain in location once passengers have been unloaded. Vehicles are not to be left un-attended.\" \"they shall be liable to a fine of level 2 on the standard scale\""
+  },
+  "pickup": {
+    "statut": "car park",
+    "ou": "Arrivals (short stay) parking, immediately in front of the Arrivals Terminal",
+    "grille": [
+      {
+        "chaque": 15,
+        "prix": 1.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Pay on exit with a card or contactless, or at pay machines in the Terminal",
+    "amende": "not published",
+    "source": "jerArrivals",
+    "citation": "Arrivals, short stay, parking is located immediately in front of the Arrivals Terminal. Arrivals parking rates are £1 per 15 minutes. Parking promotions do not apply in Arrivals parking. You can pay on exit with a card or contactless, or at one of the pay machines in the Terminal."
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay car park (3 to 5 minute walk from Departures Terminal), free for the first 45 minutes",
+    "minutes_gratuites": 45,
+    "navette": null,
+    "source": "jerInfo",
+    "citation": "Free parking for collection and drop off. We’ve increased our free parking to 45 minutes and moved it to Long Stay car park, giving you extra flexibility when dropping off or collecting at the Airport. ... You can park for 45 minutes free of charge in the Long Stay car park. | Long stay parking: 3 to 5 minute walk from Departures Terminal"
+  },
+  "parkings": [
+    {
+      "id": "jer-arrivals",
+      "nom": "Arrivals parking (short stay)",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "chaque": 15,
+          "prix": 1.0
+        }
+      ],
+      "jour": null,
+      "source": "jerArrivals",
+      "citation": "Arrivals parking rates are £1 per 15 minutes.",
+      "note": "No daily cap published."
+    },
+    {
+      "id": "jer-departures",
+      "nom": "Departures car park",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "chaque": 60,
+          "prix": 1.0
+        }
+      ],
+      "jour": null,
+      "source": "jerInfo",
+      "citation": "Turn up and park standard rates are £1 per hour and are only available in the Departure and Long Stay car parks. | Departures parking: 1 to 3 minute walk from Departures Terminal",
+      "note": "Drive-up rate; promotional rates only on pre-booked parking. No daily cap published."
+    },
+    {
+      "id": "jer-long",
+      "nom": "Long Stay car park",
+      "type": "long",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 45,
+          "prix": 0
+        },
+        {
+          "chaque": 60,
+          "prix": 1.0
+        }
+      ],
+      "jour": null,
+      "source": "jerInfo",
+      "citation": "You can park for 45 minutes free of charge in the Long Stay car park. Turn up and park standard rates are £1 per hour and are only available in the Departure and Long Stay car parks.",
+      "note": "Ambiguous: page does not say whether hourly charging after 45 min counts from entry or from minute 45; grille assumes £1 per started hour after the free 45 min. No daily cap published."
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Premium Parking",
+      "raison": "pre-book only, price only in the booking tool"
+    },
+    {
+      "nom": "Pre-booked Departures/Long Stay",
+      "raison": "dynamic online prices"
+    }
+  ],
+  "prebook": "Pre-book parking is the best way to plan your travel to the airport ... Promotional rates are only available on pre-booked parking. Overstay charge of £1 per hour on pre-bookings.",
+  "notes": "Lost ticket: charged at current tariffs plus £25 surcharge (T&C). 'Increased our free parking to 45 minutes' is not dated on the official page, so no hist entry. Prices include GST (stated on pre-book page). Jersey is a Crown Dependency, not UK."
+}

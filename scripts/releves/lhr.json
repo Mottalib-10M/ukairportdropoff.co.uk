@@ -1,0 +1,72 @@
+{
+  "code": "LHR",
+  "id": "lhr",
+  "nom": "Heathrow",
+  "ville": "London",
+  "nation": "England",
+  "lisible": false,
+  "raison": "www.heathrow.com answers HTTP 403 to curl and WebFetch on every page tried (drop-off page, /dropoff, short-stay parking, passenger-updates, home page, Hindi page, content/dam PDFs of the 2026 drop-off decision and consultation). Only mediacentre.heathrow.com is readable, and it has no current tariff.",
+  "retrieved": "2026-12-06",
+  "sources": {
+    "lhrPress2021": {
+      "url": "https://mediacentre.heathrow.com/pressrelease/detail/13412",
+      "label": "Heathrow media centre — Terminal Drop-Off Charge to prevent car-led recovery lands at Heathrow",
+      "published": "2021-09-28"
+    }
+  },
+  "dropoff": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": null,
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [
+    {
+      "date": "2021-11-01",
+      "quoi": "Terminal drop-off charge introduced",
+      "avant": "no charge",
+      "apres": "£5 flat fee per visit",
+      "source": "lhrPress2021",
+      "citation": "Heathrow has announced the introduction of a Terminal Drop-Off Charge across all terminal forecourts from 1 st November. [...] Drivers will be charged a £5 flat-fee per visit to the terminal drop-off zones. [...] Passengers will have the option to pay the £5 charge in advance, or by midnight the day after making the drop-off. Payments can only be made by card, either online or by an automated telephone service. [...] Those driving can also be dropped off for free at Heathrow’s Long Stay car park facilities, which all offer free regular shuttle buses to the terminals.",
+      "montants": [
+        0,
+        5
+      ]
+    }
+  ],
+  "retires": [
+    {
+      "nom": "Terminal Drop-off Charge (current)",
+      "raison": "official page blocked (403)"
+    },
+    {
+      "nom": "Terminal 2/3/4/5 Short Stay, Business and Long Stay car parks",
+      "raison": "official pages blocked (403)"
+    }
+  ],
+  "prebook": "not read (site blocked)",
+  "notes": "Search snippets mention a 2026 increase to £7 and a 10-minute maximum stay (decision PDF on heathrow.com), but the PDF itself returned 403, so nothing recorded. Heathrow drop-off is run by APCOA (heathrowterminaldropoff-helpcentre.apcoa.com), not read because it is not the airport's own site."
+}

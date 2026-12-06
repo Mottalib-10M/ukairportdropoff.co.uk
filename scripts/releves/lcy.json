@@ -1,0 +1,49 @@
+{
+  "code": "LCY",
+  "id": "lcy",
+  "nom": "London City",
+  "ville": "London",
+  "nation": "England",
+  "lisible": false,
+  "raison": "www.londoncityairport.com and dropoff.londoncityairport.com answer HTTP 403 to curl and WebFetch on every page tried (parking, parking/drop-off, parking/pick-up, press release on the drop-off charge, fees-and-charges, media).",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": null,
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Drop-off charge, pick-up, short/long stay car parks",
+      "raison": "official pages blocked (403)"
+    }
+  ],
+  "prebook": "not read (site blocked)",
+  "notes": "Search results show an official press release 'London City Airport to introduce drop-off charge to support sustainable transport goals' (31 October 2025) and a drop-off page, but both returned 403; snippet figures (£8 for 0-5 min, £1/min, 10 min max, £100/£60 penalty) NOT recorded."
+}

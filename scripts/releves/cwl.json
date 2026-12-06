@@ -1,0 +1,97 @@
+{
+  "code": "CWL",
+  "id": "cwl",
+  "retrieved": "2026-12-06",
+  "nom": "Cardiff",
+  "ville": "Cardiff",
+  "nation": "Wales",
+  "lisible": true,
+  "raison": null,
+  "sources": {
+    "cwlPark": {
+      "url": "https://info.cardiff-airport.com/parking",
+      "label": "Cardiff Airport — Parking (Drop Off Zone, Pick Up Zone)",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Drop Off Zone directly outside the terminal",
+    "grille": [
+      {
+        "a": 10,
+        "prix": 4.5
+      },
+      {
+        "chaque": 10,
+        "prix": 4.5
+      }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "cwlPark",
+    "citation": "Drop Off Zone Perfect for passengers being dropped off directly outside the terminal. Length of Stay Charge Up to 10 minutes £4.50 Every additional 10 minutes £4.50"
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Pick Up Zone",
+    "grille": [
+      {
+        "a": 10,
+        "prix": 4.5
+      },
+      {
+        "a": 20,
+        "prix": 6
+      },
+      {
+        "a": 60,
+        "prix": 9
+      },
+      {
+        "a": 120,
+        "prix": 20
+      },
+      {
+        "a": 1440,
+        "prix": 50
+      }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "cwlPark",
+    "citation": "Pick Up Zone A convenient zone for picking up your family and friends. Length of Stay Charge Up to 10 minutes £4.50 10-20 minutes £6.00 20-60 minutes £9.00 Up to 2 hours £20.00 2-24 hours £50.00 Every additional 24 hours £50.00"
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "cwlPark",
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Car Park 1 (formerly Short Stay)",
+      "raison": "no drive-up tariff published; prices only in the Holiday Extras booking tool"
+    },
+    {
+      "nom": "Car Park 2 (formerly Long Stay)",
+      "raison": "no drive-up tariff published; prices only in the booking tool"
+    },
+    {
+      "nom": "Premium Parking",
+      "raison": "price only in the booking tool"
+    },
+    {
+      "nom": "Express Parking",
+      "raison": "price only in the booking tool"
+    }
+  ],
+  "prebook": "Parking bookings are processed by our partner, Holiday Extras. You will be redirected to their website to complete your booking.",
+  "notes": "Drop-off: £4.50 per started 10 minutes with no published maximum stay or cap. Pick-up zone tariff runs to multi-day stays. Payment method and penalty for stopping elsewhere are not published on the parking page; the car parking T&C PDF only says the fee is 'displayed on the tariff board at the Car Park'. No dated increase found on official pages."
+}

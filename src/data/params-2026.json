@@ -1,0 +1,2966 @@
+{
+ "year": 2026,
+ "retrieved_at": "2026-12-06",
+ "valid_from": "2026-12-06",
+ "valid_to": "2027-12-31",
+ "sources": {
+  "caa2025": {
+   "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airports/uk-airport-data/uk-airport-data-2025/annual-2025/",
+   "label": "Civil Aviation Authority — UK airport data, annual 2025, Table 09 Terminal and Transit Passengers",
+   "published": "2026-02-25",
+   "retrieved": "2026-12-06"
+  },
+  "abzDropoff": {
+   "url": "https://www.aberdeenairport.com/transport-and-directions/dropping-off-at-aberdeen-airport/",
+   "label": "Aberdeen Airport — Dropping off at Aberdeen Airport (Express Drop Off)",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "abzShort": {
+   "url": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-parking/short-stay-parking/",
+   "label": "Aberdeen Airport — Short Stay Parking",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "abzLong": {
+   "url": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-parking/long-stay-parking/",
+   "label": "Aberdeen Airport — Long Stay Parking",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "abzPay": {
+   "url": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-parking/ways-to-pay/",
+   "label": "Aberdeen Airport — Ways to Pay",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "abzPress2022": {
+   "url": "https://www.aberdeenairport.com/about-us/media-centre/2022/review-of-express-drop-off-facilities-at-aberdeen-international-airport/",
+   "label": "Aberdeen Airport media centre — Review of Express Drop Off facilities",
+   "published": "2022-01-31",
+   "retrieved": "2026-12-06"
+  },
+  "cwlPark": {
+   "url": "https://info.cardiff-airport.com/parking",
+   "label": "Cardiff Airport — Parking (Drop Off Zone, Pick Up Zone)",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "emaPudo": {
+   "url": "https://www.eastmidlandsairport.com/getting-to-and-from/pick-up-and-drop-off/",
+   "label": "East Midlands Airport — Pick Up & Drop Off",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "emaTurnUp": {
+   "url": "https://www.eastmidlandsairport.com/parking/turn-up-and-park/",
+   "label": "East Midlands Airport — Turn Up and Park",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "emaFaq": {
+   "url": "https://www.eastmidlandsairport.com/parking/car-parking-faqs/",
+   "label": "East Midlands Airport — Car Parking FAQs",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "extPark": {
+   "url": "https://exeter-airport.co.uk/car-parking/",
+   "label": "Exeter Airport — Car Parking (Drop-off & Pick-up Procedures, Car Park Tariff (not booked))",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "gciParking": {
+   "url": "https://www.airport.gg/passenger-information/parking",
+   "label": "Guernsey Airport (States of Guernsey) — Parking",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "gciTC": {
+   "url": "https://www.airport.gg/sites/default/files/uploads/FINAL_Airport%20Car%20Parking%20TCs%202026.pdf",
+   "label": "Guernsey Airport Car Parking Terms & Conditions",
+   "published": "2026-02-18",
+   "retrieved": "2026-12-06"
+  },
+  "invTariff2026": {
+   "url": "https://www.hial.co.uk/downloads/file/1066/inverness-car-park-tariffs-2025",
+   "label": "HIAL — Inverness Airport Car Parking Tariffs from 1 June 2026 (PDF)",
+   "published": "2026-06-01",
+   "retrieved": "2026-12-06"
+  },
+  "invTariff2025b": {
+   "url": "https://www.hial.co.uk/downloads/file/1065/inverness-car-park-tariffs-from-9-june-2025",
+   "label": "HIAL — Inverness Airport Car Parking Tariffs from 9 June 2025 (PDF)",
+   "published": "2025-06-09",
+   "retrieved": "2026-12-06"
+  },
+  "invTariff2025a": {
+   "url": "https://www.hial.co.uk/downloads/file/1061/inverness-car-park-tariffs-from-1-june-2025",
+   "label": "HIAL — Inverness Airport Car Parking Tariffs from 1 June 2025 (PDF)",
+   "published": "2025-06-01",
+   "retrieved": "2026-12-06"
+  },
+  "invInfo": {
+   "url": "https://www.hial.co.uk/inverness-airport/airport-information-8/4",
+   "label": "HIAL — Inverness Airport information (parking, drop off)",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "iomParking": {
+   "url": "https://airport.im/getting-to-and-from-the-airport/parking-at-the-airport/",
+   "label": "Isle of Man Airport — Parking at the airport",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "iomPudo": {
+   "url": "https://airport.im/getting-to-and-from-the-airport/pick-up-and-drop-off/",
+   "label": "Isle of Man Airport — Pick-up & drop-off",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "iomTC": {
+   "url": "https://airport.im/media/xzppcgmd/terms-and-conditions-2025.pdf",
+   "label": "Isle of Man Airport parking terms and conditions 2025",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "jerInfo": {
+   "url": "https://www.jerseyairport.com/parking/information/",
+   "label": "Jersey Airport (Ports of Jersey) — Parking information",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "jerArrivals": {
+   "url": "https://www.jerseyairport.com/parking/arrivals/",
+   "label": "Jersey Airport — Arrivals parking",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "jerLongStay": {
+   "url": "https://www.jerseyairport.com/parking/long-stay/",
+   "label": "Jersey Airport — Pre-book parking and save",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "jerGD1": {
+   "url": "https://cdn.ports.je/web/Airport-General-Direction-No-1-Parking-Speed-and-Traffic-Restrictions-Final.pdf",
+   "label": "Airport General Direction No 1 — Parking, Speed and Traffic Restrictions (Issue 2)",
+   "published": "2023-10-30",
+   "retrieved": "2026-12-06"
+  },
+  "jerTC": {
+   "url": "https://pojcdn.blob.core.windows.net/web/JAPparkingTandCs.pdf",
+   "label": "Jersey Airport car park terms and conditions",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "lgwPress2021": {
+   "url": "https://www.mediacentre.gatwickairport.com/news/gatwick-to-implement-charging-for-vehicles-using-its-north-terminal-forecourt-from-8-march-2021-b2ae-40f32.html",
+   "label": "Gatwick media centre — Gatwick to implement charging for vehicles using its North Terminal forecourt from 8 March 2021",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "lhrPress2021": {
+   "url": "https://mediacentre.heathrow.com/pressrelease/detail/13412",
+   "label": "Heathrow media centre — Terminal Drop-Off Charge to prevent car-led recovery lands at Heathrow",
+   "published": "2021-09-28",
+   "retrieved": "2026-12-06"
+  },
+  "lplPudo": {
+   "url": "https://intercom.help/liverpool-airport/en/articles/9516360-picking-up-dropping-off",
+   "label": "Liverpool Airport Help Center — Picking Up & Dropping Off",
+   "published": "2026-09-01",
+   "retrieved": "2026-12-06"
+  },
+  "lplBlue": {
+   "url": "https://intercom.help/liverpool-airport/en/articles/9516210-blue-badge-parking",
+   "label": "Liverpool Airport Help Center — Blue Badge Parking",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "lplFaq": {
+   "url": "https://intercom.help/liverpool-airport/en/articles/9516307-car-parking-faqs",
+   "label": "Liverpool Airport Help Center — Car Parking FAQs",
+   "published": "2026-04-16",
+   "retrieved": "2026-12-06"
+  },
+  "ltnDropoff": {
+   "url": "https://www.london-luton.co.uk/to-and-from-lla/dropping-off",
+   "label": "London Luton Airport — Dropping off",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "ltnPickup": {
+   "url": "https://www.london-luton.co.uk/to-and-from-lla/picking-up",
+   "label": "London Luton Airport — Picking up",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "ltnPassengerInfo": {
+   "url": "https://www.london-luton.co.uk/passenger-info",
+   "label": "London Luton Airport — Passenger information",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "ltnTaxi": {
+   "url": "https://www.london-luton.co.uk/to-and-from-lla/taxi",
+   "label": "London Luton Airport — Taxi",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "ltnTcp1": {
+   "url": "https://www.london-luton.co.uk/parking/terminal-car-park-1",
+   "label": "London Luton Airport — Terminal Car Park 1",
+   "published": "2026-06-22",
+   "retrieved": "2026-12-06"
+  },
+  "ltnTcp2": {
+   "url": "https://www.london-luton.co.uk/parking/terminal-car-park-2",
+   "label": "London Luton Airport — Terminal Car Park 2",
+   "published": "2026-06-22",
+   "retrieved": "2026-12-06"
+  },
+  "ltnMid": {
+   "url": "https://www.london-luton.co.uk/parking/mid-stay-car-park",
+   "label": "London Luton Airport — Mid Stay Car Park",
+   "published": "2026-06-22",
+   "retrieved": "2026-12-06"
+  },
+  "ltnLong": {
+   "url": "https://www.london-luton.co.uk/parking/long-stay-car-park",
+   "label": "London Luton Airport — Long Stay Car Park",
+   "published": "2026-06-22",
+   "retrieved": "2026-12-06"
+  },
+  "manPudo": {
+   "url": "https://www.manchesterairport.co.uk/getting-to-and-from/pick-up-and-drop-off/",
+   "label": "Manchester Airport — Pick Up & Drop Off",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "manTurnUp": {
+   "url": "https://www.manchesterairport.co.uk/parking/turn-up-and-park/",
+   "label": "Manchester Airport — Turn Up & Park",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "manFaq": {
+   "url": "https://www.manchesterairport.co.uk/parking/car-parking-faqs/",
+   "label": "Manchester Airport — Car Parking FAQs",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "manJetParks": {
+   "url": "https://www.manchesterairport.co.uk/parking/jetparks/",
+   "label": "Manchester Airport — JetParks",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "manMultiStorey": {
+   "url": "https://www.manchesterairport.co.uk/parking/multi-storey/",
+   "label": "Manchester Airport — Multi Storey",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "nwiPark": {
+   "url": "https://www.norwichairport.co.uk/car-parking/",
+   "label": "Norwich Airport — Car Parking (Drop Off and Pick Up, Car Park Tariff (not booked))",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "pikParking": {
+   "url": "https://www.glasgowprestwick.com/parking/",
+   "label": "Glasgow Prestwick Airport — Parking (prices as of 01 April 26)",
+   "published": "2026-04-01",
+   "retrieved": "2026-12-06"
+  },
+  "pikTerms": {
+   "url": "https://www.glasgowprestwick.com/parking/car-parking-terms-and-conditions/",
+   "label": "Glasgow Prestwick Airport — Car parking terms and conditions",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "senParking": {
+   "url": "https://londonsouthendairport.com/getting-to-and-from/parking/",
+   "label": "London Southend Airport — Parking",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "senExpress": {
+   "url": "https://londonsouthendairport.com/getting-to-and-from/parking/express-pick-up-drop-off/",
+   "label": "London Southend Airport — Express Pick-up and Drop-off",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "souPudo": {
+   "url": "https://www.southamptonairport.com/to-from/pick-up-drop-off/",
+   "label": "Southampton Airport — Pick up & Drop Off",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "souShort": {
+   "url": "https://www.southamptonairport.com/parking/short-stay-parking/",
+   "label": "Southampton Airport — Short Stay Parking (Turn up prices)",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "souPriority": {
+   "url": "https://www.southamptonairport.com/parking/priority-parking/",
+   "label": "Southampton Airport — Priority Parking (Turn up prices)",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "stnPickUpDropOff": {
+   "url": "https://www.stanstedairport.com/getting-to-and-from/pick-up-and-drop-off/",
+   "label": "London Stansted — Pick Up & Drop Off",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "stnTurnUp": {
+   "url": "https://www.stanstedairport.com/parking/turn-up-and-park/",
+   "label": "London Stansted — Turn Up and Park",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "stnEsdNotice": {
+   "url": "https://www.stanstedairport.com/communication-ticker-page/ticker-notice-4/",
+   "label": "London Stansted — Changes to Express Set Down (ESD)",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "stnEsdTerms": {
+   "url": "https://www.stanstedairport.com/terms-and-conditions/express-set-down/",
+   "label": "London Stansted — Express Set Down Terms and Conditions",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "stnMidStay": {
+   "url": "https://www.stanstedairport.com/parking/mid-stay/",
+   "label": "London Stansted — Mid Stay",
+   "published": null,
+   "retrieved": "2026-12-06"
+  },
+  "stnLongStay": {
+   "url": "https://www.stanstedairport.com/parking/long-stay/",
+   "label": "London Stansted — Long Stay",
+   "published": null,
+   "retrieved": "2026-12-06"
+  }
+ },
+ "classement": {
+  "source": "caa2025",
+  "annee": 2025
+ },
+ "aeroports": [
+  {
+   "id": "man",
+   "code": "MAN",
+   "nom": "Manchester",
+   "ville": "Manchester",
+   "nation": "England",
+   "rang": 3,
+   "passagers": 32061307,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Terminal 2 Drop Off (upper forecourt next to check-in, or lower forecourt on Arrivals level) and Terminal 3 Drop Off; barrierless, ANPR",
+    "grille": [
+     {
+      "a": 5,
+      "prix": 5.5
+     },
+     {
+      "a": 10,
+      "prix": 6.5
+     },
+     {
+      "a": 30,
+      "prix": 25.0
+     }
+    ],
+    "max_minutes": 30,
+    "payer": "Online after exit (pay.manchesterairport.co.uk) by midnight the following day, or AutoPay account; no payment in the zone, no cash",
+    "amende": "£100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days; £100 charge for picking up passengers in the Drop Off zone",
+    "source": "manPudo"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "T2 Express Pick Up (follow signs for P3) and T3 Express Pick Up",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 6.6
+     }
+    ],
+    "max_minutes": 15,
+    "payer": "Online after exit by midnight the following day, or AutoPay account",
+    "amende": "£60 overstay charge beyond 15 minutes; £100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days for non-payment",
+    "source": "manPudo"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Free Drop Off area in JetParks 1 (postcode M90 5AZ), then free shuttle bus to the terminal (one-way)",
+    "minutes_gratuites": 60,
+    "navette": "free shuttle bus 24/7, journeys around 6 minutes, one-way car park to terminal",
+    "source": "manPudo"
+   },
+   "prebook": "Pre-book and save up to 77%; 'we strongly recommend that you book your parking in advance to get the best price'",
+   "notes": "Terminal 1 no longer has its own drop-off (former T1 Multi Storey is now Mid Stay Multi Storey P12 for T2). Drop-off grille identical at T2 and T3. The pick-up figure (£6.60/15 min) equals the first step of the multi-storey turn-up tariff: pick-up is in the P3 / T3 multi-storey area. Blue Badge holders: forecourt drop-off free. No official dated increase found on the airport's own pages (press coverage not used). VAT treatment not stated on the page."
+  },
+  {
+   "id": "stn",
+   "code": "STN",
+   "nom": "London Stansted",
+   "ville": "London",
+   "nation": "England",
+   "rang": 4,
+   "passagers": 29758490,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Express Set Down (barrierless, ANPR), outside the terminal",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 10.0
+     },
+     {
+      "a": 30,
+      "prix": 28.0
+     }
+    ],
+    "max_minutes": 30,
+    "payer": "Online or by phone (03450 175046) by midnight the day after the visit; AutoPay account; no cash, no machines",
+    "amende": "£100 Parking Charge Notice, reduced to £60 if paid within 14 days",
+    "source": "stnPickUpDropOff"
+   },
+   "pickup": {
+    "statut": "car park",
+    "ou": "Short Stay car parks (Green and Blue)",
+    "grille": [
+     {
+      "a": 30,
+      "prix": 13.0
+     },
+     {
+      "a": 60,
+      "prix": 21.0
+     },
+     {
+      "a": 120,
+      "prix": 25.0
+     },
+     {
+      "a": 240,
+      "prix": 38.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Ticket at the barrier; pay at automatic ticket machines in and around the terminal",
+    "amende": "not published",
+    "source": "stnPickUpDropOff"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Mid Stay car park, free for the first 60 minutes, then free shuttle bus to the terminal",
+    "minutes_gratuites": 60,
+    "navette": "free shuttle bus 24/7, about 7 minutes",
+    "source": "stnPickUpDropOff"
+   },
+   "prebook": "we strongly recommend that you book your parking in advance to get the best price; Save up to 80% on parking by booking in advance",
+   "notes": "Express Set Down: no Blue Badge exemption ('All vehicles using the Express Set Down area must pay for their visit'). £28 re-entry charge within 30 minutes applies to Express Set Down. Local residents discount scheme exists (amount not on the page)."
+  },
+  {
+   "id": "ltn",
+   "code": "LTN",
+   "nom": "London Luton",
+   "ville": "Luton",
+   "nation": "England",
+   "rang": 5,
+   "passagers": 17768944,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Drop Off and Pick Up Zone (ground floor of Terminal Car Park 2), about 5 minutes' walk to the terminal",
+    "grille": [
+     {
+      "a": 12,
+      "prix": 9.0
+     },
+     {
+      "chaque": 1,
+      "prix": 1.0,
+      "jusqua": 30
+     }
+    ],
+    "max_minutes": 30,
+    "payer": "Online only (or by phone 0333 200 8608), by midnight the following day; barrier-free ANPR",
+    "amende": "£95 enforcement charge for staying past 30 minutes, reduced to £55 if paid within 14 days",
+    "source": "ltnDropoff"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Drop Off and Pick Up Zone (same area)",
+    "grille": [
+     {
+      "a": 12,
+      "prix": 9.0
+     },
+     {
+      "chaque": 1,
+      "prix": 1.0,
+      "jusqua": 30
+     }
+    ],
+    "max_minutes": 30,
+    "payer": "Online, by midnight the following day",
+    "amende": "£95, reduced to £55 if paid within 14 days (stay past 30 minutes)",
+    "source": "ltnPickup"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay Car Park, free for up to 2 hours, then free shuttle bus to the terminal (Bus Bay B)",
+    "minutes_gratuites": 120,
+    "navette": "free shuttle 24 h a day, every 20 minutes, about 10 minutes",
+    "source": "ltnDropoff"
+   },
+   "prebook": "you can save up to 65% if you pre-book (subject to availability)",
+   "notes": "Contradiction on the official site: the taxi page still says 'The Drop Off Zone is £7 for 10 minutes and £1 per minute thereafter' while the dropping-off, picking-up, parking and passenger-info pages say £9 for 12 minutes; passenger-info says the charge 'is changing to £9 for 12 minutes' without an effective date, so the increase is not recorded in hist. No Blue Badge concession in the Drop Off zone (30 min free in Terminal Car Park 1 instead). Car park gate prices effective from 22 June 2026 (previous prices not published)."
+  },
+  {
+   "id": "lpl",
+   "code": "LPL",
+   "nom": "Liverpool John Lennon",
+   "ville": "Liverpool",
+   "nation": "England",
+   "rang": 11,
+   "passagers": 5611423,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Express Drop Off & Pick Up car park, directly opposite the terminal (barrier car park)",
+    "grille": [
+     {
+      "a": 10,
+      "prix": 7.0
+     },
+     {
+      "a": 20,
+      "prix": 10.0
+     },
+     {
+      "a": 60,
+      "prix": 25.0
+     },
+     {
+      "a": 1440,
+      "prix": 50.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "lplPudo"
+   },
+   "pickup": {
+    "statut": "car park",
+    "ou": "Express Drop Off & Pick Up car park (same tariff as drop-off)",
+    "grille": [
+     {
+      "a": 10,
+      "prix": 7.0
+     },
+     {
+      "a": 20,
+      "prix": 10.0
+     },
+     {
+      "a": 60,
+      "prix": 25.0
+     },
+     {
+      "a": 1440,
+      "prix": 50.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "lplPudo"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Drop Off 2 car park, a short walk from the terminal",
+    "minutes_gratuites": 20,
+    "navette": null,
+    "source": "lplPudo"
+   },
+   "prebook": "Coaches: 'must pre-book online to avoid higher charges'; car parks 'can be booked online'",
+   "notes": "Main site blocked (403); data from the airport's own Help Center (Picking Up & Dropping Off article dated September 1, 2026). Blue Badge: 'Travelling passengers with a valid Blue Badge can claim up to 40 minutes of free parking in our Express Drop Off & Pick Up car park' (refund on request within 28 days). FAQ: 'All prices include VAT AT 20%.' Coaches: pre-booked £20, non pre-booked £35 per drop-off/pick-up; minibus £10/1 h, £15/2 h. Payment method and penalty for the Express zone not stated on readable pages."
+  },
+  {
+   "id": "ema",
+   "code": "EMA",
+   "nom": "East Midlands",
+   "ville": "Castle Donington",
+   "nation": "England",
+   "rang": 14,
+   "passagers": 3955756,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Rapid Drop Off, directly outside the terminal (barrierless, drop off only)",
+    "grille": [
+     {
+      "a": 10,
+      "prix": 8.0
+     },
+     {
+      "chaque": 1,
+      "prix": 1.0,
+      "jusqua": 30
+     }
+    ],
+    "max_minutes": 30,
+    "payer": "Online by midnight the following day, or AutoPay account; payment only after the visit",
+    "amende": "£100 Parking Charge, reduced to £60 if paid within 14 days",
+    "source": "emaPudo"
+   },
+   "pickup": {
+    "statut": "car park",
+    "ou": "Short Stay 1 car park (pick up or drop off, walk to terminal)",
+    "grille": [
+     {
+      "a": 30,
+      "prix": 12.0
+     },
+     {
+      "a": 60,
+      "prix": 14.0
+     },
+     {
+      "a": 120,
+      "prix": 18.0
+     },
+     {
+      "a": 180,
+      "prix": 22.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Token at entry barrier; pay at automatic ticket machines or at the exit barrier by credit/debit card",
+    "amende": "not published",
+    "source": "emaPudo"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay 2 car park, 15-20 minute walk from the terminal (shuttle currently unavailable)",
+    "minutes_gratuites": 60,
+    "navette": "shuttle currently unavailable, expected to resume in spring 2027; 15-20 minute walk",
+    "source": "emaPudo"
+   },
+   "prebook": "Pre-book your parking and save up to 76%",
+   "notes": "The Car Parking FAQs page still carries old, contradictory figures ('Short Stay car park: 30 minutes' stay for £6', 'Short Stay: ... park here for up to 30 mins for free', 'The Rapid Drop off fee is £5 for 15 minutes', 'Rapid drop-off: £8 for 10 minutes and £1 for every minute thereafter'); figures recorded here come from the dedicated Pick Up & Drop Off and Turn Up and Park pages. Mid Stay 3 'each additional day' (£65) is higher than the first-day rate (£50), recorded as published. Lost Chip Coin: full day rate plus £5. FAQ: shuttle to Long Stay 2 'won't operate 1 November - 31 March'."
+  },
+  {
+   "id": "abz",
+   "code": "ABZ",
+   "nom": "Aberdeen",
+   "ville": "Aberdeen",
+   "nation": "Scotland",
+   "rang": 17,
+   "passagers": 2301943,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Express Drop-off, upper forecourt directly outside the main terminal building",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 7.0
+     },
+     {
+      "chaque": 1,
+      "prix": 1.0,
+      "jusqua": 30
+     },
+     {
+      "a": 120,
+      "prix": 50.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Card only (credit/debit, contactless) at the forecourt exit barrier; no card fee",
+    "amende": "not published (over 30 minutes the page sets a flat £50 charge, included in the calculator up to 2 hours)",
+    "source": "abzDropoff"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Express Drop-off, upper forecourt directly outside the main terminal building",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 7.0
+     },
+     {
+      "chaque": 1,
+      "prix": 1.0,
+      "jusqua": 30
+     },
+     {
+      "a": 120,
+      "prix": 50.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Card only (credit/debit, contactless) at the forecourt exit barrier; no card fee",
+    "amende": "not published (over 30 minutes the page sets a flat £50 charge, included in the calculator up to 2 hours)",
+    "source": "abzDropoff"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay car park, free for up to 1 hour, then free shuttle bus to the terminal",
+    "minutes_gratuites": 60,
+    "navette": "free on-demand shuttle bus, usually less than 5 minutes to the terminal",
+    "source": "abzDropoff"
+   },
+   "prebook": "Book in advance and save up to 60% on turn-up prices for a duration greater than 24 hours",
+   "notes": "Express Drop Off: £7 for 15 min, then £1/min to 30 min (i.e. up to £22 at 30 min), then flat £50 beyond 30 min (upper limit of the flat charge not published). The date of the move from £4/10 min (2022) to £7/15 min is not published on any official page found. Blue Badge holders must not use Express Drop Off; 30 min free in Short Stay. All car parks cashless. The 2022 release mentioned free first 10 min for registered EVs; current drop-off page does not mention it (not recorded as current)."
+  },
+  {
+   "id": "jer",
+   "code": "JER",
+   "nom": "Jersey",
+   "ville": "St Peter",
+   "nation": "Jersey",
+   "rang": 18,
+   "passagers": 1453595,
+   "dropoff": {
+    "statut": "not published",
+    "ou": "Passenger drop off zone in front of the Departures Terminal",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "Possible fine or tow-away; contravening an airport direction: fine of level 2 on the Jersey standard scale (amount not stated)",
+    "source": "jerArrivals"
+   },
+   "pickup": {
+    "statut": "car park",
+    "ou": "Arrivals (short stay) parking, immediately in front of the Arrivals Terminal",
+    "grille": [
+     {
+      "chaque": 15,
+      "prix": 1.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Pay on exit with a card or contactless, or at pay machines in the Terminal",
+    "amende": "not published",
+    "source": "jerArrivals"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay car park (3 to 5 minute walk from Departures Terminal), free for the first 45 minutes",
+    "minutes_gratuites": 45,
+    "navette": null,
+    "source": "jerInfo"
+   },
+   "prebook": "Pre-book parking is the best way to plan your travel to the airport ... Promotional rates are only available on pre-booked parking. Overstay charge of £1 per hour on pre-bookings.",
+   "notes": "Lost ticket: charged at current tariffs plus £25 surcharge (T&C). 'Increased our free parking to 45 minutes' is not dated on the official page, so no hist entry. Prices include GST (stated on pre-book page). Jersey is a Crown Dependency, not UK."
+  },
+  {
+   "id": "cwl",
+   "code": "CWL",
+   "nom": "Cardiff",
+   "ville": "Cardiff",
+   "nation": "Wales",
+   "rang": 20,
+   "passagers": 958011,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Drop Off Zone directly outside the terminal",
+    "grille": [
+     {
+      "a": 10,
+      "prix": 4.5
+     },
+     {
+      "chaque": 10,
+      "prix": 4.5
+     }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "cwlPark"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Pick Up Zone",
+    "grille": [
+     {
+      "a": 10,
+      "prix": 4.5
+     },
+     {
+      "a": 20,
+      "prix": 6
+     },
+     {
+      "a": 60,
+      "prix": 9
+     },
+     {
+      "a": 120,
+      "prix": 20
+     },
+     {
+      "a": 1440,
+      "prix": 50
+     }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "cwlPark"
+   },
+   "gratuit": {
+    "statut": "not published",
+    "ou": "",
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "cwlPark"
+   },
+   "prebook": "Parking bookings are processed by our partner, Holiday Extras. You will be redirected to their website to complete your booking.",
+   "notes": "Drop-off: £4.50 per started 10 minutes with no published maximum stay or cap. Pick-up zone tariff runs to multi-day stays. Payment method and penalty for stopping elsewhere are not published on the parking page; the car parking T&C PDF only says the fee is 'displayed on the tariff board at the Car Park'. No dated increase found on official pages."
+  },
+  {
+   "id": "sou",
+   "code": "SOU",
+   "nom": "Southampton",
+   "ville": "Southampton",
+   "nation": "England",
+   "rang": 21,
+   "passagers": 885186,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Pick up & Drop Off zone, ground floor of the short stay multi-storey car park, one-minute walk from the terminal",
+    "grille": [
+     {
+      "a": 20,
+      "prix": 7
+     }
+    ],
+    "max_minutes": 20,
+    "payer": "Credit/debit card or contactless at the exit barrier (card payments only)",
+    "amende": "£80 enforcement charge for stopping outside the car parks, reduced to £50 if paid within 14 days",
+    "source": "souPudo"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Pick up & Drop Off zone, ground floor of the short stay multi-storey car park, one-minute walk from the terminal",
+    "grille": [
+     {
+      "a": 20,
+      "prix": 7
+     }
+    ],
+    "max_minutes": 20,
+    "payer": "Credit/debit card or contactless at the exit barrier (card payments only)",
+    "amende": "£80 enforcement charge for stopping outside the car parks, reduced to £50 if paid within 14 days",
+    "source": "souPudo"
+   },
+   "gratuit": {
+    "statut": "none",
+    "ou": "",
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "souPudo"
+   },
+   "prebook": "Book in advance for some of our most attractive rates and a guaranteed space for a duration greater than 24 hours",
+   "notes": "The £10/£18/£30/£60 table on the pick-up/drop-off page is for bus operators (Information for Bus Operators, Pay With Your Plates), not cars. Blue Badge holders: 30 minutes free in the short stay car park after validation. No dated increase found on official pages."
+  },
+  {
+   "id": "inv",
+   "code": "INV",
+   "nom": "Inverness",
+   "ville": "Inverness",
+   "nation": "Scotland",
+   "rang": 22,
+   "passagers": 821139,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Designated Free Drop Off area in one of the Short Stay car parks (follow green signs), about 5 minutes' walk from the terminal",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 0.0
+     },
+     {
+      "a": 30,
+      "prix": 3.9
+     },
+     {
+      "a": 60,
+      "prix": 10.8
+     },
+     {
+      "a": 180,
+      "prix": 13.7
+     },
+     {
+      "a": 720,
+      "prix": 20.6
+     },
+     {
+      "a": 1440,
+      "prix": 25.1
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Pay-on-foot machines outside the terminal (cash or card) or debit/credit card at the exit barrier",
+    "amende": "not published",
+    "source": "invTariff2026"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Designated Free Drop Off area in one of the Short Stay car parks (follow green signs), about 5 minutes' walk from the terminal",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 0.0
+     },
+     {
+      "a": 30,
+      "prix": 3.9
+     },
+     {
+      "a": 60,
+      "prix": 10.8
+     },
+     {
+      "a": 180,
+      "prix": 13.7
+     },
+     {
+      "a": 720,
+      "prix": 20.6
+     },
+     {
+      "a": 1440,
+      "prix": 25.1
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Pay-on-foot machines outside the terminal (cash or card) or debit/credit card at the exit barrier",
+    "amende": "not published",
+    "source": "invTariff2026"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Free Drop Off area in a Short Stay car park, 15 minutes free, no return within one hour",
+    "minutes_gratuites": 15,
+    "navette": "none (about 5 minutes' walk)",
+    "source": "invInfo"
+   },
+   "prebook": "For best value, pre-book online for the latest price.",
+   "notes": "Operator HIAL. The 2026 PDF's download slug says '2025' but its title reads 'from 1 June 2026'; it was the latest Inverness tariff found on hial.co.uk. Up to 30 min is £3.90 in both 2025 and 2026. The 2026 sheet lists 'Up to 30 mins £3.90' after the free 15 min (2025 wording: '15 to 30 mins'). 'No return within one hour' after a free stay. The 'Premium, Accessible & Drop Off' car park is a charged alternative in front of the terminal. Beyond 24 h short stay/premium scales repeat. Payment: pay-on-foot (cash or card) or card at barrier. [2026-12-06 relecture] Drop-off/pick-up : 15 min gratuites puis tarif Short Stay, codé « charged » avec un premier palier gratuit."
+  },
+  {
+   "id": "sen",
+   "code": "SEN",
+   "nom": "London Southend",
+   "ville": "Southend-on-Sea",
+   "nation": "England",
+   "rang": 23,
+   "passagers": 719513,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Express Pick-up & Drop-off, in the Superior car park directly opposite the terminal",
+    "grille": [
+     {
+      "a": 10,
+      "prix": 8.0
+     }
+    ],
+    "max_minutes": 10,
+    "payer": "Online after exit, by midnight the following day (do not pay in advance)",
+    "amende": "Parking Charge Notice if over 10 minutes or unpaid; amount not published",
+    "source": "senExpress"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Express Pick-up & Drop-off (same area as drop-off)",
+    "grille": [
+     {
+      "a": 10,
+      "prix": 8.0
+     }
+    ],
+    "max_minutes": 10,
+    "payer": "Online after exit, by midnight the following day",
+    "amende": "Parking Charge Notice; amount not published",
+    "source": "senExpress"
+   },
+   "gratuit": {
+    "statut": "not published",
+    "ou": "",
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "senParking"
+   },
+   "prebook": "Save up to 60% when you pre-book",
+   "notes": "Car parks renamed (Superior = Short Stay, Budget = Mid Stay, Standard = Long Stay). No free drop-off option found on the official pages. PCN amount not on the pages read (see parking T&C). 'No stopping' zone with PCNs on approach roads."
+  },
+  {
+   "id": "gci",
+   "code": "GCI",
+   "nom": "Guernsey",
+   "ville": "Forest",
+   "nation": "Guernsey",
+   "rang": 24,
+   "passagers": 689714,
+   "dropoff": {
+    "statut": "not published",
+    "ou": "Drop-off and pick-up zones directly outside the terminal",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "gciParking"
+   },
+   "pickup": {
+    "statut": "not published",
+    "ou": "Drop-off and pick-up zones directly outside the terminal",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "gciParking"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Both airport car parks, close to the terminal: free for the first 30 minutes",
+    "minutes_gratuites": 30,
+    "navette": null,
+    "source": "gciParking"
+   },
+   "prebook": null,
+   "notes": "No charge is mentioned for the kerbside drop-off/pick-up zones, but the page does not say they are free either, hence 'not published'. Lost ticket: tariff plus £10 surcharge (T&C 2026). Guernsey is a Crown Dependency, not UK."
+  },
+  {
+   "id": "pik",
+   "code": "PIK",
+   "nom": "Glasgow Prestwick",
+   "ville": "Prestwick",
+   "nation": "Scotland",
+   "rang": 25,
+   "passagers": 620699,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Drop-off and Pick-up area directly outside the terminal building in Car Park 1",
+    "grille": [
+     {
+      "a": 60,
+      "prix": 4.5
+     },
+     {
+      "a": 120,
+      "prix": 8.5
+     },
+     {
+      "a": 240,
+      "prix": 14.5
+     },
+     {
+      "a": 720,
+      "prix": 21.0
+     },
+     {
+      "a": 1440,
+      "prix": 33.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Cashless: card/contactless at the car park exit barrier or pay stations",
+    "amende": "not published",
+    "source": "pikParking"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Drop-off and Pick-up area directly outside the terminal building in Car Park 1",
+    "grille": [
+     {
+      "a": 60,
+      "prix": 4.5
+     },
+     {
+      "a": 120,
+      "prix": 8.5
+     },
+     {
+      "a": 240,
+      "prix": 14.5
+     },
+     {
+      "a": 720,
+      "prix": 21.0
+     },
+     {
+      "a": 1440,
+      "prix": 33.0
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Cashless: card/contactless at the car park exit barrier or pay stations",
+    "amende": "not published",
+    "source": "pikParking"
+   },
+   "gratuit": {
+    "statut": "none",
+    "ou": "No free drop-off for the general public; Blue Badge holders only: up to 30 minutes free",
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "pikParking"
+   },
+   "prebook": "If pre-booking you must book at least 2 hours in advance.",
+   "notes": "Prices labelled 'Price as of 01 April 26' but previous prices are not published, so no hist entry. Car park 1 is height-limited to 2.2 m. Lost ticket fee £25 (terms). All payments cashless. Penalty for drop-off not published."
+  },
+  {
+   "id": "iom",
+   "code": "IOM",
+   "nom": "Isle of Man (Ronaldsway)",
+   "ville": "Ballasalla",
+   "nation": "Isle of Man",
+   "rang": 26,
+   "passagers": 617015,
+   "dropoff": {
+    "statut": "free",
+    "ou": "Pick-up and drop-off zone directly outside the terminal building",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not applicable",
+    "amende": "Unattended vehicles subject to fixed penalties or removal (amount for the zone not published)",
+    "source": "iomPudo"
+   },
+   "pickup": {
+    "statut": "free",
+    "ou": "Same free zone outside the terminal (no waiting); for waiting, Short Stay Parking free 15 min (Premium) / 30 min (Standard) with disc",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not applicable",
+    "amende": "Unattended vehicles subject to fixed penalties or removal",
+    "source": "iomPudo"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Standard Parking (Green Zone), a short walk to the terminal: free up to 30 minutes with a displayed parking disc (Premium Red Zone: 15 minutes)",
+    "minutes_gratuites": 30,
+    "navette": null,
+    "source": "iomParking"
+   },
+   "prebook": "You can purchase car parking at the airport in advance by pre-booking on the RingGo app (T&C 1.1); no separate online price published.",
+   "notes": "Blue Badge: free up to 1 hour (badge + disc). Failure to pay: 'May result in a £60 penalty or vehicle removal'. No cash: RingGo app/online/phone 01624 825717/info desk card only. No dated official increase readable (gov.im press releases blocked). Isle of Man is a Crown Dependency, not UK."
+  },
+  {
+   "id": "ext",
+   "code": "EXT",
+   "nom": "Exeter",
+   "ville": "Exeter",
+   "nation": "England",
+   "rang": 27,
+   "passagers": 572260,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Drop-off and pick-up bays in Car Park P1, opposite the Main Terminal (P1 short-stay tariff)",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 8
+     },
+     {
+      "a": 30,
+      "prix": 15
+     },
+     {
+      "a": 60,
+      "prix": 15
+     },
+     {
+      "a": 240,
+      "prix": 20
+     },
+     {
+      "a": 720,
+      "prix": 30
+     },
+     {
+      "a": 1440,
+      "prix": 50
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Card payment machine at the exit barrier or other payment methods at the pay stations",
+    "amende": "not published",
+    "source": "extPark"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Drop-off and pick-up bays in Car Park P1, opposite the Main Terminal (P1 short-stay tariff)",
+    "grille": [
+     {
+      "a": 15,
+      "prix": 8
+     },
+     {
+      "a": 30,
+      "prix": 15
+     },
+     {
+      "a": 60,
+      "prix": 15
+     },
+     {
+      "a": 240,
+      "prix": 20
+     },
+     {
+      "a": 720,
+      "prix": 30
+     },
+     {
+      "a": 1440,
+      "prix": 50
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Card payment machine at the exit barrier or other payment methods at the pay stations",
+    "amende": "not published",
+    "source": "extPark"
+   },
+   "gratuit": {
+    "statut": "free",
+    "ou": "Car Park P4, free for up to 30 minutes for dropping off or picking up",
+    "minutes_gratuites": 30,
+    "navette": null,
+    "source": "extPark"
+   },
+   "prebook": "Whether you're heading off on holiday or travelling for business, enjoy the peace of mind that comes with pre-booking your official airport parking with us. [...] Book as early as possible to secure the best rates",
+   "notes": "Access mode of car parks (walk/shuttle) is not stated on the page; 'walk' assumed (on-site car parks, no shuttle mentioned). Blue Badge holders: up to 4 hours at the 15-minute rate in P1/P2 after validation. No price history found on official pages. Viewing in P4: £5 for up to 4 hours (special events)."
+  },
+  {
+   "id": "nwi",
+   "code": "NWI",
+   "nom": "Norwich",
+   "ville": "Norwich",
+   "nation": "England",
+   "rang": 28,
+   "passagers": 446052,
+   "dropoff": {
+    "statut": "charged",
+    "ou": "Designated drop-off lane in Car Park 1 (Short Stay), in front of the terminal",
+    "grille": [
+     {
+      "a": 20,
+      "prix": 8
+     },
+     {
+      "a": 60,
+      "prix": 15
+     },
+     {
+      "a": 240,
+      "prix": 20
+     },
+     {
+      "a": 720,
+      "prix": 30
+     },
+     {
+      "a": 1440,
+      "prix": 50
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Contactless, debit or credit card only: pay stations (pick-up/drop-off area, Arrivals), Departures Information Desk, or card at the exit barrier",
+    "amende": "penalty charge from Vehicle Control Services Limited for stopping outside Car Park 1; amount not published",
+    "source": "nwiPark"
+   },
+   "pickup": {
+    "statut": "charged",
+    "ou": "Designated drop-off lane in Car Park 1 (Short Stay), in front of the terminal",
+    "grille": [
+     {
+      "a": 20,
+      "prix": 8
+     },
+     {
+      "a": 60,
+      "prix": 15
+     },
+     {
+      "a": 240,
+      "prix": 20
+     },
+     {
+      "a": 720,
+      "prix": 30
+     },
+     {
+      "a": 1440,
+      "prix": 50
+     }
+    ],
+    "max_minutes": null,
+    "payer": "Contactless, debit or credit card only: pay stations (pick-up/drop-off area, Arrivals), Departures Information Desk, or card at the exit barrier",
+    "amende": "penalty charge from Vehicle Control Services Limited for stopping outside Car Park 1; amount not published",
+    "source": "nwiPark"
+   },
+   "gratuit": {
+    "statut": "not published",
+    "ou": "",
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "nwiPark"
+   },
+   "prebook": "If you’re not able to pre-book your parking, you can simply turn-up and park. However, if you want to guarantee your space then we do recommend that you pre-book.",
+   "notes": "No free drop-off option published. Car park access mode not stated; 'walk' assumed. Blue Badge holders: up to 4 hours at the 20-minute rate in Car Park 1 after validation. Pre-booked overstay: £30 per day or part thereof. No price history found on official pages."
+  }
+ ],
+ "parkings": [
+  {
+   "id": "abz-short",
+   "aeroport": "abz",
+   "nom": "Short Stay (multi-storey)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 20,
+     "prix": 8.0
+    },
+    {
+     "a": 60,
+     "prix": 15.0
+    },
+    {
+     "a": 90,
+     "prix": 20.0
+    },
+    {
+     "a": 240,
+     "prix": 30.0
+    },
+    {
+     "a": 1440,
+     "prix": 60.0
+    }
+   ],
+   "jour": null,
+   "source": "abzShort",
+   "note": "Turn-up price; no rate published beyond 24 hours. Blue Badge holders: 30 minutes free in this car park. Coach tariffs separate (20 min £10, 1 h £18, 90 min £22, up to 4 h £45)."
+  },
+  {
+   "id": "abz-long",
+   "aeroport": "abz",
+   "nom": "Long Stay",
+   "type": "long",
+   "acces": "shuttle",
+   "grille": [
+    {
+     "a": 60,
+     "prix": 0.0
+    },
+    {
+     "a": 90,
+     "prix": 35.0
+    },
+    {
+     "a": 240,
+     "prix": 35.0
+    },
+    {
+     "a": 1440,
+     "prix": 35.0
+    },
+    {
+     "a": 2880,
+     "prix": 60.0
+    },
+    {
+     "a": 4320,
+     "prix": 80.0
+    },
+    {
+     "a": 5760,
+     "prix": 96.0
+    },
+    {
+     "a": 7200,
+     "prix": 105.0
+    },
+    {
+     "a": 8640,
+     "prix": 115.0
+    },
+    {
+     "a": 10080,
+     "prix": 125.0
+    }
+   ],
+   "jour": 10.0,
+   "source": "abzLong",
+   "note": "Turn-up price at the barrier; first hour free; free on-demand shuttle (<5 min)."
+  },
+  {
+   "id": "ema-ss1",
+   "aeroport": "ema",
+   "nom": "Short Stay 1",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 12.0
+    },
+    {
+     "a": 60,
+     "prix": 14.0
+    },
+    {
+     "a": 120,
+     "prix": 18.0
+    },
+    {
+     "a": 180,
+     "prix": 22.0
+    },
+    {
+     "a": 1440,
+     "prix": 59.0
+    }
+   ],
+   "jour": 59.0,
+   "source": "emaTurnUp",
+   "note": "drive-up price; online price may be lower; Blue Badge holders free up to 30 minutes"
+  },
+  {
+   "id": "ema-ms3",
+   "aeroport": "ema",
+   "nom": "Mid Stay 3",
+   "type": "mid",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 1440,
+     "prix": 50.0
+    },
+    {
+     "a": 2880,
+     "prix": 100.0
+    },
+    {
+     "a": 4320,
+     "prix": 135.0
+    }
+   ],
+   "jour": 65.0,
+   "source": "emaTurnUp",
+   "note": "drive-up price; 5-7 minute walk; online price may be lower"
+  },
+  {
+   "id": "ext-p1",
+   "aeroport": "ext",
+   "nom": "Car Park P1",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 15,
+     "prix": 8
+    },
+    {
+     "a": 30,
+     "prix": 15
+    },
+    {
+     "a": 60,
+     "prix": 15
+    },
+    {
+     "a": 240,
+     "prix": 20
+    },
+    {
+     "a": 720,
+     "prix": 30
+    },
+    {
+     "a": 1440,
+     "prix": 50
+    }
+   ],
+   "jour": 50,
+   "source": "extPark",
+   "note": "drive-up (non-booked) price; online price may be lower"
+  },
+  {
+   "id": "ext-p2",
+   "aeroport": "ext",
+   "nom": "Car Park P2",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 15,
+     "prix": 15
+    },
+    {
+     "a": 30,
+     "prix": 15
+    },
+    {
+     "a": 60,
+     "prix": 15
+    },
+    {
+     "a": 240,
+     "prix": 20
+    },
+    {
+     "a": 720,
+     "prix": 30
+    },
+    {
+     "a": 1440,
+     "prix": 40
+    }
+   ],
+   "jour": 40,
+   "source": "extPark",
+   "note": "drive-up (non-booked) price; online price may be lower"
+  },
+  {
+   "id": "ext-p3",
+   "aeroport": "ext",
+   "nom": "Car Park P3",
+   "type": "long",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 1440,
+     "prix": 30
+    },
+    {
+     "a": 2880,
+     "prix": 55
+    },
+    {
+     "a": 4320,
+     "prix": 70
+    },
+    {
+     "a": 5760,
+     "prix": 100
+    },
+    {
+     "a": 7200,
+     "prix": 130
+    }
+   ],
+   "jour": 30,
+   "source": "extPark",
+   "note": "drive-up (non-booked) price; day-based only; walking access not stated on the page"
+  },
+  {
+   "id": "ext-p4",
+   "aeroport": "ext",
+   "nom": "Car Park P4",
+   "type": "long",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 0
+    },
+    {
+     "a": 60,
+     "prix": 2
+    },
+    {
+     "a": 240,
+     "prix": 5
+    },
+    {
+     "a": 720,
+     "prix": 12
+    },
+    {
+     "a": 1440,
+     "prix": 25
+    }
+   ],
+   "jour": 30,
+   "source": "extPark",
+   "note": "drive-up (non-booked) price; first 30 minutes free"
+  },
+  {
+   "id": "gci-carparks",
+   "aeroport": "gci",
+   "nom": "Airport car parks (short stay / long stay tariff)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 0
+    },
+    {
+     "a": 60,
+     "prix": 2
+    },
+    {
+     "a": 120,
+     "prix": 3
+    },
+    {
+     "a": 360,
+     "prix": 5
+    },
+    {
+     "a": 720,
+     "prix": 10
+    },
+    {
+     "a": 1080,
+     "prix": 15
+    },
+    {
+     "a": 1440,
+     "prix": 20
+    },
+    {
+     "a": 2160,
+     "prix": 30
+    },
+    {
+     "a": 2880,
+     "prix": 40
+    },
+    {
+     "a": 4320,
+     "prix": 60
+    }
+   ],
+   "jour": 12,
+   "source": "gciParking",
+   "note": "Single tariff for both car parks; pay at terminal pay stations before leaving (cash, card, contactless)."
+  },
+  {
+   "id": "inv-premium",
+   "aeroport": "inv",
+   "nom": "Premium, Accessible & Drop Off car park (in front of terminal)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 3.9
+    },
+    {
+     "a": 60,
+     "prix": 10.8
+    },
+    {
+     "a": 180,
+     "prix": 13.7
+    },
+    {
+     "a": 720,
+     "prix": 20.6
+    },
+    {
+     "a": 1440,
+     "prix": 25.1
+    }
+   ],
+   "jour": null,
+   "source": "invTariff2026",
+   "note": "Charged from the first minute (no free period). Beyond 24 h the scale repeats ('as per above tariff'), so jour left null. Special Assistance users: 20 minutes free (info page)."
+  },
+  {
+   "id": "inv-short",
+   "aeroport": "inv",
+   "nom": "Short Stay",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 3.9
+    },
+    {
+     "a": 60,
+     "prix": 10.8
+    },
+    {
+     "a": 180,
+     "prix": 13.7
+    },
+    {
+     "a": 720,
+     "prix": 20.6
+    },
+    {
+     "a": 1440,
+     "prix": 25.1
+    }
+   ],
+   "jour": null,
+   "source": "invTariff2026",
+   "note": "Beyond 24 h the scale repeats; jour null."
+  },
+  {
+   "id": "inv-long",
+   "aeroport": "inv",
+   "nom": "Long Stay (not pre-booked)",
+   "type": "long",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 5760,
+     "prix": 59.0
+    },
+    {
+     "a": 7200,
+     "prix": 71.0
+    },
+    {
+     "a": 8640,
+     "prix": 82.0
+    },
+    {
+     "a": 10080,
+     "prix": 94.0
+    },
+    {
+     "a": 11520,
+     "prix": 105.0
+    },
+    {
+     "a": 12960,
+     "prix": 115.0
+    },
+    {
+     "a": 14400,
+     "prix": 123.0
+    },
+    {
+     "a": 15840,
+     "prix": 134.0
+    },
+    {
+     "a": 17280,
+     "prix": 145.0
+    },
+    {
+     "a": 18720,
+     "prix": 155.0
+    },
+    {
+     "a": 20160,
+     "prix": 172.0
+    }
+   ],
+   "jour": 12.0,
+   "source": "invTariff2026",
+   "note": "About 10 minutes' walk to the terminal; minimum charge £59 (up to 4 days)."
+  },
+  {
+   "id": "iom-premium",
+   "aeroport": "iom",
+   "nom": "Premium Parking (Red Zone, RingGo 35800)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 15,
+     "prix": 0
+    },
+    {
+     "a": 120,
+     "prix": 3
+    },
+    {
+     "a": 240,
+     "prix": 5
+    },
+    {
+     "a": 360,
+     "prix": 6
+    },
+    {
+     "a": 480,
+     "prix": 8
+    },
+    {
+     "a": 720,
+     "prix": 12
+    },
+    {
+     "a": 960,
+     "prix": 15
+    },
+    {
+     "a": 1440,
+     "prix": 17
+    },
+    {
+     "a": 2880,
+     "prix": 24
+    },
+    {
+     "a": 4320,
+     "prix": 31
+    },
+    {
+     "a": 5760,
+     "prix": 37
+    },
+    {
+     "a": 7200,
+     "prix": 43
+    },
+    {
+     "a": 8640,
+     "prix": 49
+    },
+    {
+     "a": 10080,
+     "prix": 54
+    },
+    {
+     "a": 11520,
+     "prix": 59
+    },
+    {
+     "a": 12960,
+     "prix": 64
+    },
+    {
+     "a": 14400,
+     "prix": 69
+    },
+    {
+     "a": 15840,
+     "prix": 74
+    },
+    {
+     "a": 17280,
+     "prix": 79
+    },
+    {
+     "a": 18720,
+     "prix": 84
+    },
+    {
+     "a": 20160,
+     "prix": 89
+    },
+    {
+     "a": 21600,
+     "prix": 94
+    },
+    {
+     "a": 23040,
+     "prix": 99
+    },
+    {
+     "a": 24480,
+     "prix": 104
+    },
+    {
+     "a": 25920,
+     "prix": 109
+    },
+    {
+     "a": 27360,
+     "prix": 114
+    },
+    {
+     "a": 28800,
+     "prix": 119
+    },
+    {
+     "a": 129600,
+     "prix": 120
+    }
+   ],
+   "jour": null,
+   "source": "iomParking",
+   "note": "Turn-up-and-pay via RingGo/phone/info desk (card only); payment in advance. Beyond 90 days not covered."
+  },
+  {
+   "id": "iom-standard",
+   "aeroport": "iom",
+   "nom": "Standard Parking (Green Zone, RingGo 35801)",
+   "type": "long",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 0
+    },
+    {
+     "a": 120,
+     "prix": 2.5
+    },
+    {
+     "a": 240,
+     "prix": 4
+    },
+    {
+     "a": 480,
+     "prix": 5
+    },
+    {
+     "a": 720,
+     "prix": 7.5
+    },
+    {
+     "a": 960,
+     "prix": 11
+    },
+    {
+     "a": 1440,
+     "prix": 15
+    },
+    {
+     "a": 2880,
+     "prix": 20
+    },
+    {
+     "a": 4320,
+     "prix": 26
+    },
+    {
+     "a": 5760,
+     "prix": 32
+    },
+    {
+     "a": 7200,
+     "prix": 38
+    },
+    {
+     "a": 8640,
+     "prix": 44
+    },
+    {
+     "a": 10080,
+     "prix": 50
+    },
+    {
+     "a": 11520,
+     "prix": 55
+    },
+    {
+     "a": 12960,
+     "prix": 60
+    },
+    {
+     "a": 14400,
+     "prix": 65
+    },
+    {
+     "a": 15840,
+     "prix": 70
+    },
+    {
+     "a": 17280,
+     "prix": 75
+    },
+    {
+     "a": 18720,
+     "prix": 80
+    },
+    {
+     "a": 20160,
+     "prix": 85
+    },
+    {
+     "a": 129600,
+     "prix": 90
+    }
+   ],
+   "jour": null,
+   "source": "iomParking",
+   "note": "'Up to 6 hours: Not available' read as 4-8 hours = £5.00. Motorbikes half-price standard tariff. Beyond 90 days not covered."
+  },
+  {
+   "id": "jer-arrivals",
+   "aeroport": "jer",
+   "nom": "Arrivals parking (short stay)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "chaque": 15,
+     "prix": 1.0
+    }
+   ],
+   "jour": null,
+   "source": "jerArrivals",
+   "note": "No daily cap published."
+  },
+  {
+   "id": "jer-departures",
+   "aeroport": "jer",
+   "nom": "Departures car park",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "chaque": 60,
+     "prix": 1.0
+    }
+   ],
+   "jour": null,
+   "source": "jerInfo",
+   "note": "Drive-up rate; promotional rates only on pre-booked parking. No daily cap published."
+  },
+  {
+   "id": "jer-long",
+   "aeroport": "jer",
+   "nom": "Long Stay car park",
+   "type": "long",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 45,
+     "prix": 0
+    },
+    {
+     "chaque": 60,
+     "prix": 1.0
+    }
+   ],
+   "jour": null,
+   "source": "jerInfo",
+   "note": "Ambiguous: page does not say whether hourly charging after 45 min counts from entry or from minute 45; grille assumes £1 per started hour after the free 45 min. No daily cap published."
+  },
+  {
+   "id": "lpl-express",
+   "aeroport": "lpl",
+   "nom": "Express Drop Off & Pick Up",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 10,
+     "prix": 7.0
+    },
+    {
+     "a": 20,
+     "prix": 10.0
+    },
+    {
+     "a": 60,
+     "prix": 25.0
+    },
+    {
+     "a": 1440,
+     "prix": 50.0
+    }
+   ],
+   "jour": 50.0,
+   "source": "lplPudo",
+   "note": "pick-up/drop-off car park opposite the terminal; Blue Badge holders can reclaim up to 40 minutes"
+  },
+  {
+   "id": "lpl-dropoff2",
+   "aeroport": "lpl",
+   "nom": "Drop Off 2",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 20,
+     "prix": 0.0
+    },
+    {
+     "a": 60,
+     "prix": 8.0
+    },
+    {
+     "a": 120,
+     "prix": 20.0
+    },
+    {
+     "a": 1440,
+     "prix": 60.0
+    }
+   ],
+   "jour": 50.0,
+   "source": "lplPudo",
+   "note": "free 20 minutes only once every 2 hours (re-entry within 2 hours: minimum £8)"
+  },
+  {
+   "id": "ltn-tcp1",
+   "aeroport": "ltn",
+   "nom": "Terminal Car Park 1",
+   "type": "multi",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 15.0
+    },
+    {
+     "a": 60,
+     "prix": 21.5
+    },
+    {
+     "a": 180,
+     "prix": 30.5
+    },
+    {
+     "a": 300,
+     "prix": 39.0
+    },
+    {
+     "a": 540,
+     "prix": 61.0
+    },
+    {
+     "a": 1440,
+     "prix": 75.0
+    }
+   ],
+   "jour": 75.0,
+   "source": "ltnTcp1",
+   "note": "Closed 2 November to 15 December (2026) for maintenance per passenger-info page. Gate price."
+  },
+  {
+   "id": "ltn-tcp2",
+   "aeroport": "ltn",
+   "nom": "Terminal Car Park 2",
+   "type": "multi",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 15.0
+    },
+    {
+     "a": 60,
+     "prix": 21.5
+    },
+    {
+     "a": 180,
+     "prix": 30.5
+    },
+    {
+     "a": 300,
+     "prix": 39.0
+    },
+    {
+     "a": 540,
+     "prix": 61.0
+    },
+    {
+     "a": 1440,
+     "prix": 75.0
+    }
+   ],
+   "jour": 75.0,
+   "source": "ltnTcp2",
+   "note": "Gate price."
+  },
+  {
+   "id": "ltn-mid",
+   "aeroport": "ltn",
+   "nom": "Mid Stay Car Park",
+   "type": "mid",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 60,
+     "prix": 15.0
+    }
+   ],
+   "jour": 40.0,
+   "source": "ltnMid",
+   "note": "Ambiguous: the page gives no price for 1 h to 24 h; '£40 each subsequent day & part of a day' presumably applies from 60 minutes onwards."
+  },
+  {
+   "id": "ltn-long",
+   "aeroport": "ltn",
+   "nom": "Long Stay Car Park",
+   "type": "long",
+   "acces": "shuttle",
+   "grille": [
+    {
+     "a": 120,
+     "prix": 0.0
+    },
+    {
+     "a": 180,
+     "prix": 7.0
+    },
+    {
+     "a": 1440,
+     "prix": 35.0
+    }
+   ],
+   "jour": 35.0,
+   "source": "ltnLong",
+   "note": "3 h to 24 h read as 'First day £35'."
+  },
+  {
+   "id": "man-t2-west-ms",
+   "aeroport": "man",
+   "nom": "T2 West Multi Storey (P3)",
+   "type": "multi",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 15,
+     "prix": 6.6
+    },
+    {
+     "a": 30,
+     "prix": 8.6
+    },
+    {
+     "a": 45,
+     "prix": 10.1
+    },
+    {
+     "a": 60,
+     "prix": 13.2
+    },
+    {
+     "a": 120,
+     "prix": 21.9
+    },
+    {
+     "a": 180,
+     "prix": 32.9
+    },
+    {
+     "a": 1440,
+     "prix": 63.4
+    }
+   ],
+   "jour": 63.4,
+   "source": "manTurnUp",
+   "note": "Turn Up & Park tab 'T2 West Multi Storey and Pick Up'; barrierless, pay online by midnight the day after; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
+  },
+  {
+   "id": "man-t3-ms",
+   "aeroport": "man",
+   "nom": "T3 Multi Storey (P14)",
+   "type": "multi",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 15,
+     "prix": 6.6
+    },
+    {
+     "a": 30,
+     "prix": 8.6
+    },
+    {
+     "a": 45,
+     "prix": 10.1
+    },
+    {
+     "a": 60,
+     "prix": 13.2
+    },
+    {
+     "a": 120,
+     "prix": 21.9
+    },
+    {
+     "a": 180,
+     "prix": 32.9
+    },
+    {
+     "a": 1440,
+     "prix": 63.4
+    }
+   ],
+   "jour": 63.4,
+   "source": "manTurnUp",
+   "note": "Turn Up & Park tab 'T3 Multi Storey Pick Up'; token at entry barrier, pay at machines or at exit barrier; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
+  },
+  {
+   "id": "nwi-cp1",
+   "aeroport": "nwi",
+   "nom": "Car Park 1 (Short Stay)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 20,
+     "prix": 8
+    },
+    {
+     "a": 60,
+     "prix": 15
+    },
+    {
+     "a": 240,
+     "prix": 20
+    },
+    {
+     "a": 720,
+     "prix": 30
+    },
+    {
+     "a": 1440,
+     "prix": 50
+    }
+   ],
+   "jour": 50,
+   "source": "nwiPark",
+   "note": "drive-up (not booked) price; 'Prices are displayed at car park entrances and may be subject to change.'"
+  },
+  {
+   "id": "nwi-cp2",
+   "aeroport": "nwi",
+   "nom": "Car Park 2 (Long Stay)",
+   "type": "long",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 10
+    },
+    {
+     "a": 60,
+     "prix": 10
+    },
+    {
+     "a": 120,
+     "prix": 10
+    },
+    {
+     "a": 240,
+     "prix": 10
+    },
+    {
+     "a": 720,
+     "prix": 35
+    },
+    {
+     "a": 1440,
+     "prix": 35
+    },
+    {
+     "a": 2880,
+     "prix": 50
+    },
+    {
+     "a": 4320,
+     "prix": 75
+    },
+    {
+     "a": 5760,
+     "prix": 105
+    },
+    {
+     "a": 7200,
+     "prix": 135
+    }
+   ],
+   "jour": 30,
+   "source": "nwiPark",
+   "note": "drive-up (not booked) price; walk/shuttle not stated on the page"
+  },
+  {
+   "id": "pik-cp1",
+   "aeroport": "pik",
+   "nom": "Car Park One (Premium)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 1440,
+     "prix": 42.0
+    },
+    {
+     "a": 2880,
+     "prix": 60.0
+    },
+    {
+     "a": 4320,
+     "prix": 74.0
+    },
+    {
+     "a": 5760,
+     "prix": 86.5
+    },
+    {
+     "a": 7200,
+     "prix": 98.5
+    },
+    {
+     "a": 8640,
+     "prix": 109.5
+    },
+    {
+     "a": 10080,
+     "prix": 120.0
+    },
+    {
+     "a": 11520,
+     "prix": 129.0
+    }
+   ],
+   "jour": 9.0,
+   "source": "pikParking",
+   "note": "Turn-up price; directly in front of the terminal. Stays under 24 h: the Drop Off and Pick Up Gate tariff (same car park) is the hourly scale."
+  },
+  {
+   "id": "pik-cp2",
+   "aeroport": "pik",
+   "nom": "Car Park Two",
+   "type": "mid",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 1440,
+     "prix": 37.5
+    },
+    {
+     "a": 2880,
+     "prix": 44.5
+    },
+    {
+     "a": 4320,
+     "prix": 66.5
+    },
+    {
+     "a": 5760,
+     "prix": 75.5
+    },
+    {
+     "a": 7200,
+     "prix": 85.5
+    },
+    {
+     "a": 8640,
+     "prix": 94.5
+    },
+    {
+     "a": 10080,
+     "prix": 103.5
+    },
+    {
+     "a": 11520,
+     "prix": 112.0
+    }
+   ],
+   "jour": 8.0,
+   "source": "pikParking",
+   "note": "Turn-up price; two-minute walk to the terminal. 2→3 days jump (£44.50→£66.50) is as published."
+  },
+  {
+   "id": "sen-superior",
+   "aeroport": "sen",
+   "nom": "Superior (formerly Short Stay)",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 10,
+     "prix": 25.0
+    },
+    {
+     "a": 1440,
+     "prix": 80.0
+    }
+   ],
+   "jour": 80.0,
+   "source": "senParking",
+   "note": "Turn up and park, pay at machines or exit barrier."
+  },
+  {
+   "id": "sen-budget",
+   "aeroport": "sen",
+   "nom": "Budget (formerly Mid Stay)",
+   "type": "mid",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 12.0
+    },
+    {
+     "a": 60,
+     "prix": 25.0
+    },
+    {
+     "a": 120,
+     "prix": 35.0
+    },
+    {
+     "a": 1440,
+     "prix": 50.0
+    }
+   ],
+   "jour": null,
+   "source": "senParking",
+   "note": "No extra-day rate published for drive-up."
+  },
+  {
+   "id": "sen-standard",
+   "aeroport": "sen",
+   "nom": "Standard (formerly Long Stay)",
+   "type": "long",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 1440,
+     "prix": 55.0
+    }
+   ],
+   "jour": null,
+   "source": "senParking",
+   "note": "No extra-day rate published for drive-up."
+  },
+  {
+   "id": "sen-premium",
+   "aeroport": "sen",
+   "nom": "Premium",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 1440,
+     "prix": 70.0
+    }
+   ],
+   "jour": null,
+   "source": "senParking",
+   "note": "No extra-day rate published for drive-up. Evening special £10 until 3am after 5pm is pre-book."
+  },
+  {
+   "id": "sou-short",
+   "aeroport": "sou",
+   "nom": "Short Stay (multi-storey)",
+   "type": "multi",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 20,
+     "prix": 7
+    },
+    {
+     "a": 60,
+     "prix": 15
+    },
+    {
+     "a": 90,
+     "prix": 20
+    },
+    {
+     "a": 240,
+     "prix": 30
+    },
+    {
+     "a": 1440,
+     "prix": 60
+    },
+    {
+     "a": 2880,
+     "prix": 115
+    },
+    {
+     "a": 4320,
+     "prix": 170
+    },
+    {
+     "a": 5760,
+     "prix": 225
+    }
+   ],
+   "jour": null,
+   "source": "souShort",
+   "note": "turn-up price; 1-3 minute walk; tariff beyond 4 days not published"
+  },
+  {
+   "id": "sou-priority",
+   "aeroport": "sou",
+   "nom": "Priority Parking",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 1440,
+     "prix": 65
+    }
+   ],
+   "jour": 65,
+   "source": "souPriority",
+   "note": "turn-up price; 60 second walk to the terminal"
+  },
+  {
+   "id": "stn-short-blue-green",
+   "aeroport": "stn",
+   "nom": "Short Stay Blue and Green",
+   "type": "short",
+   "acces": "walk",
+   "grille": [
+    {
+     "a": 30,
+     "prix": 13.0
+    },
+    {
+     "a": 60,
+     "prix": 21.0
+    },
+    {
+     "a": 120,
+     "prix": 25.0
+    },
+    {
+     "a": 240,
+     "prix": 38.0
+    },
+    {
+     "a": 1440,
+     "prix": 70.0
+    }
+   ],
+   "jour": 70.0,
+   "source": "stnTurnUp",
+   "note": "Steps up to 4 h from the Pick Up & Drop Off page; 4–24 h step (£70) inferred from the Turn Up & Park 24-hour price, the site does not state the 4–24 h band explicitly. Drive-up price; pre-booked online price may be lower."
+  },
+  {
+   "id": "stn-mid",
+   "aeroport": "stn",
+   "nom": "Mid Stay",
+   "type": "mid",
+   "acces": "shuttle",
+   "grille": [
+    {
+     "a": 60,
+     "prix": 0.0
+    },
+    {
+     "a": 120,
+     "prix": 5.0
+    },
+    {
+     "a": 1440,
+     "prix": 48.0
+    }
+   ],
+   "jour": 48.0,
+   "source": "stnTurnUp",
+   "note": "'Day rate' after 2 h read as the £48 Turn Up & Park 24-hour price. £48 re-entry charge within 1 hour. Subject to availability."
+  }
+ ],
+ "historique": [
+  {
+   "date": "2026-06-01",
+   "aeroport": "inv",
+   "nom": "Inverness",
+   "quoi": "Short stay, 12 to 24 hours",
+   "avant": "30-60 min £10.50; 1-3 h £13.20; 3-12 h £19.80; 12-24 h £24.20",
+   "apres": "30-60 min £10.80; 1-3 h £13.70; 3-12 h £20.60; 12-24 h £25.10",
+   "source": "invTariff2026",
+   "montants": [
+    24.2,
+    25.1
+   ]
+  },
+  {
+   "date": "2026-06-01",
+   "aeroport": "inv",
+   "nom": "Inverness",
+   "quoi": "Long Stay without booking, 4 days",
+   "avant": "4 days £57; 7 days £90; 14 days £165",
+   "apres": "4 days £59; 7 days £94; 14 days £172",
+   "source": "invTariff2026",
+   "montants": [
+    57,
+    59
+   ]
+  },
+  {
+   "date": "2026-03-19",
+   "aeroport": "stn",
+   "nom": "London Stansted",
+   "quoi": "Express Set Down charge",
+   "avant": "not published",
+   "apres": "£10 up to 15 minutes, £28 over 15 minutes",
+   "source": "stnEsdNotice",
+   "montants": null
+  },
+  {
+   "date": "2025-06-09",
+   "aeroport": "inv",
+   "nom": "Inverness",
+   "quoi": "Short stay, 15 to 30 minutes",
+   "avant": "10 min free; £3.85; £10.45",
+   "apres": "15 min free; £3.90; £10.50",
+   "source": "invTariff2025b",
+   "montants": [
+    3.85,
+    3.9
+   ]
+  },
+  {
+   "date": "2022-02-01",
+   "aeroport": "abz",
+   "nom": "Aberdeen",
+   "quoi": "Express Drop Off, 10 minutes",
+   "avant": "£3 for 10 minutes",
+   "apres": "£4 for 10 minutes",
+   "source": "abzPress2022",
+   "montants": [
+    3,
+    4
+   ]
+  },
+  {
+   "date": "2021-11-01",
+   "aeroport": "lhr",
+   "nom": "Heathrow",
+   "quoi": "Terminal drop-off charge introduced",
+   "avant": "no charge",
+   "apres": "£5 flat fee per visit",
+   "source": "lhrPress2021",
+   "montants": [
+    0,
+    5
+   ]
+  },
+  {
+   "date": "2021-03-08",
+   "aeroport": "lgw",
+   "nom": "Gatwick",
+   "quoi": "North Terminal drop-off charge introduced, 10 minutes",
+   "avant": "no charge",
+   "apres": "£5 for 10 minutes, £1 per additional minute up to 20 minutes, max £25, max stay 30 min",
+   "source": "lgwPress2021",
+   "montants": [
+    0,
+    5
+   ]
+  }
+ ],
+ "retires": [
+  {
+   "aeroport": "abz",
+   "nom": "Offshore Parking",
+   "raison": "only 'from £4.00 per day' published, no drive-up tariff"
+  },
+  {
+   "aeroport": "abz",
+   "nom": "Long Stay pre-booked ('1-week Long Stay parking starts at £49.99')",
+   "raison": "online dynamic price"
+  },
+  {
+   "aeroport": "cwl",
+   "nom": "Car Park 1 (formerly Short Stay)",
+   "raison": "no drive-up tariff published; prices only in the Holiday Extras booking tool"
+  },
+  {
+   "aeroport": "cwl",
+   "nom": "Car Park 2 (formerly Long Stay)",
+   "raison": "no drive-up tariff published; prices only in the booking tool"
+  },
+  {
+   "aeroport": "cwl",
+   "nom": "Premium Parking",
+   "raison": "price only in the booking tool"
+  },
+  {
+   "aeroport": "cwl",
+   "nom": "Express Parking",
+   "raison": "price only in the booking tool"
+  },
+  {
+   "aeroport": "ema",
+   "nom": "JetParks 1 & 2, other Short Stay / Mid Stay car parks, Long Stay",
+   "raison": "only 'From £' pre-book prices"
+  },
+  {
+   "aeroport": "ema",
+   "nom": "Meet & Greet",
+   "raison": "price only in the booking tool"
+  },
+  {
+   "aeroport": "ema",
+   "nom": "Long Stay 2 (turn-up)",
+   "raison": "only the pick-up and drop-off use is priced (free 60 minutes, then £1 a minute); no daily turn-up tariff"
+  },
+  {
+   "aeroport": "jer",
+   "nom": "Premium Parking",
+   "raison": "pre-book only, price only in the booking tool"
+  },
+  {
+   "aeroport": "jer",
+   "nom": "Pre-booked Departures/Long Stay",
+   "raison": "dynamic online prices"
+  },
+  {
+   "aeroport": "lpl",
+   "nom": "Multi Storey (Short Stay), Long Stay, Park Smart, Meet & Greet, Fast Track",
+   "raison": "drive-up tariffs not readable (main site blocked); Help Center only lists overstay fees for booked parking (£15/£15/£20/£25/£40 per 24 h), not drive-up tariffs"
+  },
+  {
+   "aeroport": "ltn",
+   "nom": "Drop & Go / Priority Parking",
+   "raison": "booking only, no gate tariff published"
+  },
+  {
+   "aeroport": "man",
+   "nom": "JetParks 1/3/Ringway",
+   "raison": "only 'From £' pre-book prices; minimum stay 3 days, no drive-up tariff published"
+  },
+  {
+   "aeroport": "man",
+   "nom": "Drop & Go / Drop & Go Express",
+   "raison": "pre-book only ('From £' prices), minimum stay 4 days"
+  },
+  {
+   "aeroport": "man",
+   "nom": "Short Stay (T2 Premium P2, T2 Park & Walk), Mid Stay Multi Storey P12, Long Stay",
+   "raison": "only 'From £' online prices, no drive-up tariff"
+  },
+  {
+   "aeroport": "man",
+   "nom": "Meet & Greet",
+   "raison": "price only in the booking tool"
+  },
+  {
+   "aeroport": "pik",
+   "nom": "Car Park Three",
+   "raison": "pre-book only (closed end October to beginning of March), no turn-up tariff"
+  },
+  {
+   "aeroport": "pik",
+   "nom": "Mini Bus and Coach Parking",
+   "raison": "no price published on the page"
+  },
+  {
+   "aeroport": "sen",
+   "nom": "Premium evening special",
+   "raison": "pre-book offer (£10 after 5pm until 3am), not a gate tariff"
+  },
+  {
+   "aeroport": "sou",
+   "nom": "Long Stay",
+   "raison": "Our Long Stay car park is currently closed."
+  },
+  {
+   "aeroport": "sou",
+   "nom": "Meet & Greet",
+   "raison": "price only in the booking tool ('Prices start from £' with no figure)"
+  },
+  {
+   "aeroport": "stn",
+   "nom": "Long Stay",
+   "raison": "pre-book only: 'Long Stay parking is pre-book only.'"
+  },
+  {
+   "aeroport": "stn",
+   "nom": "Short Stay Orange (Premium)",
+   "raison": "no drive-up tariff in the Turn Up & Park table (only 'starts at £94.00' online)"
+  },
+  {
+   "aeroport": "stn",
+   "nom": "Meet and Greet / Valet / JetParks",
+   "raison": "online prices only"
+  }
+ ],
+ "ecartes": [
+  {
+   "code": "LHR",
+   "nom": "Heathrow",
+   "rang": 1,
+   "raison": "www.heathrow.com answers HTTP 403 to curl and WebFetch on every page tried (drop-off page, /dropoff, short-stay parking, passenger-updates, home page, Hindi page, content/dam PDFs of the 2026 drop-off decision and consultation). Only mediacentre.heathrow.com is readable, and it has no current tariff."
+  },
+  {
+   "code": "LGW",
+   "nom": "Gatwick",
+   "rang": 2,
+   "raison": "www.gatwickairport.com answers HTTP 403 to curl and WebFetch (drop-off page, home page, company page). Only www.mediacentre.gatwickairport.com is readable; no current tariff found there."
+  },
+  {
+   "code": "EDI",
+   "nom": "Edinburgh",
+   "rang": 6,
+   "raison": "Every official URL tried answered HTTP 403 Forbidden to both plain curl and WebFetch on 2026-12-06"
+  },
+  {
+   "code": "BHX",
+   "nom": "Birmingham",
+   "rang": 7,
+   "raison": "www.birminghamairport.co.uk answers 403 (Cloudflare 'Just a moment' challenge) to curl and WebFetch; other official hosts tried (airport., careers., authoring., prebook.birminghamairport.co.uk, /important-updates-premium-set-down-and-drop-off-car-park-tariffs/, /customer-support/car-parking/) all 403 or unreachable"
+  },
+  {
+   "code": "BRS",
+   "nom": "Bristol",
+   "rang": 8,
+   "raison": "www.bristolairport.co.uk answers HTTP 403 to curl and WebFetch on every page tried (home, parking, drop-off, sitemap, media centre / press release); parking.bristolairport.co.uk is only a booking-engine redirect (dynamic prices)"
+  },
+  {
+   "code": "GLA",
+   "nom": "Glasgow",
+   "rang": 9,
+   "raison": "Every official URL tried answered HTTP 403 Forbidden to both plain curl and WebFetch on 2026-12-06"
+  },
+  {
+   "code": "BFS",
+   "nom": "Belfast International",
+   "rang": 10,
+   "raison": "Official site belfastairport.com returns HTTP 403 to every page and PDF tried (curl and WebFetch); no other official operator domain found."
+  },
+  {
+   "code": "NCL",
+   "nom": "Newcastle",
+   "rang": 12,
+   "raison": "www.newcastleairport.com answers 403 (Cloudflare challenge) to curl and WebFetch on every URL tried (pick-up-drop-off, express-car-parking, car-parking-faqs, media-centre press release, sitemap.xml); parking.newcastleairport.com unreachable"
+  },
+  {
+   "code": "LBA",
+   "nom": "Leeds Bradford",
+   "rang": 13,
+   "raison": "www.leedsbradfordairport.co.uk answers HTTP 429 with a 'Vercel Security Checkpoint' browser challenge to curl and WebFetch (retried after waits of 1-2 minutes, also /help/faqs/parking and leedsbradfordairport.co.uk); no other official operator domain found readable"
+  },
+  {
+   "code": "LCY",
+   "nom": "London City",
+   "rang": 15,
+   "raison": "www.londoncityairport.com and dropoff.londoncityairport.com answer HTTP 403 to curl and WebFetch on every page tried (parking, parking/drop-off, parking/pick-up, press release on the drop-off charge, fees-and-charges, media)."
+  },
+  {
+   "code": "BHD",
+   "nom": "George Best Belfast City",
+   "rang": 16,
+   "raison": "Official site belfastcityairport.com returns HTTP 403 to every page tried (curl and WebFetch); only robots.txt answers. book.belfastcityairport.com is the dynamic pre-book tool (not a tariff)."
+  },
+  {
+   "code": "BOH",
+   "nom": "Bournemouth",
+   "rang": 19,
+   "raison": "www.bournemouthairport.com answers HTTP 403 to curl and WebFetch on every page tried (home, parking, drop-off, sitemap, media centre / press release); book.bournemouthairport.com is only the booking engine (dynamic prices, redirect not readable)"
+  }
+ ],
+ "exemple": {
+  "description": {
+   "en": "Example: a 10-minute drop-off at Manchester, a 30-minute pick-up wait and a 7-day trip"
+  },
+  "valeurs": {
+   "aeroport": "man",
+   "minutes": 10,
+   "attente": 30,
+   "jours": 7,
+   "heures": 0
+  }
+ },
+ "joursMax": 30
+}

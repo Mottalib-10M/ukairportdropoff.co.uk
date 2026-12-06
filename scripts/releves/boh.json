@@ -1,0 +1,44 @@
+{
+  "code": "BOH",
+  "id": "boh",
+  "retrieved": "2026-12-06",
+  "nom": "Bournemouth",
+  "ville": "Christchurch",
+  "nation": "England",
+  "lisible": false,
+  "raison": "https://www.bournemouthairport.com/ answers HTTP 403 to curl and WebFetch on every page tried (home, parking, drop-off, sitemap, media centre / press release); book.bournemouthairport.com is only the booking engine (dynamic prices, redirect not readable)",
+  "sources": {},
+  "dropoff": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": null,
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "Search results point to an official press release but it is on the blocked domain; press figures not recorded per rules."
+}

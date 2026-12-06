@@ -1,0 +1,19 @@
+{
+  "code": "BFS",
+  "id": "bfs",
+  "nom": "Belfast International",
+  "ville": "Belfast (Aldergrove)",
+  "nation": "Northern Ireland",
+  "lisible": false,
+  "raison": "Official site belfastairport.com returns HTTP 403 to every page and PDF tried (curl and WebFetch); no other official operator domain found.",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": null,
+  "pickup": null,
+  "gratuit": null,
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "URLs tried (all HTTP 403 with plain curl and WebFetch): https://www.belfastairport.com/, https://www.belfastairport.com/parking, https://www.belfastairport.com/car-parking/drop-off-zone, https://belfastairport.com/to-from/private-vehicle, https://www.belfastairport.com/media/2052/car-park-booking-and-use-terms-and-conditions-2023-may.pdf, https://www.belfastairport.com/robots.txt, https://www.belfastairport.com/sitemap.xml, https://parking.belfastairport.com/ (no DNS/connection). Figures seen only in search snippets/press were NOT recorded per the rules."
+}

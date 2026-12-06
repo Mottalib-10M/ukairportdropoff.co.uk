@@ -1,0 +1,25 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import Bandeau from '../../components/Bandeau.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, AUTHOR_ROLE } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+import { personSchema, organizationSchema, breadcrumbSchema, profilePageSchema } from '../../lib/seo';
+import { displayDate } from '../../lib/format';
+import { P } from '../../lib/engine/params';
+const lang = 'en';
+---
+<PageLayout title="Radif Partners, publisher of UK Airport Drop-off: about us" description="Who publishes UK Airport Drop-off, why a plain list of the drop-off and parking charges UK airports publish is useful, what we read, and how to report a change." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path: route('about', lang) }])]}>
+  <Bandeau slot="hero" lang={lang} h1={'About UK Airport Drop-off'} intro={'An independent publisher, with no link to any airport.'} crumb={'About'} />
+  <div class="prose prose-slate max-w-none">
+    <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
+    <p>UK Airport Drop-off is published by Radif Partners. It answers the questions people ask on the way to the airport: how much is it to drop my partner off at the terminal, how long can I stop, how do I pay, and is there somewhere free nearby?</p>
+    <h2>Why this site exists</h2>
+    <p>Drop-off charges change often, usually on 1 January or 1 April, and the figures quoted online disagree with each other. Some pages are a year out of date; others belong to companies selling parking. Here every charge is copied from the airport's own website, with the link and the day we read it, and a change goes into a dated history.</p>
+    <h2>Where the figures come from</h2>
+    <p>{Object.keys(P.sources).length} pages and tariff sheets published by the airports themselves, and the Civil Aviation Authority's passenger count to choose which airports to read, all read on {displayDate(P.retrieved_at, 'en-GB')}. How each price is worked out, and which airports are missing, is set out in the <a href={route('method', lang)}>method</a>.</p>
+    <h2>What we are not</h2>
+    <p>Radif Partners is not linked to, approved by or paid by any airport, airport operator or car park company named on this site. Airport names are used only to say whose published charges are described; no logo is shown. We do not sell parking, take bookings or earn commission, and we rank only by price.</p>
+    <h2>Money and your data</h2><p>The site is free and needs no account. The calculators run in your browser: you choose an airport and type minutes or days, never a name, a registration number or a flight, and none of it leaves your device. If advertising ever appears, it will not sit above a calculator.</p>
+    <h2>Write to us</h2><p>A charge has changed, an airport's page now reads differently: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. See also the <a href={route('editorial', lang)}>editorial policy</a> and the <a href={route('terms', lang)}>legal notice</a>.</p>
+  </div>
+</PageLayout>

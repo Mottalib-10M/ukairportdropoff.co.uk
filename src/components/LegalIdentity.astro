@@ -1,0 +1,54 @@
+---
+/**
+ * Bloc d'identité légale, alimenté par LEGAL dans site-config.
+ * Un champ non renseigné s'affiche en surbrillance pour qu'il ne parte pas en production,
+ * dans la langue de la page : ces marques sont visibles tant que `npm run check:legal` échoue.
+ */
+import { LEGAL, CONTACT_EMAIL } from '../data/site-config';
+interface Props { mode?: 'publisher' | 'hosting'; lang?: string }
+const { mode = 'publisher', lang = 'fr' } = Astro.props;
+const H = LEGAL.hosting;
+
+const LABELS: Record<string, { entity: string; address: string; city: string; hosting: string }> = {
+  fr: { entity: 'Raison sociale à compléter', address: 'Adresse à compléter', city: 'Ville à compléter', hosting: 'Hébergeur à compléter' },
+  de: { entity: 'Firma ergänzen', address: 'Anschrift ergänzen', city: 'Ort ergänzen', hosting: 'Hoster ergänzen' },
+  nl: { entity: 'Naam nog invullen', address: 'Adres nog invullen', city: 'Plaats nog invullen', hosting: 'Hostingpartij nog invullen' },
+  es: { entity: 'Falta la razón social', address: 'Falta la dirección', city: 'Falta la localidad', hosting: 'Falta el proveedor de alojamiento' },
+  en: { entity: 'Legal name to be added', address: 'Address to be added', city: 'City to be added', hosting: 'Hosting provider to be added' },
+  pt: { entity: 'Falta a denominação', address: 'Falta o endereço', city: 'Falta a localidade', hosting: 'Falta o alojamento' },
+  nb: { entity: 'Navn mangler', address: 'Adresse mangler', city: 'Sted mangler', hosting: 'Nettvert mangler' },
+  da: { entity: 'Navn mangler', address: 'Adresse mangler', city: 'By mangler', hosting: 'Webhotel mangler' },
+  sv: { entity: 'Namn saknas', address: 'Adress saknas', city: 'Ort saknas', hosting: 'Webbvärd saknas' },
+  // 2026-11-26 (audit, point 14) : les 19 langues de libelles-trame (tests/trame-2026-11-26.test.ts).
+  it: { entity: 'Ragione sociale da completare', address: 'Indirizzo da completare', city: 'Città da completare', hosting: 'Hosting da completare' },
+  pl: { entity: 'Brak nazwy firmy', address: 'Brak adresu', city: 'Brak miejscowości', hosting: 'Brak dostawcy hostingu' },
+  fi: { entity: 'Nimi puuttuu', address: 'Osoite puuttuu', city: 'Paikkakunta puuttuu', hosting: 'Palveluntarjoaja puuttuu' },
+  tr: { entity: 'Ticari unvan eksik', address: 'Adres eksik', city: 'Şehir eksik', hosting: 'Barındırma sağlayıcısı eksik' },
+  id: { entity: 'Nama badan usaha belum diisi', address: 'Alamat belum diisi', city: 'Kota belum diisi', hosting: 'Penyedia hosting belum diisi' },
+  el: { entity: 'Λείπει η επωνυμία', address: 'Λείπει η διεύθυνση', city: 'Λείπει η πόλη', hosting: 'Λείπει ο πάροχος φιλοξενίας' },
+  zh: { entity: '待补充：公司名称', address: '待补充：地址', city: '待补充：城市', hosting: '待补充：托管服务商' },
+  ja: { entity: '要記入：法人名', address: '要記入：住所', city: '要記入：市区町村', hosting: '要記入：ホスティング事業者' },
+  ar: { entity: 'الاسم القانوني غير مكتمل', address: 'العنوان غير مكتمل', city: 'المدينة غير مكتملة', hosting: 'مزود الاستضافة غير مكتمل' },
+  ko: { entity: '상호 입력 필요', address: '주소 입력 필요', city: '도시 입력 필요', hosting: '호스팅 업체 입력 필요' },
+};
+const L = LABELS[lang] ?? LABELS.fr;
+const MARK = 'rounded bg-amber-100 px-1 font-semibold text-amber-900';
+---
+{mode === 'publisher' ? (
+  <p>
+    {LEGAL.entityName || <mark class={MARK}>{L.entity}</mark>}
+    {LEGAL.legalForm && <span> ({LEGAL.legalForm})</span>}<br />
+    {LEGAL.street || <mark class={MARK}>{L.address}</mark>}<br />
+    {LEGAL.postalCode}{' '}{LEGAL.city || <mark class={MARK}>{L.city}</mark>}, {LEGAL.country}<br />
+    <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>{LEGAL.phone && <span> · {LEGAL.phone}</span>}
+    {LEGAL.registerNumber && <span><br />{LEGAL.registerLabel} : {LEGAL.registerNumber}</span>}
+    {LEGAL.vatNumber && <span><br />{LEGAL.vatLabel} : {LEGAL.vatNumber}</span>}
+  </p>
+) : (
+  <p>
+    {H.name || <mark class={MARK}>{L.hosting}</mark>}
+    {H.address && <span><br />{H.address}</span>}
+    {H.phone && <span><br />{H.phone}</span>}
+    {H.url && <span><br /><a href={H.url} rel="nofollow noopener" target="_blank">{H.url}</a></span>}
+  </p>
+)}

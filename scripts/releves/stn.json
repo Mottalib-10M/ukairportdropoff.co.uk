@@ -1,0 +1,180 @@
+{
+  "code": "STN",
+  "id": "stn",
+  "nom": "London Stansted",
+  "ville": "London",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "stnPickUpDropOff": {
+      "url": "https://www.stanstedairport.com/getting-to-and-from/pick-up-and-drop-off/",
+      "label": "London Stansted — Pick Up & Drop Off",
+      "published": null
+    },
+    "stnTurnUp": {
+      "url": "https://www.stanstedairport.com/parking/turn-up-and-park/",
+      "label": "London Stansted — Turn Up and Park",
+      "published": null
+    },
+    "stnEsdNotice": {
+      "url": "https://www.stanstedairport.com/communication-ticker-page/ticker-notice-4/",
+      "label": "London Stansted — Changes to Express Set Down (ESD)",
+      "published": null
+    },
+    "stnEsdTerms": {
+      "url": "https://www.stanstedairport.com/terms-and-conditions/express-set-down/",
+      "label": "London Stansted — Express Set Down Terms and Conditions",
+      "published": null
+    },
+    "stnMidStay": {
+      "url": "https://www.stanstedairport.com/parking/mid-stay/",
+      "label": "London Stansted — Mid Stay",
+      "published": null
+    },
+    "stnLongStay": {
+      "url": "https://www.stanstedairport.com/parking/long-stay/",
+      "label": "London Stansted — Long Stay",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Express Set Down (barrierless, ANPR), outside the terminal",
+    "grille": [
+      {
+        "a": 15,
+        "prix": 10.0
+      },
+      {
+        "a": 30,
+        "prix": 28.0
+      }
+    ],
+    "max_minutes": 30,
+    "payer": "Online or by phone (03450 175046) by midnight the day after the visit; AutoPay account; no cash, no machines",
+    "amende": "£100 Parking Charge Notice, reduced to £60 if paid within 14 days",
+    "source": "stnPickUpDropOff",
+    "citation": "Up to 15 minutes £10 Over 15 minutes £28 Maximum stay is 30 minutes. Payments must be made online . [...] You can pay online or by phone on 03450 175046, by midnight the day after you visit the Express Set Down area at London Stansted Airport. If payment is not received by the deadline, a £100.00 Parking Charge Notice will be issued to the registered vehicle holder. This will be reduced to £60.00 if paid within 14 days."
+  },
+  "pickup": {
+    "statut": "car park",
+    "ou": "Short Stay car parks (Green and Blue)",
+    "grille": [
+      {
+        "a": 30,
+        "prix": 13.0
+      },
+      {
+        "a": 60,
+        "prix": 21.0
+      },
+      {
+        "a": 120,
+        "prix": 25.0
+      },
+      {
+        "a": 240,
+        "prix": 38.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Ticket at the barrier; pay at automatic ticket machines in and around the terminal",
+    "amende": "not published",
+    "source": "stnPickUpDropOff",
+    "citation": "You can pick up or drop off in the Green and Blue Short Stay car parks only. [...] Pick Up & Drop Off charges Up to 30 minutes £13 Up to 1 hour £21 Up to 2 hours £25 Up to 4 hours £38"
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Mid Stay car park, free for the first 60 minutes, then free shuttle bus to the terminal",
+    "minutes_gratuites": 60,
+    "navette": "free shuttle bus 24/7, about 7 minutes",
+    "source": "stnPickUpDropOff",
+    "citation": "We have up to 60 minutes free pick up or drop off option at our Mid Stay car park. After your first free hour, you will be charged £5 for the second hour. For any time beyond this, a day rate applies. [...] Please note, there will be a £48 charge for re-entering within 1 hour of first entering the car park. | Mid Stay page: Running 24/7, jump on one of our free shuttle bus transfers to the terminal building [...] just 7 minutes on the free shuttle bus to the terminal."
+  },
+  "parkings": [
+    {
+      "id": "stn-short-blue-green",
+      "nom": "Short Stay Blue and Green",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 13.0
+        },
+        {
+          "a": 60,
+          "prix": 21.0
+        },
+        {
+          "a": 120,
+          "prix": 25.0
+        },
+        {
+          "a": 240,
+          "prix": 38.0
+        },
+        {
+          "a": 1440,
+          "prix": 70.0
+        }
+      ],
+      "jour": 70.0,
+      "source": "stnTurnUp",
+      "citation": "Turn Up & Park prices [...] Short Stay (Blue, Green) £70 Mid Stay £48 *These prices are for a 24-hour period. Every 24-hour period thereafter will be charged at the same rate. | Pick Up & Drop Off page: Up to 30 minutes £13 Up to 1 hour £21 Up to 2 hours £25 Up to 4 hours £38 [...] For stays longer than 4 hours or same-day parking, explore our Turn Up & Park options.",
+      "note": "Steps up to 4 h from the Pick Up & Drop Off page; 4–24 h step (£70) inferred from the Turn Up & Park 24-hour price, the site does not state the 4–24 h band explicitly. Drive-up price; pre-booked online price may be lower."
+    },
+    {
+      "id": "stn-mid",
+      "nom": "Mid Stay",
+      "type": "mid",
+      "acces": "shuttle",
+      "grille": [
+        {
+          "a": 60,
+          "prix": 0.0
+        },
+        {
+          "a": 120,
+          "prix": 5.0
+        },
+        {
+          "a": 1440,
+          "prix": 48.0
+        }
+      ],
+      "jour": 48.0,
+      "source": "stnTurnUp",
+      "citation": "Mid Stay £48 *These prices are for a 24-hour period. Every 24-hour period thereafter will be charged at the same rate. | Pick Up & Drop Off page: Up to 60 minutes Free Next hour £5 After 2 hours Day rate",
+      "note": "'Day rate' after 2 h read as the £48 Turn Up & Park 24-hour price. £48 re-entry charge within 1 hour. Subject to availability."
+    }
+  ],
+  "hist": [
+    {
+      "date": "2026-03-19",
+      "quoi": "Express Set Down charge",
+      "avant": "not published",
+      "apres": "£10 up to 15 minutes, £28 over 15 minutes",
+      "source": "stnEsdNotice",
+      "citation": "From 00:01 on 19 March 2026, charges for the Express Set Down area at London Stansted Airport will change: £10 for stays up to 15 minutes £28 for stays over 15 minutes"
+    }
+  ],
+  "retires": [
+    {
+      "nom": "Long Stay",
+      "raison": "pre-book only: 'Long Stay parking is pre-book only.'"
+    },
+    {
+      "nom": "Short Stay Orange (Premium)",
+      "raison": "no drive-up tariff in the Turn Up & Park table (only 'starts at £94.00' online)"
+    },
+    {
+      "nom": "Meet and Greet / Valet / JetParks",
+      "raison": "online prices only"
+    }
+  ],
+  "prebook": "we strongly recommend that you book your parking in advance to get the best price; Save up to 80% on parking by booking in advance",
+  "notes": "Express Set Down: no Blue Badge exemption ('All vehicles using the Express Set Down area must pay for their visit'). £28 re-entry charge within 30 minutes applies to Express Set Down. Local residents discount scheme exists (amount not on the page)."
+}

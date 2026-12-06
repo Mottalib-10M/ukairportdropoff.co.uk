@@ -1,0 +1,151 @@
+{
+  "code": "SEN",
+  "id": "sen",
+  "nom": "London Southend",
+  "ville": "Southend-on-Sea",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "senParking": {
+      "url": "https://londonsouthendairport.com/getting-to-and-from/parking/",
+      "label": "London Southend Airport — Parking",
+      "published": null
+    },
+    "senExpress": {
+      "url": "https://londonsouthendairport.com/getting-to-and-from/parking/express-pick-up-drop-off/",
+      "label": "London Southend Airport — Express Pick-up and Drop-off",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Express Pick-up & Drop-off, in the Superior car park directly opposite the terminal",
+    "grille": [
+      {
+        "a": 10,
+        "prix": 8.0
+      }
+    ],
+    "max_minutes": 10,
+    "payer": "Online after exit, by midnight the following day (do not pay in advance)",
+    "amende": "Parking Charge Notice if over 10 minutes or unpaid; amount not published",
+    "source": "senExpress",
+    "citation": "Drivers can stop for up to 10 minutes. There are no entry or exit barriers and no tickets required. Do not pay in advance. A charge of £8 per visit applies and must be paid online after using Express Pick-up and Drop-off, by midnight the following day. [...] If you remain in Express Pick-up and Drop-off for longer than 10 minutes, a Parking Charge Notice (PCN) will be issued. We’d recommend parking in the Superior car park instead."
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Express Pick-up & Drop-off (same area as drop-off)",
+    "grille": [
+      {
+        "a": 10,
+        "prix": 8.0
+      }
+    ],
+    "max_minutes": 10,
+    "payer": "Online after exit, by midnight the following day",
+    "amende": "Parking Charge Notice; amount not published",
+    "source": "senExpress",
+    "citation": "Pull straight into a parking space for quick and convenient passenger pick-up or drop-off – there are no barriers, and no parking tickets. You can stay for up to 10 minutes. Drivers must pay a charge of £8 online after using Express Pick-up and Drop-off. Payment must be made by midnight the next day via the dedicated online payment platform ."
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "senParking",
+    "citation": null
+  },
+  "parkings": [
+    {
+      "id": "sen-superior",
+      "nom": "Superior (formerly Short Stay)",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 10,
+          "prix": 25.0
+        },
+        {
+          "a": 1440,
+          "prix": 80.0
+        }
+      ],
+      "jour": 80.0,
+      "source": "senParking",
+      "citation": "SUPERIOR Previously Short Stay Quick and convenient access directly opposite the terminal 0-10 mins £25 10 mins-24 hrs £80 Each additional 24 hours or part thereof £80",
+      "note": "Turn up and park, pay at machines or exit barrier."
+    },
+    {
+      "id": "sen-budget",
+      "nom": "Budget (formerly Mid Stay)",
+      "type": "mid",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 12.0
+        },
+        {
+          "a": 60,
+          "prix": 25.0
+        },
+        {
+          "a": 120,
+          "prix": 35.0
+        },
+        {
+          "a": 1440,
+          "prix": 50.0
+        }
+      ],
+      "jour": null,
+      "source": "senParking",
+      "citation": "BUDGET Previously Mid Stay 0-30 mins £12 30-60 mins £25 1-2 hrs £35 2-24 hrs £50",
+      "note": "No extra-day rate published for drive-up."
+    },
+    {
+      "id": "sen-standard",
+      "nom": "Standard (formerly Long Stay)",
+      "type": "long",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 1440,
+          "prix": 55.0
+        }
+      ],
+      "jour": null,
+      "source": "senParking",
+      "citation": "STANDARD Previously Long Stay £55 0–24 hrs",
+      "note": "No extra-day rate published for drive-up."
+    },
+    {
+      "id": "sen-premium",
+      "nom": "Premium",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 1440,
+          "prix": 70.0
+        }
+      ],
+      "jour": null,
+      "source": "senParking",
+      "citation": "PREMIUM £70 0–24 hrs",
+      "note": "No extra-day rate published for drive-up. Evening special £10 until 3am after 5pm is pre-book."
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Premium evening special",
+      "raison": "pre-book offer (£10 after 5pm until 3am), not a gate tariff"
+    }
+  ],
+  "prebook": "Save up to 60% when you pre-book",
+  "notes": "Car parks renamed (Superior = Short Stay, Budget = Mid Stay, Standard = Long Stay). No free drop-off option found on the official pages. PCN amount not on the pages read (see parking T&C). 'No stopping' zone with PCNs on approach roads."
+}

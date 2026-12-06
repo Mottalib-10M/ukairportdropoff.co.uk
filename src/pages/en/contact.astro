@@ -1,0 +1,23 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import Bandeau from '../../components/Bandeau.astro';
+import LegalIdentity from '../../components/LegalIdentity.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'en';
+---
+<PageLayout title={`Contact – ${SITE_NAMES[lang]}`} description="Write to the publisher of UK Airport Drop-off: report a drop-off or car park charge that has changed or looks wrong, ask about the method, or embed the calculator." lang={lang} noindex={true} showAuthor={false}>
+  <Bandeau slot="hero" lang={lang} h1={'Contact'} intro={'One address, read every week.'} crumb={'Contact'} />
+  <div class="prose prose-slate max-w-none">
+    <p>Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. We are not an airport or a car park operator: about a parking charge notice, a refund, a booking or a car left at the airport, contact the airport's own parking team.</p>
+    <h2>Reporting a change</h2>
+    <p>Send the link of the airport page that changed, or a photo of the sign at the entrance of the drop-off zone with the date. Please never send a parking charge notice, a registration number or a card receipt: we do not need them. What we do with your message is in the <a href={route('editorial', lang)}>editorial policy</a>.</p>
+    <h2>What we cannot do</h2>
+    <p>We cannot cancel a charge, appeal a notice, book a space or refund a payment.</p>
+    <h2>Embedding the calculator</h2>
+    <p>Travel blogs, local news sites and community pages can embed the drop-off calculator for free. The code is on <a href={route('widget', lang)}>Embed the calculator</a>.</p>
+    <h2>Publisher</h2>
+    <LegalIdentity lang={lang} />
+    <p>{AUTHOR_NAME} is responsible for the content of UK Airport Drop-off; full details are in the <a href={route('terms', lang)}>legal notice</a>. Updated: {LAST_UPDATED}.</p>
+  </div>
+</PageLayout>

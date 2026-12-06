@@ -1,0 +1,44 @@
+{
+  "code": "EDI",
+  "id": "edi",
+  "nom": "Edinburgh",
+  "ville": "Edinburgh",
+  "nation": "Scotland",
+  "lisible": false,
+  "raison": "Every official URL tried answered HTTP 403 Forbidden to both plain curl and WebFetch on 2026-12-06: https://www.edinburghairport.com/, https://www.edinburghairport.com/transport-links/drop-off-and-pick-up, https://www.edinburghairport.com/edinburgh-airport-parking/drop-off-and-pick-up, https://www.edinburghairport.com/help/terms-and-conditions/drop-off-zone, https://www.edinburghairport.com/parking, https://www.edinburghairport.com/sitemap.xml, https://corporate.edinburghairport.com/drop-off-charge-increases, https://corporate.edinburghairport.com/price-changes-to-encourage-use-of-public-transport, https://corporate.edinburghairport.com/pickup-and-dropoff-zone-to-reopen-following-gbp1-6million-transformation",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": null,
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "No figure recorded: official site unreadable without header spoofing/browser (forbidden by the rules). Search snippets mentioned prices but were not used."
+}

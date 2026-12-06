@@ -1,0 +1,44 @@
+{
+  "code": "BRS",
+  "id": "brs",
+  "retrieved": "2026-12-06",
+  "nom": "Bristol",
+  "ville": "Bristol",
+  "nation": "England",
+  "lisible": false,
+  "raison": "https://www.bristolairport.co.uk/ answers HTTP 403 to curl and WebFetch on every page tried (home, parking, drop-off, sitemap, media centre / press release); parking.bristolairport.co.uk is only a booking-engine redirect (dynamic prices)",
+  "sources": {},
+  "dropoff": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": null,
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "Search results point to an official press release (bristolairport.co.uk/corporate/news-and-media/.../2025/12/changes-to-fees-for-drop-off-pick-up-and-short-stay-car-parks/) but it is on the blocked domain; press figures not recorded per rules."
+}

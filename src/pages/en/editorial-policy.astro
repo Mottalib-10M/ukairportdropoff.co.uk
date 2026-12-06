@@ -1,0 +1,27 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import Bandeau from '../../components/Bandeau.astro';
+import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
+import { route } from '../../i18n/routes';
+const lang = 'en';
+---
+<PageLayout title={`Editorial policy – ${SITE_NAMES[lang]}`} description="Where the charges on UK Airport Drop-off come from, which sources we refuse, how often each airport's page is read again and how a wrong figure is put right." lang={lang} noindex={true} showAuthor={false}>
+  <Bandeau slot="hero" lang={lang} h1={'Editorial policy and corrections'} intro={'How each figure stays matched to the airport’s own page.'} crumb={'Editorial policy'} />
+  <div class="prose prose-slate max-w-none">
+    <p>A wrong drop-off figure costs little; a wrong payment deadline can cost a £100 penalty. Here is how we keep each figure honest.</p>
+    <h2>Responsibility</h2><p>{AUTHOR_NAME} answers for every figure shown here. One that does not match its source can be reported to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    <h2>What counts as a source</h2>
+    <ul>
+      <li>The airport's own drop-off, pick-up or car park page, or a tariff sheet it publishes, read by us and dated.</li>
+      <li>The airport's own press office when it announces a change, with its date.</li>
+      <li>For the list of airports, the Civil Aviation Authority's annual passenger figures.</li>
+    </ul>
+    <p>Newspapers, motoring sites, forums, parking booking sites, AI answers and search snippets are never a source, even when they report a new charge: we wait for the airport's page. A figure we could not read at the source is written “not published”, and an airport whose website could not be read is left out and named on the method page.</p>
+    <h2>Brands and neutrality</h2><p>Airport names say whose published charges are described. No logo, no affiliation, no paid placement. Every airport gets the same treatment: same reading, same calculator, tables sorted by price. The text was drafted with the help of AI tools; every figure was checked against its source, and a script downloads each page again to confirm each £ amount is printed there.</p>
+    <h2>Checks before publication</h2><p>Each way of charging has a test worked out by hand from the published figures; an update that breaks one is blocked.</p>
+    <h2>Update schedule</h2><p>Every source page is read again at least once a month and in the weeks before 1 January and 1 April. The read date is shown next to every source.</p>
+    <h2>Handling errors</h2>
+    <ol><li>Check the figure against the airport's page.</li><li>Correct the data file, rebuild, add a test if the error could come back.</li><li>New read date on the pages concerned, and a line in the price history when the airport changed its charge.</li></ol>
+    <p>See also the <a href={route('method', lang)}>method</a>. Version: {LAST_UPDATED}.</p>
+  </div>
+</PageLayout>

@@ -1,0 +1,156 @@
+{
+  "code": "LPL",
+  "id": "lpl",
+  "nom": "Liverpool John Lennon",
+  "ville": "Liverpool",
+  "nation": "England",
+  "lisible": true,
+  "raison": "www.liverpoolairport.com answers 403 to curl and WebFetch; figures read on the airport's official Help Center (intercom.help/liverpool-airport, articles written by Liverpool Airport staff)",
+  "retrieved": "2026-12-06",
+  "sources": {
+    "lplPudo": {
+      "url": "https://intercom.help/liverpool-airport/en/articles/9516360-picking-up-dropping-off",
+      "label": "Liverpool Airport Help Center — Picking Up & Dropping Off",
+      "published": "2026-09-01"
+    },
+    "lplBlue": {
+      "url": "https://intercom.help/liverpool-airport/en/articles/9516210-blue-badge-parking",
+      "label": "Liverpool Airport Help Center — Blue Badge Parking",
+      "published": null
+    },
+    "lplFaq": {
+      "url": "https://intercom.help/liverpool-airport/en/articles/9516307-car-parking-faqs",
+      "label": "Liverpool Airport Help Center — Car Parking FAQs",
+      "published": "2026-04-16"
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Express Drop Off & Pick Up car park, directly opposite the terminal (barrier car park)",
+    "grille": [
+      {
+        "a": 10,
+        "prix": 7.0
+      },
+      {
+        "a": 20,
+        "prix": 10.0
+      },
+      {
+        "a": 60,
+        "prix": 25.0
+      },
+      {
+        "a": 1440,
+        "prix": 50.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "lplPudo",
+    "citation": "Express Drop Off & Pick Up Tariffs: Up to 10 mins £7.00 | Up to 20 mins £10.00 | Up to 1 hour £25.00 | Up to 24 hours £50.00 | Each 24 hours after £50.00"
+  },
+  "pickup": {
+    "statut": "car park",
+    "ou": "Express Drop Off & Pick Up car park (same tariff as drop-off)",
+    "grille": [
+      {
+        "a": 10,
+        "prix": 7.0
+      },
+      {
+        "a": 20,
+        "prix": 10.0
+      },
+      {
+        "a": 60,
+        "prix": 25.0
+      },
+      {
+        "a": 1440,
+        "prix": 50.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "lplPudo",
+    "citation": "Express Drop Off & Pick Up ... Located very close to the terminal for those dropping off or picking up passengers quickly. Up to 10 mins £7.00 | Up to 20 mins £10.00 | Up to 1 hour £25.00 | Up to 24 hours £50.00 | Each 24 hours after £50.00"
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Drop Off 2 car park, a short walk from the terminal",
+    "minutes_gratuites": 20,
+    "navette": null,
+    "source": "lplPudo",
+    "citation": "Drop Off 2 Tariffs: Up to 20 minutes Free | 20 mins to 1 hour £8 | Up to 2 hours £20 | Up to 24 hours £60 | Each 24 hours thereafter £50 — Free parking for up to 20 minutes only applies once every 2 hours. If you re-enter within 2 hours of exiting, you will be charged (minimum £8)."
+  },
+  "parkings": [
+    {
+      "id": "lpl-express",
+      "nom": "Express Drop Off & Pick Up",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 10,
+          "prix": 7.0
+        },
+        {
+          "a": 20,
+          "prix": 10.0
+        },
+        {
+          "a": 60,
+          "prix": 25.0
+        },
+        {
+          "a": 1440,
+          "prix": 50.0
+        }
+      ],
+      "jour": 50.0,
+      "source": "lplPudo",
+      "citation": "Up to 10 mins £7.00 | Up to 20 mins £10.00 | Up to 1 hour £25.00 | Up to 24 hours £50.00 | Each 24 hours after £50.00",
+      "note": "pick-up/drop-off car park opposite the terminal; Blue Badge holders can reclaim up to 40 minutes"
+    },
+    {
+      "id": "lpl-dropoff2",
+      "nom": "Drop Off 2",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 20,
+          "prix": 0.0
+        },
+        {
+          "a": 60,
+          "prix": 8.0
+        },
+        {
+          "a": 120,
+          "prix": 20.0
+        },
+        {
+          "a": 1440,
+          "prix": 60.0
+        }
+      ],
+      "jour": 50.0,
+      "source": "lplPudo",
+      "citation": "Up to 20 minutes Free | 20 mins to 1 hour £8 | Up to 2 hours £20 | Up to 24 hours £60 | Each 24 hours thereafter £50",
+      "note": "free 20 minutes only once every 2 hours (re-entry within 2 hours: minimum £8)"
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Multi Storey (Short Stay), Long Stay, Park Smart, Meet & Greet, Fast Track",
+      "raison": "drive-up tariffs not readable (main site blocked); Help Center only lists overstay fees for booked parking (£15/£15/£20/£25/£40 per 24 h), not drive-up tariffs"
+    }
+  ],
+  "prebook": "Coaches: 'must pre-book online to avoid higher charges'; car parks 'can be booked online'",
+  "notes": "Main site blocked (403); data from the airport's own Help Center (Picking Up & Dropping Off article dated September 1, 2026). Blue Badge: 'Travelling passengers with a valid Blue Badge can claim up to 40 minutes of free parking in our Express Drop Off & Pick Up car park' (refund on request within 28 days). FAQ: 'All prices include VAT AT 20%.' Coaches: pre-booked £20, non pre-booked £35 per drop-off/pick-up; minibus £10/1 h, £15/2 h. Payment method and penalty for the Express zone not stated on readable pages."
+}

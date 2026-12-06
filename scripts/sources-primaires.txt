@@ -1,0 +1,44 @@
+# Sources primaires de ukairportdropoff.co.uk : les pages de stationnement, fiches tarifaires et communiqués des aéroports eux-mêmes,
+# seule source qui fait foi pour un tarif (brief 2026-12-05), et le classement CAA.
+# Site officiel (aéroport ou CAA)
+aberdeenairport.com
+# Site officiel (aéroport ou CAA)
+airport.gg
+# Site officiel (aéroport ou CAA)
+airport.im
+# Site officiel (aéroport ou CAA)
+caa.co.uk
+# Site officiel (aéroport ou CAA)
+cdn.ports.je
+# Site officiel (aéroport ou CAA)
+eastmidlandsairport.com
+# Site officiel (aéroport ou CAA)
+exeter-airport.co.uk
+# Site officiel (aéroport ou CAA)
+glasgowprestwick.com
+# Site officiel (aéroport ou CAA)
+hial.co.uk
+# Site officiel (aéroport ou CAA)
+info.cardiff-airport.com
+# Site officiel (aéroport ou CAA)
+intercom.help/liverpool-airport
+# Site officiel (aéroport ou CAA)
+jerseyairport.com
+# Site officiel (aéroport ou CAA)
+london-luton.co.uk
+# Site officiel (aéroport ou CAA)
+londonsouthendairport.com
+# Site officiel (aéroport ou CAA)
+manchesterairport.co.uk
+# Site officiel (aéroport ou CAA)
+mediacentre.gatwickairport.com
+# Site officiel (aéroport ou CAA)
+mediacentre.heathrow.com
+# Site officiel (aéroport ou CAA)
+norwichairport.co.uk
+# Site officiel (aéroport ou CAA)
+pojcdn.blob.core.windows.net
+# Site officiel (aéroport ou CAA)
+southamptonairport.com
+# Site officiel (aéroport ou CAA)
+stanstedairport.com

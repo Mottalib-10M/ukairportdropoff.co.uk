@@ -1,0 +1,19 @@
+{
+  "code": "BHD",
+  "id": "bhd",
+  "nom": "George Best Belfast City",
+  "ville": "Belfast",
+  "nation": "Northern Ireland",
+  "lisible": false,
+  "raison": "Official site belfastcityairport.com returns HTTP 403 to every page tried (curl and WebFetch); only robots.txt answers. book.belfastcityairport.com is the dynamic pre-book tool (not a tariff).",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": null,
+  "pickup": null,
+  "gratuit": null,
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "URLs tried (all HTTP 403 with plain curl and WebFetch): https://www.belfastcityairport.com/, https://www.belfastcityairport.com/parking, https://www.belfastcityairport.com/pick-up-drop-off, https://www.belfastcityairport.com/Short-Stay-Car-Park, https://www.belfastcityairport.com/Getting-to-the-airport, https://www.belfastcityairport.com/News/Site-Access-Reconfiguration-Works-Complete, https://www.belfastcityairport.com/sitemap.xml, https://belfastcityairport.com/. Figures seen only in search snippets/press were NOT recorded per the rules."
+}

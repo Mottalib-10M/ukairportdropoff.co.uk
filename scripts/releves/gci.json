@@ -1,0 +1,108 @@
+{
+  "code": "GCI",
+  "id": "gci",
+  "nom": "Guernsey",
+  "ville": "Forest",
+  "nation": "Guernsey",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "gciParking": {
+      "url": "https://www.airport.gg/passenger-information/parking",
+      "label": "Guernsey Airport (States of Guernsey) — Parking",
+      "published": null
+    },
+    "gciTC": {
+      "url": "https://www.airport.gg/sites/default/files/uploads/FINAL_Airport%20Car%20Parking%20TCs%202026.pdf",
+      "label": "Guernsey Airport Car Parking Terms & Conditions",
+      "published": "2026-02-18"
+    }
+  },
+  "dropoff": {
+    "statut": "not published",
+    "ou": "Drop-off and pick-up zones directly outside the terminal",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "gciParking",
+    "citation": "Convenient drop-off and pick-up zones are situated directly outside the terminal."
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": "Drop-off and pick-up zones directly outside the terminal",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not published",
+    "amende": "not published",
+    "source": "gciParking",
+    "citation": "Convenient drop-off and pick-up zones are situated directly outside the terminal."
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Both airport car parks, close to the terminal: free for the first 30 minutes",
+    "minutes_gratuites": 30,
+    "navette": null,
+    "source": "gciParking",
+    "citation": "The airport has two car parks, both located close to the terminal building. Parking is FREE for the first 30 minutes."
+  },
+  "parkings": [
+    {
+      "id": "gci-carparks",
+      "nom": "Airport car parks (short stay / long stay tariff)",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 0
+        },
+        {
+          "a": 60,
+          "prix": 2
+        },
+        {
+          "a": 120,
+          "prix": 3
+        },
+        {
+          "a": 360,
+          "prix": 5
+        },
+        {
+          "a": 720,
+          "prix": 10
+        },
+        {
+          "a": 1080,
+          "prix": 15
+        },
+        {
+          "a": 1440,
+          "prix": 20
+        },
+        {
+          "a": 2160,
+          "prix": 30
+        },
+        {
+          "a": 2880,
+          "prix": 40
+        },
+        {
+          "a": 4320,
+          "prix": 60
+        }
+      ],
+      "jour": 12,
+      "source": "gciParking",
+      "citation": "Up to 30 minutes FREE | 30 minutes to 1 hour £2 | 1-2 hours £3 | 2-6 hours £5 | 6-12 hours £10 | 12-18 hours £15 | 18-24 hours £20 | 24-36 hours £30 | 36-48 hours £40 | 48-72 hours £60 | Long Stay Parking Tariffs: Longer stay parking is available at an additional £12 per day. For example, 4 days is £72, 5 days is £84, 6 days is £96 and 7 days is £108.",
+      "note": "Single tariff for both car parks; pay at terminal pay stations before leaving (cash, card, contactless)."
+    }
+  ],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "No charge is mentioned for the kerbside drop-off/pick-up zones, but the page does not say they are free either, hence 'not published'. Lost ticket: tariff plus £10 surcharge (T&C 2026). Guernsey is a Crown Dependency, not UK."
+}

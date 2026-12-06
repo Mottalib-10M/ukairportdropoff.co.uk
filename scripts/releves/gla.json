@@ -1,0 +1,44 @@
+{
+  "code": "GLA",
+  "id": "gla",
+  "nom": "Glasgow",
+  "ville": "Glasgow",
+  "nation": "Scotland",
+  "lisible": false,
+  "raison": "Every official URL tried answered HTTP 403 Forbidden to both plain curl and WebFetch on 2026-12-06: https://www.glasgowairport.com/, https://www.glasgowairport.com/to-and-from/drop-off-and-pick-up/, https://www.glasgowairport.com/to-and-from/pick-up-and-drop-off/, https://glasgowairport.com/im-picking-up-dropping-off/pick-up-and-drop-off, https://www.glasgowairport.com/at-the-airport/airport-services/parking/ways-to-pay/, https://www.glasgowairport.com/sitemap.xml",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": null,
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "No figure recorded: official site unreadable without header spoofing/browser (forbidden by the rules). Search snippets mentioned prices but were not used."
+}

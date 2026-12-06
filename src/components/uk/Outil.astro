@@ -1,0 +1,14 @@
+---
+/** The page's calculator (src/content: `outil`), with links to every airport page and the free drop-off guide. */
+import Calculateur from './Calculateur';
+import { route, ROUTES } from '../../i18n/routes';
+import { PAGE_AEROPORT } from '../../lib/blocs';
+import type { Outil } from '../../lib/guide-types';
+interface Props { id: string; opts: Outil; methodHref?: string }
+const { id, opts, methodHref } = Astro.props;
+const ok = (pid: string) => ROUTES.some((r) => r.id === pid);
+const liens = Object.fromEntries(Object.entries(PAGE_AEROPORT).filter(([, p]) => ok(p)).map(([a, p]) => [a, route(p, 'en')]));
+const gratuitHref = ok('free-airport-drop-off') && opts.mode === 'aeroport' && opts.aeroport ? route('free-airport-drop-off', 'en') : undefined;
+const tableHref = ok('airport-drop-off-charges') ? route('airport-drop-off-charges', 'en') : undefined;
+---
+<Calculateur client:load id={id} {...opts} methodHref={methodHref} liens={liens} gratuitHref={gratuitHref} tableHref={tableHref} />

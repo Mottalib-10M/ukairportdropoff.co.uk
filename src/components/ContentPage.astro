@@ -1,0 +1,41 @@
+---
+/**
+ * One page from `src/content/pages/`. Order (RECETTE §5, §9.3, §21): band with the H1 and the short answer, the
+ * calculator; then the quotable block (folded after its first sentence), the byline, the background text folded in
+ * <Fond>. FAQ, related pages, sources and author box come from PageLayout, the FAQ shown and marked up from one list (§7).
+ */
+import PageLayout from '../layouts/PageLayout.astro';
+import Bandeau from './Bandeau.astro';
+import Clamp from './Clamp.astro';
+import Outil from './uk/Outil.astro';
+import { route, ROUTES, type Locale } from '../i18n/routes';
+import { label } from '../i18n/nav';
+import { t } from '../i18n/ui';
+import { pageById } from '../lib/guides';
+import { helpers, SOURCES } from '../lib/helpers';
+import { articleSchema, faqSchema, breadcrumbSchema, webPageSchema, webApplicationSchema } from '../lib/seo';
+import { AUTHOR_NAME } from '../data/site-config';
+import type { PageDef } from '../lib/guide-types';
+interface Props { page: PageDef; lang: Locale }
+const { page, lang } = Astro.props;
+const x = page[lang];
+const ui = t(lang);
+const path = route(page.id, lang);
+const H = helpers(lang);
+const resume = x.resume(H);
+const faqs = x.faqs(H);
+const jsonLd = [articleSchema({ title: x.h1, description: x.description, path, lang }), webPageSchema({ name: x.h1, description: x.description, path, lang }), breadcrumbSchema([{ name: ui.breadcrumbHome, path: route('home', lang) }, { name: x.nav, path }]), webApplicationSchema({ name: x.h1, description: x.description, path, lang })];
+if (faqs.length) jsonLd.push(faqSchema(faqs, lang));
+const related = page.related.filter((id) => ROUTES.some((r) => r.id === id)).map((id) => ({ href: route(id, lang), name: label(id, lang), description: pageById(id)?.[lang].card ?? '' }));
+const sources = page.sources.map((k) => ({ name: SOURCES[k].label, url: SOURCES[k].url }));
+const methodHref = route('method', lang);
+---
+<PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} related={related} sources={sources}>
+  <Bandeau slot="hero" lang={lang} h1={x.h1} intro={x.intro(H).replace(/<[^>]+>/g, '')} crumb={x.nav} />
+  <div id="outil" data-outil data-chrome class="mb-4 scroll-mt-24"><Outil id={`outil-${page.id}`} opts={page.outil} methodHref={methodHref} /></div>
+  <article>
+    <Clamp text={resume} lang={lang} id={`clamp-${page.id}`} sentences={1} class="mb-3" />
+    <p class="mb-8 text-sm text-navy-700">Site published by <a href={route('about', lang)} class="underline hover:text-navy-900">{AUTHOR_NAME}</a>, an independent publisher, not affiliated with any airport named here. Nothing to sign up for, no registration number asked, nothing sold. · <a href={route('editorial', lang)} class="underline hover:text-navy-900">{ui.editorialPolicy}</a> · <a href={methodHref} class="underline hover:text-navy-900">{label('method', lang)}</a></p>
+  </article>
+  <Fragment slot="fond" set:html={x.body(H)} />
+</PageLayout>

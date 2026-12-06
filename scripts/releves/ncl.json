@@ -1,0 +1,19 @@
+{
+  "code": "NCL",
+  "id": "ncl",
+  "nom": "Newcastle",
+  "ville": "Newcastle upon Tyne",
+  "nation": "England",
+  "lisible": false,
+  "raison": "www.newcastleairport.com answers 403 (Cloudflare challenge) to curl and WebFetch on every URL tried (pick-up-drop-off, express-car-parking, car-parking-faqs, media-centre press release, sitemap.xml); parking.newcastleairport.com unreachable",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": null,
+  "pickup": null,
+  "gratuit": null,
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "No figure recorded: official site unreadable without browser/header tricks (forbidden). Search snippets showed figures but they may not be used."
+}

@@ -1,0 +1,72 @@
+{
+  "code": "LGW",
+  "id": "lgw",
+  "nom": "Gatwick",
+  "ville": "London",
+  "nation": "England",
+  "lisible": false,
+  "raison": "www.gatwickairport.com answers HTTP 403 to curl and WebFetch (drop-off page, home page, company page). Only www.mediacentre.gatwickairport.com is readable; no current tariff found there.",
+  "retrieved": "2026-12-06",
+  "sources": {
+    "lgwPress2021": {
+      "url": "https://www.mediacentre.gatwickairport.com/news/gatwick-to-implement-charging-for-vehicles-using-its-north-terminal-forecourt-from-8-march-2021-b2ae-40f32.html",
+      "label": "Gatwick media centre — Gatwick to implement charging for vehicles using its North Terminal forecourt from 8 March 2021",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "pickup": {
+    "statut": "not published",
+    "ou": null,
+    "grille": null,
+    "max_minutes": null,
+    "payer": null,
+    "amende": "not published",
+    "source": null,
+    "citation": null
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": null,
+    "citation": null
+  },
+  "parkings": [],
+  "hist": [
+    {
+      "date": "2021-03-08",
+      "quoi": "North Terminal drop-off charge introduced, 10 minutes",
+      "avant": "no charge",
+      "apres": "£5 for 10 minutes, £1 per additional minute up to 20 minutes, max £25, max stay 30 min",
+      "source": "lgwPress2021",
+      "citation": "on 8 March 2021 it will introduce a £5 charge for vehicles [...] The charge will be extended to the South Terminal forecourt at a later date. [...] The charge will be £5 for 10 minutes, and £1 for each additional minute up to 20 minutes. The maximum charge will be £25 and the maximum length of stay 30 mins. [...] Free drop off or pick up will be available at the airport’s long stay car park. [...] with two hours free parking and a free shuttle bus to the terminal.",
+      "montants": [
+        0,
+        5
+      ]
+    }
+  ],
+  "retires": [
+    {
+      "nom": "Drop-off (North and South Terminal) current charge",
+      "raison": "official page blocked (403)"
+    },
+    {
+      "nom": "South Terminal Short Stay and other car parks",
+      "raison": "official pages blocked (403)"
+    }
+  ],
+  "prebook": "not read (site blocked)",
+  "notes": "Search snippets mention increases to £6 (Jan 2024), £7 (May 2025) and £10 (6 January 2026), but no official page for them was readable, so nothing recorded."
+}

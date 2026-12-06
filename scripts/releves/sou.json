@@ -1,0 +1,140 @@
+{
+  "code": "SOU",
+  "id": "sou",
+  "retrieved": "2026-12-06",
+  "nom": "Southampton",
+  "ville": "Southampton",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "sources": {
+    "souPudo": {
+      "url": "https://www.southamptonairport.com/to-from/pick-up-drop-off/",
+      "label": "Southampton Airport — Pick up & Drop Off",
+      "published": null
+    },
+    "souShort": {
+      "url": "https://www.southamptonairport.com/parking/short-stay-parking/",
+      "label": "Southampton Airport — Short Stay Parking (Turn up prices)",
+      "published": null
+    },
+    "souPriority": {
+      "url": "https://www.southamptonairport.com/parking/priority-parking/",
+      "label": "Southampton Airport — Priority Parking (Turn up prices)",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Pick up & Drop Off zone, ground floor of the short stay multi-storey car park, one-minute walk from the terminal",
+    "grille": [
+      {
+        "a": 20,
+        "prix": 7
+      }
+    ],
+    "max_minutes": 20,
+    "payer": "Credit/debit card or contactless at the exit barrier (card payments only)",
+    "amende": "£80 enforcement charge for stopping outside the car parks, reduced to £50 if paid within 14 days",
+    "source": "souPudo",
+    "citation": "Pick up & Drop Off is available just a one-minute walk away from the main terminal in the short stay car park. Passengers who choose this option will be charged a £7 fee for 20 minutes. [...] Pick up & Drop Off For stays of 20 minutes or less [...] Our Pick up & Drop-Off is located undercover on the ground floor of the short stay car park. [...] for drivers wishing to wait for longer than 20 minutes, we recommend using our Short Stay car park instead [...] When exiting the Pick up & Drop Off, simply drive up to the exit barrier where payment can be made. Payment can be made using credit/debit cards, contactless technology is also in place (there is no additional fee for using cards). [...] An £80.00 enforcement charge is payable by drivers who stop their vehicles to drop off and pick up passengers outside of the Short Stay and Long Stay car parks. This charge is reduced to £50.00 if paid within 14 days."
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Pick up & Drop Off zone, ground floor of the short stay multi-storey car park, one-minute walk from the terminal",
+    "grille": [
+      {
+        "a": 20,
+        "prix": 7
+      }
+    ],
+    "max_minutes": 20,
+    "payer": "Credit/debit card or contactless at the exit barrier (card payments only)",
+    "amende": "£80 enforcement charge for stopping outside the car parks, reduced to £50 if paid within 14 days",
+    "source": "souPudo",
+    "citation": "Pick up & Drop Off is available just a one-minute walk away from the main terminal in the short stay car park. Passengers who choose this option will be charged a £7 fee for 20 minutes. [...] Pick up & Drop Off For stays of 20 minutes or less [...] Our Pick up & Drop-Off is located undercover on the ground floor of the short stay car park. [...] for drivers wishing to wait for longer than 20 minutes, we recommend using our Short Stay car park instead [...] When exiting the Pick up & Drop Off, simply drive up to the exit barrier where payment can be made. Payment can be made using credit/debit cards, contactless technology is also in place (there is no additional fee for using cards). [...] An £80.00 enforcement charge is payable by drivers who stop their vehicles to drop off and pick up passengers outside of the Short Stay and Long Stay car parks. This charge is reduced to £50.00 if paid within 14 days."
+  },
+  "gratuit": {
+    "statut": "none",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "souPudo",
+    "citation": "Southampton Airport does not currently offer a free pick up or drop-off option or any shuttle bus connections due to the Long Stay car park closure."
+  },
+  "parkings": [
+    {
+      "id": "sou-short",
+      "nom": "Short Stay (multi-storey)",
+      "type": "multi",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 20,
+          "prix": 7
+        },
+        {
+          "a": 60,
+          "prix": 15
+        },
+        {
+          "a": 90,
+          "prix": 20
+        },
+        {
+          "a": 240,
+          "prix": 30
+        },
+        {
+          "a": 1440,
+          "prix": 60
+        },
+        {
+          "a": 2880,
+          "prix": 115
+        },
+        {
+          "a": 4320,
+          "prix": 170
+        },
+        {
+          "a": 5760,
+          "prix": 225
+        }
+      ],
+      "jour": null,
+      "source": "souShort",
+      "citation": "TURN UP PRICES [...] Duration Price / Up to 20 minutes £7.00 / Up to 1 hour £15.00 / Up to 90 minutes £20.00 / Up to 4 hours £30.00 / Up to 24 hours £60.00 / Up to 2 days £115.00 / Up to 3 days £170.00 / Up to 4 days £225.00",
+      "note": "turn-up price; 1-3 minute walk; tariff beyond 4 days not published"
+    },
+    {
+      "id": "sou-priority",
+      "nom": "Priority Parking",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 1440,
+          "prix": 65
+        }
+      ],
+      "jour": 65,
+      "source": "souPriority",
+      "citation": "You can also buy priority parking on the day, simply turn up and follow the signs to the Priority parking area. TURN UP PRICES [...] Duration Price / 24 hours £65.00 / Additional 24 hours (or part thereof) £65.00",
+      "note": "turn-up price; 60 second walk to the terminal"
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Long Stay",
+      "raison": "Our Long Stay car park is currently closed."
+    },
+    {
+      "nom": "Meet & Greet",
+      "raison": "price only in the booking tool ('Prices start from £' with no figure)"
+    }
+  ],
+  "prebook": "Book in advance for some of our most attractive rates and a guaranteed space for a duration greater than 24 hours",
+  "notes": "The £10/£18/£30/£60 table on the pick-up/drop-off page is for bus operators (Information for Bus Operators, Pay With Your Plates), not cars. Blue Badge holders: 30 minutes free in the short stay car park after validation. No dated increase found on official pages."
+}

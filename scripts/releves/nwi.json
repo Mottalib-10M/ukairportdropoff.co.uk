@@ -1,0 +1,177 @@
+{
+  "code": "NWI",
+  "id": "nwi",
+  "retrieved": "2026-12-06",
+  "nom": "Norwich",
+  "ville": "Norwich",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "sources": {
+    "nwiPark": {
+      "url": "https://www.norwichairport.co.uk/car-parking/",
+      "label": "Norwich Airport — Car Parking (Drop Off and Pick Up, Car Park Tariff (not booked))",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Designated drop-off lane in Car Park 1 (Short Stay), in front of the terminal",
+    "grille": [
+      {
+        "a": 20,
+        "prix": 8
+      },
+      {
+        "a": 60,
+        "prix": 15
+      },
+      {
+        "a": 240,
+        "prix": 20
+      },
+      {
+        "a": 720,
+        "prix": 30
+      },
+      {
+        "a": 1440,
+        "prix": 50
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Contactless, debit or credit card only: pay stations (pick-up/drop-off area, Arrivals), Departures Information Desk, or card at the exit barrier",
+    "amende": "penalty charge from Vehicle Control Services Limited for stopping outside Car Park 1; amount not published",
+    "source": "nwiPark",
+    "citation": "If you’re dropping friends, colleagues or loved ones at the airport or picking them up, you can park for up to 20 mins for £8 in Car Park 1 (Short Stay) , allowing you time to wave them off or greet them on return. Please see below ‘Car Park tariff (not booked)’ for parking charges over 20 minutes. [...] drop-off and pick-up is only permitted in the designated area within Car Park One in front of the terminal building. [...] Stopping or waiting in unauthorised areas risk incurring a penalty charge from Vehicle Control Services Limited, which enforces traffic regulations on airport land. || Tariff: Stay Length Car Park 1 (Short Stay) / Up to 20 Minutes £8.00 / 20 – 60 Minutes £15.00 / 1 – 4 hours £20.00 / 4 – 12 hours £30.00 / 12 – 24 hours £50.00 / Per additional 24 hours (or part thereof) £50.00"
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Designated drop-off lane in Car Park 1 (Short Stay), in front of the terminal",
+    "grille": [
+      {
+        "a": 20,
+        "prix": 8
+      },
+      {
+        "a": 60,
+        "prix": 15
+      },
+      {
+        "a": 240,
+        "prix": 20
+      },
+      {
+        "a": 720,
+        "prix": 30
+      },
+      {
+        "a": 1440,
+        "prix": 50
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Contactless, debit or credit card only: pay stations (pick-up/drop-off area, Arrivals), Departures Information Desk, or card at the exit barrier",
+    "amende": "penalty charge from Vehicle Control Services Limited for stopping outside Car Park 1; amount not published",
+    "source": "nwiPark",
+    "citation": "If you’re dropping friends, colleagues or loved ones at the airport or picking them up, you can park for up to 20 mins for £8 in Car Park 1 (Short Stay) , allowing you time to wave them off or greet them on return. Please see below ‘Car Park tariff (not booked)’ for parking charges over 20 minutes. [...] drop-off and pick-up is only permitted in the designated area within Car Park One in front of the terminal building. [...] Stopping or waiting in unauthorised areas risk incurring a penalty charge from Vehicle Control Services Limited, which enforces traffic regulations on airport land. || Tariff: Stay Length Car Park 1 (Short Stay) / Up to 20 Minutes £8.00 / 20 – 60 Minutes £15.00 / 1 – 4 hours £20.00 / 4 – 12 hours £30.00 / 12 – 24 hours £50.00 / Per additional 24 hours (or part thereof) £50.00"
+  },
+  "gratuit": {
+    "statut": "not published",
+    "ou": null,
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "nwiPark",
+    "citation": null
+  },
+  "parkings": [
+    {
+      "id": "nwi-cp1",
+      "nom": "Car Park 1 (Short Stay)",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 20,
+          "prix": 8
+        },
+        {
+          "a": 60,
+          "prix": 15
+        },
+        {
+          "a": 240,
+          "prix": 20
+        },
+        {
+          "a": 720,
+          "prix": 30
+        },
+        {
+          "a": 1440,
+          "prix": 50
+        }
+      ],
+      "jour": 50,
+      "source": "nwiPark",
+      "citation": "Stay Length Car Park 1 (Short Stay) / Up to 20 Minutes £8.00 / 20 – 60 Minutes £15.00 / 1 – 4 hours £20.00 / 4 – 12 hours £30.00 / 12 – 24 hours £50.00 / Per additional 24 hours (or part thereof) £50.00",
+      "note": "drive-up (not booked) price; 'Prices are displayed at car park entrances and may be subject to change.'"
+    },
+    {
+      "id": "nwi-cp2",
+      "nom": "Car Park 2 (Long Stay)",
+      "type": "long",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 10
+        },
+        {
+          "a": 60,
+          "prix": 10
+        },
+        {
+          "a": 120,
+          "prix": 10
+        },
+        {
+          "a": 240,
+          "prix": 10
+        },
+        {
+          "a": 720,
+          "prix": 35
+        },
+        {
+          "a": 1440,
+          "prix": 35
+        },
+        {
+          "a": 2880,
+          "prix": 50
+        },
+        {
+          "a": 4320,
+          "prix": 75
+        },
+        {
+          "a": 5760,
+          "prix": 105
+        },
+        {
+          "a": 7200,
+          "prix": 135
+        }
+      ],
+      "jour": 30,
+      "source": "nwiPark",
+      "citation": "Stay Length Car Park 2 (Long Stay) / Up to 30 Minutes £10.00 / 30 – 60 Minutes £10.00 / 1 – 2 hours £10.00 / 2 – 4 hours £10.00 / 4 – 12 hours £35.00 / 12 – 24 hours £35.00 / 1 Day £35.00 / 2 Days £50.00 / 3 Days £75.00 / 4 Days £105.00 / 5 Days £135.00 / Per additional 24 hours (or part thereof) £30.00",
+      "note": "drive-up (not booked) price; walk/shuttle not stated on the page"
+    }
+  ],
+  "hist": [],
+  "retires": [],
+  "prebook": "If you’re not able to pre-book your parking, you can simply turn-up and park. However, if you want to guarantee your space then we do recommend that you pre-book.",
+  "notes": "No free drop-off option published. Car park access mode not stated; 'walk' assumed. Blue Badge holders: up to 4 hours at the 20-minute rate in Car Park 1 after validation. Pre-booked overstay: £30 per day or part thereof. No price history found on official pages."
+}

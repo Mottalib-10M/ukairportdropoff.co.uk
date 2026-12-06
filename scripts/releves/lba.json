@@ -1,0 +1,19 @@
+{
+  "code": "LBA",
+  "id": "lba",
+  "nom": "Leeds Bradford",
+  "ville": "Leeds",
+  "nation": "England",
+  "lisible": false,
+  "raison": "www.leedsbradfordairport.co.uk answers HTTP 429 with a 'Vercel Security Checkpoint' browser challenge to curl and WebFetch (retried after waits of 1-2 minutes, also /help/faqs/parking and leedsbradfordairport.co.uk); no other official operator domain found readable",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": null,
+  "pickup": null,
+  "gratuit": null,
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "No figure recorded: official site unreadable without browser/header tricks (forbidden). Search snippets showed figures but they may not be used."
+}

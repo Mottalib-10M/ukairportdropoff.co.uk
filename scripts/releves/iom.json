@@ -1,0 +1,281 @@
+{
+  "code": "IOM",
+  "id": "iom",
+  "nom": "Isle of Man (Ronaldsway)",
+  "ville": "Ballasalla",
+  "nation": "Isle of Man",
+  "lisible": true,
+  "raison": "gov.im/airport rejects automated requests ('Request Rejected'); the airport's own site airport.im (Isle of Man Government, Department of Infrastructure) is readable and used instead",
+  "retrieved": "2026-12-06",
+  "sources": {
+    "iomParking": {
+      "url": "https://airport.im/getting-to-and-from-the-airport/parking-at-the-airport/",
+      "label": "Isle of Man Airport — Parking at the airport",
+      "published": null
+    },
+    "iomPudo": {
+      "url": "https://airport.im/getting-to-and-from-the-airport/pick-up-and-drop-off/",
+      "label": "Isle of Man Airport — Pick-up & drop-off",
+      "published": null
+    },
+    "iomTC": {
+      "url": "https://airport.im/media/xzppcgmd/terms-and-conditions-2025.pdf",
+      "label": "Isle of Man Airport parking terms and conditions 2025",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "free",
+    "ou": "Pick-up and drop-off zone directly outside the terminal building",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not applicable",
+    "amende": "Unattended vehicles subject to fixed penalties or removal (amount for the zone not published)",
+    "source": "iomPudo",
+    "citation": "We provide a free pick-up and drop-off zone directly outside the terminal building for your convenience. ... No Waiting. This area is strictly for immediate drop-offs and pick-ups. ... Unattended vehicles will be subject to fixed penalties or removal."
+  },
+  "pickup": {
+    "statut": "free",
+    "ou": "Same free zone outside the terminal (no waiting); for waiting, Short Stay Parking free 15 min (Premium) / 30 min (Standard) with disc",
+    "grille": [],
+    "max_minutes": null,
+    "payer": "not applicable",
+    "amende": "Unattended vehicles subject to fixed penalties or removal",
+    "source": "iomPudo",
+    "citation": "We provide a free pick-up and drop-off zone directly outside the terminal building ... If you’re waiting for an arriving passenger, we recommend using the Short Stay Parking, where you can park for free for up to 15 minutes (Premium Zone) or 30 minutes (Standard Zone) with a displayed parking disc."
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Standard Parking (Green Zone), a short walk to the terminal: free up to 30 minutes with a displayed parking disc (Premium Red Zone: 15 minutes)",
+    "minutes_gratuites": 30,
+    "navette": null,
+    "source": "iomParking",
+    "citation": "Free Parking Up to 15 minutes (Premium) or 30 minutes (Standard) with a displayed parking disc. ... Free parking return restriction: 2 hours"
+  },
+  "parkings": [
+    {
+      "id": "iom-premium",
+      "nom": "Premium Parking (Red Zone, RingGo 35800)",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 15,
+          "prix": 0
+        },
+        {
+          "a": 120,
+          "prix": 3
+        },
+        {
+          "a": 240,
+          "prix": 5
+        },
+        {
+          "a": 360,
+          "prix": 6
+        },
+        {
+          "a": 480,
+          "prix": 8
+        },
+        {
+          "a": 720,
+          "prix": 12
+        },
+        {
+          "a": 960,
+          "prix": 15
+        },
+        {
+          "a": 1440,
+          "prix": 17
+        },
+        {
+          "a": 2880,
+          "prix": 24
+        },
+        {
+          "a": 4320,
+          "prix": 31
+        },
+        {
+          "a": 5760,
+          "prix": 37
+        },
+        {
+          "a": 7200,
+          "prix": 43
+        },
+        {
+          "a": 8640,
+          "prix": 49
+        },
+        {
+          "a": 10080,
+          "prix": 54
+        },
+        {
+          "a": 11520,
+          "prix": 59
+        },
+        {
+          "a": 12960,
+          "prix": 64
+        },
+        {
+          "a": 14400,
+          "prix": 69
+        },
+        {
+          "a": 15840,
+          "prix": 74
+        },
+        {
+          "a": 17280,
+          "prix": 79
+        },
+        {
+          "a": 18720,
+          "prix": 84
+        },
+        {
+          "a": 20160,
+          "prix": 89
+        },
+        {
+          "a": 21600,
+          "prix": 94
+        },
+        {
+          "a": 23040,
+          "prix": 99
+        },
+        {
+          "a": 24480,
+          "prix": 104
+        },
+        {
+          "a": 25920,
+          "prix": 109
+        },
+        {
+          "a": 27360,
+          "prix": 114
+        },
+        {
+          "a": 28800,
+          "prix": 119
+        },
+        {
+          "a": 129600,
+          "prix": 120
+        }
+      ],
+      "jour": null,
+      "source": "iomParking",
+      "citation": "Max charge: £120.00 per session | Up to 15 mins Free with parking disc | Up to 2 hours £3.00 | 2 to 4 hours £5.00 | Up to 6 hours £6.00 | Up to 8 hours £8.00 | Up to 12 hours £12.00 | Up to 16 hours £15.00 | Up to 24 hours £17.00 | Up to 2 days £24.00 | Up to 3 days £31.00 | Up to 4 days £37.00 | Up to 5 days £43.00 | Up to 6 days £49.00 | Up to 7 days £54.00 | Up to 8 days £59.00 | Up to 9 days £64.00 | Up to 10 days £69.00 | Up to 11 days £74.00 | Up to 12 days £79.00 | Up to 13 days £84.00 | Up to 14 days £89.00 | Up to 15 days £94.00 | Up to 16 days £99.00 | Up to 17 days £104.00 | Up to 18 days £109.00 | Up to 19 days £114.00 | Up to 20 days £119.00 | 21 to 90 days £120.00",
+      "note": "Turn-up-and-pay via RingGo/phone/info desk (card only); payment in advance. Beyond 90 days not covered."
+    },
+    {
+      "id": "iom-standard",
+      "nom": "Standard Parking (Green Zone, RingGo 35801)",
+      "type": "long",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 0
+        },
+        {
+          "a": 120,
+          "prix": 2.5
+        },
+        {
+          "a": 240,
+          "prix": 4
+        },
+        {
+          "a": 480,
+          "prix": 5
+        },
+        {
+          "a": 720,
+          "prix": 7.5
+        },
+        {
+          "a": 960,
+          "prix": 11
+        },
+        {
+          "a": 1440,
+          "prix": 15
+        },
+        {
+          "a": 2880,
+          "prix": 20
+        },
+        {
+          "a": 4320,
+          "prix": 26
+        },
+        {
+          "a": 5760,
+          "prix": 32
+        },
+        {
+          "a": 7200,
+          "prix": 38
+        },
+        {
+          "a": 8640,
+          "prix": 44
+        },
+        {
+          "a": 10080,
+          "prix": 50
+        },
+        {
+          "a": 11520,
+          "prix": 55
+        },
+        {
+          "a": 12960,
+          "prix": 60
+        },
+        {
+          "a": 14400,
+          "prix": 65
+        },
+        {
+          "a": 15840,
+          "prix": 70
+        },
+        {
+          "a": 17280,
+          "prix": 75
+        },
+        {
+          "a": 18720,
+          "prix": 80
+        },
+        {
+          "a": 20160,
+          "prix": 85
+        },
+        {
+          "a": 129600,
+          "prix": 90
+        }
+      ],
+      "jour": null,
+      "source": "iomParking",
+      "citation": "Up to 15 mins Free with parking disc | Up to 30 mins Free with parking disc | Up to 2 hours £2.50 | 2 to 4 hours £4.00 | Up to 6 hours Not available | Up to 8 hours £5.00 | Up to 12 hours £7.50 | Up to 16 hours £11.00 | Up to 24 hours £15.00 | Up to 2 days £20.00 | Up to 3 days £26.00 | Up to 4 days £32.00 | Up to 5 days £38.00 | Up to 6 days £44.00 | Up to 7 days £50.00 | Up to 8 days £55.00 | Up to 9 days £60.00 | Up to 10 days £65.00 | Up to 11 days £70.00 | Up to 12 days £75.00 | Up to 13 days £80.00 | Up to 14 days £85.00 | 15 to 90 days £90.00",
+      "note": "'Up to 6 hours: Not available' read as 4-8 hours = £5.00. Motorbikes half-price standard tariff. Beyond 90 days not covered."
+    }
+  ],
+  "hist": [],
+  "retires": [],
+  "prebook": "You can purchase car parking at the airport in advance by pre-booking on the RingGo app (T&C 1.1); no separate online price published.",
+  "notes": "Blue Badge: free up to 1 hour (badge + disc). Failure to pay: 'May result in a £60 penalty or vehicle removal'. No cash: RingGo app/online/phone 01624 825717/info desk card only. No dated official increase readable (gov.im press releases blocked). Isle of Man is a Crown Dependency, not UK."
+}

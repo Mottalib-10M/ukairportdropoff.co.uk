@@ -1,0 +1,205 @@
+{
+  "code": "ABZ",
+  "id": "abz",
+  "nom": "Aberdeen",
+  "ville": "Aberdeen",
+  "nation": "Scotland",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "abzDropoff": {
+      "url": "https://www.aberdeenairport.com/transport-and-directions/dropping-off-at-aberdeen-airport/",
+      "label": "Aberdeen Airport — Dropping off at Aberdeen Airport (Express Drop Off)",
+      "published": null
+    },
+    "abzShort": {
+      "url": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-parking/short-stay-parking/",
+      "label": "Aberdeen Airport — Short Stay Parking",
+      "published": null
+    },
+    "abzLong": {
+      "url": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-parking/long-stay-parking/",
+      "label": "Aberdeen Airport — Long Stay Parking",
+      "published": null
+    },
+    "abzPay": {
+      "url": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-parking/ways-to-pay/",
+      "label": "Aberdeen Airport — Ways to Pay",
+      "published": null
+    },
+    "abzPress2022": {
+      "url": "https://www.aberdeenairport.com/about-us/media-centre/2022/review-of-express-drop-off-facilities-at-aberdeen-international-airport/",
+      "label": "Aberdeen Airport media centre — Review of Express Drop Off facilities",
+      "published": "2022-01-31"
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Express Drop-off, upper forecourt directly outside the main terminal building",
+    "grille": [
+      {
+        "a": 15,
+        "prix": 7.0
+      },
+      {
+        "chaque": 1,
+        "prix": 1.0,
+        "jusqua": 30
+      },
+      {
+        "a": 120,
+        "prix": 50.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Card only (credit/debit, contactless) at the forecourt exit barrier; no card fee",
+    "amende": "not published (over 30 minutes the page sets a flat £50 charge, included in the calculator up to 2 hours)",
+    "source": "abzDropoff",
+    "citation": "Drop Off is charged at £7.00 to stay for up to 15 minutes. [...] If drivers choose to stay in the Express Drop-off for longer than 15 minutes, they will pay a premium charge on exit, as per the below table: Card Payments Only | Drop Off - 15 minutes £7.00 | Per minute thereafter £1.00 | Flat charge after 30 mins £50.00. Payment can be made at the forecourt exit barrier using credit/debit cards, contactless technology is also in place (there is no additional fee for using cards)."
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Express Drop-off, upper forecourt directly outside the main terminal building",
+    "grille": [
+      {
+        "a": 15,
+        "prix": 7.0
+      },
+      {
+        "chaque": 1,
+        "prix": 1.0,
+        "jusqua": 30
+      },
+      {
+        "a": 120,
+        "prix": 50.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Card only (credit/debit, contactless) at the forecourt exit barrier; no card fee",
+    "amende": "not published (over 30 minutes the page sets a flat £50 charge, included in the calculator up to 2 hours)",
+    "source": "abzDropoff",
+    "citation": "Pick-Up and Drop-Off: Ideal for very short stays to pick up colleagues, family, or friends. If you need to wait longer than 15 minutes, you can use the long-stay car-park for free for 1 hour. | Drop Off - 15 minutes £7.00 | Per minute thereafter £1.00 | Flat charge after 30 mins £50.00"
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay car park, free for up to 1 hour, then free shuttle bus to the terminal",
+    "minutes_gratuites": 60,
+    "navette": "free on-demand shuttle bus, usually less than 5 minutes to the terminal",
+    "source": "abzDropoff",
+    "citation": "Free Long Stay Pick Up & Drop Off. If close proximity to the airport isn't essential, our free Long Stay pick-up option could be more suited to your needs. Pull into our Long-stay car park and you can leave your car here free of charge for up to 1 hour. You can either wait here for your passenger or you can hop on the free shuttle bus to meet them at the terminal."
+  },
+  "parkings": [
+    {
+      "id": "abz-short",
+      "nom": "Short Stay (multi-storey)",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 20,
+          "prix": 8.0
+        },
+        {
+          "a": 60,
+          "prix": 15.0
+        },
+        {
+          "a": 90,
+          "prix": 20.0
+        },
+        {
+          "a": 240,
+          "prix": 30.0
+        },
+        {
+          "a": 1440,
+          "prix": 60.0
+        }
+      ],
+      "jour": null,
+      "source": "abzShort",
+      "citation": "Turn up Prices. Book in advance and save up to 60% on turn-up prices for a duration greater than 24 hours. Card Payments Only. Duration / Price: 20 minutes £8.00 | 1 hour £15.00 | 90 minutes £20.00 | Up to 4 hours £30.00 | 24 hours £60.00",
+      "note": "Turn-up price; no rate published beyond 24 hours. Blue Badge holders: 30 minutes free in this car park. Coach tariffs separate (20 min £10, 1 h £18, 90 min £22, up to 4 h £45)."
+    },
+    {
+      "id": "abz-long",
+      "nom": "Long Stay",
+      "type": "long",
+      "acces": "shuttle",
+      "grille": [
+        {
+          "a": 60,
+          "prix": 0.0
+        },
+        {
+          "a": 90,
+          "prix": 35.0
+        },
+        {
+          "a": 240,
+          "prix": 35.0
+        },
+        {
+          "a": 1440,
+          "prix": 35.0
+        },
+        {
+          "a": 2880,
+          "prix": 60.0
+        },
+        {
+          "a": 4320,
+          "prix": 80.0
+        },
+        {
+          "a": 5760,
+          "prix": 96.0
+        },
+        {
+          "a": 7200,
+          "prix": 105.0
+        },
+        {
+          "a": 8640,
+          "prix": 115.0
+        },
+        {
+          "a": 10080,
+          "prix": 125.0
+        }
+      ],
+      "jour": 10.0,
+      "source": "abzLong",
+      "citation": "Turn up Prices. Book in advance and save up to 60% on turn-up prices for a duration greater than 24 hours. Card Payments Only. Duration / Price: Up to 1 hour £0.00 | 90 mins £35.00 | Up to 4 hours £35.00 | Up to 24 hours £35.00 | 2 days £60.00 | 3 days £80.00 | 4 days £96.00 | 5 days £105.00 | 6 days £115.00 | 7 days £125.00 | Per day or part of thereafter £10.00",
+      "note": "Turn-up price at the barrier; first hour free; free on-demand shuttle (<5 min)."
+    }
+  ],
+  "hist": [
+    {
+      "date": "2022-02-01",
+      "quoi": "Express Drop Off, 10 minutes",
+      "avant": "£3 for 10 minutes",
+      "apres": "£4 for 10 minutes",
+      "source": "abzPress2022",
+      "citation": "The Express Drop Off fee will be set at £4 for 10 minutes an increase of £1 from February 1, 2022",
+      "montants": [
+        3,
+        4
+      ]
+    }
+  ],
+  "retires": [
+    {
+      "nom": "Offshore Parking",
+      "raison": "only 'from £4.00 per day' published, no drive-up tariff"
+    },
+    {
+      "nom": "Long Stay pre-booked ('1-week Long Stay parking starts at £49.99')",
+      "raison": "online dynamic price"
+    }
+  ],
+  "prebook": "Book in advance and save up to 60% on turn-up prices for a duration greater than 24 hours",
+  "notes": "Express Drop Off: £7 for 15 min, then £1/min to 30 min (i.e. up to £22 at 30 min), then flat £50 beyond 30 min (upper limit of the flat charge not published). The date of the move from £4/10 min (2022) to £7/15 min is not published on any official page found. Blue Badge holders must not use Express Drop Off; 30 min free in Short Stay. All car parks cashless. The 2022 release mentioned free first 10 min for registered EVs; current drop-off page does not mention it (not recorded as current)."
+}

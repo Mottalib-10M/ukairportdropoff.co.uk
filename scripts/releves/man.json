@@ -1,0 +1,186 @@
+{
+  "code": "MAN",
+  "id": "man",
+  "nom": "Manchester",
+  "ville": "Manchester",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "manPudo": {
+      "url": "https://www.manchesterairport.co.uk/getting-to-and-from/pick-up-and-drop-off/",
+      "label": "Manchester Airport — Pick Up & Drop Off",
+      "published": null
+    },
+    "manTurnUp": {
+      "url": "https://www.manchesterairport.co.uk/parking/turn-up-and-park/",
+      "label": "Manchester Airport — Turn Up & Park",
+      "published": null
+    },
+    "manFaq": {
+      "url": "https://www.manchesterairport.co.uk/parking/car-parking-faqs/",
+      "label": "Manchester Airport — Car Parking FAQs",
+      "published": null
+    },
+    "manJetParks": {
+      "url": "https://www.manchesterairport.co.uk/parking/jetparks/",
+      "label": "Manchester Airport — JetParks",
+      "published": null
+    },
+    "manMultiStorey": {
+      "url": "https://www.manchesterairport.co.uk/parking/multi-storey/",
+      "label": "Manchester Airport — Multi Storey",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Terminal 2 Drop Off (upper forecourt next to check-in, or lower forecourt on Arrivals level) and Terminal 3 Drop Off; barrierless, ANPR",
+    "grille": [
+      {
+        "a": 5,
+        "prix": 5.5
+      },
+      {
+        "a": 10,
+        "prix": 6.5
+      },
+      {
+        "a": 30,
+        "prix": 25.0
+      }
+    ],
+    "max_minutes": 30,
+    "payer": "Online after exit (pay.manchesterairport.co.uk) by midnight the following day, or AutoPay account; no payment in the zone, no cash",
+    "amende": "£100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days; £100 charge for picking up passengers in the Drop Off zone",
+    "source": "manPudo",
+    "citation": "5 minutes £5.50 | 10 minutes £6.50 | Up to 30 minutes £25 [same table for Terminal 2 and Terminal 3] — Maximum stay is 30 minutes. Payments must be made online by midnight the following day. Please note: A £100 charge will be applied to those attempting to pick up passengers in the Drop Off zone. — If payment is not received by midnight the following day, a £100.00 Parking Charge Notice will be issued, which will be reduced to £60.00 if paid within 14 days."
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "T2 Express Pick Up (follow signs for P3) and T3 Express Pick Up",
+    "grille": [
+      {
+        "a": 15,
+        "prix": 6.6
+      }
+    ],
+    "max_minutes": 15,
+    "payer": "Online after exit by midnight the following day, or AutoPay account",
+    "amende": "£60 overstay charge beyond 15 minutes; £100.00 Parking Charge Notice, reduced to £60.00 if paid within 14 days for non-payment",
+    "source": "manPudo",
+    "citation": "Up to 15 mins £6.60 [Terminal 2 and Terminal 3 tabs] — Maximum stay is 15 minutes. Payments must be made online by midnight the following day. — Visitors who overstay the 15-minute maximum stay at T2 Express Pick Up will incur a £60 overstay charge. / Visitors who overstay the 15 minute maximum stay at T3 Express Pick Up will incur a £60 overstay charge."
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Free Drop Off area in JetParks 1 (postcode M90 5AZ), then free shuttle bus to the terminal (one-way)",
+    "minutes_gratuites": 60,
+    "navette": "free shuttle bus 24/7, journeys around 6 minutes, one-way car park to terminal",
+    "source": "manPudo",
+    "citation": "All passengers can use our free Drop Off area, located in JetParks 1. A free shuttle bus will take passengers to their terminal, with journeys taking around 6 minutes. The shuttle bus service runs 24/7, with marshals on hand to assist. Please note: the free shuttle bus is a one-way service from the car park to the terminal. [Car Parking FAQs:] Yes, we will continue to provide a free drop off option located at our JetParks 1 car park for a maximum of 60 minutes before any overstay fee is applied."
+  },
+  "parkings": [
+    {
+      "id": "man-t2-west-ms",
+      "nom": "T2 West Multi Storey (P3)",
+      "type": "multi",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 15,
+          "prix": 6.6
+        },
+        {
+          "a": 30,
+          "prix": 8.6
+        },
+        {
+          "a": 45,
+          "prix": 10.1
+        },
+        {
+          "a": 60,
+          "prix": 13.2
+        },
+        {
+          "a": 120,
+          "prix": 21.9
+        },
+        {
+          "a": 180,
+          "prix": 32.9
+        },
+        {
+          "a": 1440,
+          "prix": 63.4
+        }
+      ],
+      "jour": 63.4,
+      "source": "manTurnUp",
+      "citation": "Up to 15 mins £6.60 | Up to 30 mins £8.60 | Up to 45 mins £10.10 | Up to 1 hour £13.20 | Up to 2 hours £21.90 | Up to 3 hours £32.90 | Up to 24 hours and for each 24 hours thereafter £63.40",
+      "note": "Turn Up & Park tab 'T2 West Multi Storey and Pick Up'; barrierless, pay online by midnight the day after; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
+    },
+    {
+      "id": "man-t3-ms",
+      "nom": "T3 Multi Storey (P14)",
+      "type": "multi",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 15,
+          "prix": 6.6
+        },
+        {
+          "a": 30,
+          "prix": 8.6
+        },
+        {
+          "a": 45,
+          "prix": 10.1
+        },
+        {
+          "a": 60,
+          "prix": 13.2
+        },
+        {
+          "a": 120,
+          "prix": 21.9
+        },
+        {
+          "a": 180,
+          "prix": 32.9
+        },
+        {
+          "a": 1440,
+          "prix": 63.4
+        }
+      ],
+      "jour": 63.4,
+      "source": "manTurnUp",
+      "citation": "Up to 15 mins £6.60 | Up to 30 mins £8.60 | Up to 45 mins £10.10 | Up to 1 hour £13.20 | Up to 2 hours £21.90 | Up to 3 hours £32.90 | Up to 24 hours and for each 24 hours thereafter £63.40",
+      "note": "Turn Up & Park tab 'T3 Multi Storey Pick Up'; token at entry barrier, pay at machines or at exit barrier; drive-up price, online price may be lower; max stay 10 days for multi-storey car parks"
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "JetParks 1/3/Ringway",
+      "raison": "only 'From £' pre-book prices; minimum stay 3 days, no drive-up tariff published"
+    },
+    {
+      "nom": "Drop & Go / Drop & Go Express",
+      "raison": "pre-book only ('From £' prices), minimum stay 4 days"
+    },
+    {
+      "nom": "Short Stay (T2 Premium P2, T2 Park & Walk), Mid Stay Multi Storey P12, Long Stay",
+      "raison": "only 'From £' online prices, no drive-up tariff"
+    },
+    {
+      "nom": "Meet & Greet",
+      "raison": "price only in the booking tool"
+    }
+  ],
+  "prebook": "Pre-book and save up to 77%; 'we strongly recommend that you book your parking in advance to get the best price'",
+  "notes": "Terminal 1 no longer has its own drop-off (former T1 Multi Storey is now Mid Stay Multi Storey P12 for T2). Drop-off grille identical at T2 and T3. The pick-up figure (£6.60/15 min) equals the first step of the multi-storey turn-up tariff: pick-up is in the P3 / T3 multi-storey area. Blue Badge holders: forecourt drop-off free. No official dated increase found on the airport's own pages (press coverage not used). VAT treatment not stated on the page."
+}

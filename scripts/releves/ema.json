@@ -1,0 +1,157 @@
+{
+  "code": "EMA",
+  "id": "ema",
+  "nom": "East Midlands",
+  "ville": "Castle Donington",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "emaPudo": {
+      "url": "https://www.eastmidlandsairport.com/getting-to-and-from/pick-up-and-drop-off/",
+      "label": "East Midlands Airport — Pick Up & Drop Off",
+      "published": null
+    },
+    "emaTurnUp": {
+      "url": "https://www.eastmidlandsairport.com/parking/turn-up-and-park/",
+      "label": "East Midlands Airport — Turn Up and Park",
+      "published": null
+    },
+    "emaFaq": {
+      "url": "https://www.eastmidlandsairport.com/parking/car-parking-faqs/",
+      "label": "East Midlands Airport — Car Parking FAQs",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Rapid Drop Off, directly outside the terminal (barrierless, drop off only)",
+    "grille": [
+      {
+        "a": 10,
+        "prix": 8.0
+      },
+      {
+        "chaque": 1,
+        "prix": 1.0,
+        "jusqua": 30
+      }
+    ],
+    "max_minutes": 30,
+    "payer": "Online by midnight the following day, or AutoPay account; payment only after the visit",
+    "amende": "£100 Parking Charge, reduced to £60 if paid within 14 days",
+    "source": "emaPudo",
+    "citation": "Up to 10 minutes £8 | Every minute after the first 10 minutes £1 — Maximum stay is 30 minutes. Payments must be made online by midnight the following day. — If payment is not received by midnight the following day, a £100 Parking Charge will be issued, which will be reduced to £60 if paid within 14 days."
+  },
+  "pickup": {
+    "statut": "car park",
+    "ou": "Short Stay 1 car park (pick up or drop off, walk to terminal)",
+    "grille": [
+      {
+        "a": 30,
+        "prix": 12.0
+      },
+      {
+        "a": 60,
+        "prix": 14.0
+      },
+      {
+        "a": 120,
+        "prix": 18.0
+      },
+      {
+        "a": 180,
+        "prix": 22.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Token at entry barrier; pay at automatic ticket machines or at the exit barrier by credit/debit card",
+    "amende": "not published",
+    "source": "emaPudo",
+    "citation": "You can pick up or drop off in the Short Stay 1 car park. ... Up to 30 minutes £12 | Up to 30 minutes for Blue Badge holders (Short Stay 1 only) Free | Up to 1 hour £14 | Up to 2 hours £18 | Up to 3 hours £22"
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Long Stay 2 car park, 15-20 minute walk from the terminal (shuttle currently unavailable)",
+    "minutes_gratuites": 60,
+    "navette": "shuttle currently unavailable, expected to resume in spring 2027; 15-20 minute walk",
+    "source": "emaPudo",
+    "citation": "We have a free pick-up or drop-off option at our Long Stay car park. This car park is free for up to 60 minutes. Long Stay 2 is a 15 - 20 minute walk or a short shuttle bus journey from the terminal. Please note that the shuttle service is currently unavailable and is expected to resume in spring 2027. ... Up to 60 minutes Free | Every minute after the first 60 minutes £1 — Please press for a token at the entry, which provides up to 1 hour of free parking. Overstay is charged at £1 per minute thereafter, and payment at the exit is card only."
+  },
+  "parkings": [
+    {
+      "id": "ema-ss1",
+      "nom": "Short Stay 1",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 12.0
+        },
+        {
+          "a": 60,
+          "prix": 14.0
+        },
+        {
+          "a": 120,
+          "prix": 18.0
+        },
+        {
+          "a": 180,
+          "prix": 22.0
+        },
+        {
+          "a": 1440,
+          "prix": 59.0
+        }
+      ],
+      "jour": 59.0,
+      "source": "emaTurnUp",
+      "citation": "Short Stay 1: Up to 30 minutes £12 | Up to 1 hour £14 | Up to 2 hours £18 | Up to 3 hours £22 | Up to 24 hours £59 | Each additional day after £59",
+      "note": "drive-up price; online price may be lower; Blue Badge holders free up to 30 minutes"
+    },
+    {
+      "id": "ema-ms3",
+      "nom": "Mid Stay 3",
+      "type": "mid",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 1440,
+          "prix": 50.0
+        },
+        {
+          "a": 2880,
+          "prix": 100.0
+        },
+        {
+          "a": 4320,
+          "prix": 135.0
+        }
+      ],
+      "jour": 65.0,
+      "source": "emaTurnUp",
+      "citation": "Mid Stay 3: Up to 24 hours £50 | Up to 2 days £100 | Up to 3 days £135 | Each additional day after £65",
+      "note": "drive-up price; 5-7 minute walk; online price may be lower"
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "JetParks 1 & 2, other Short Stay / Mid Stay car parks, Long Stay",
+      "raison": "only 'From £' pre-book prices"
+    },
+    {
+      "nom": "Meet & Greet",
+      "raison": "price only in the booking tool"
+    },
+    {
+      "nom": "Long Stay 2 (turn-up)",
+      "raison": "only the pick-up and drop-off use is priced (free 60 minutes, then £1 a minute); no daily turn-up tariff"
+    }
+  ],
+  "prebook": "Pre-book your parking and save up to 76%",
+  "notes": "The Car Parking FAQs page still carries old, contradictory figures ('Short Stay car park: 30 minutes' stay for £6', 'Short Stay: ... park here for up to 30 mins for free', 'The Rapid Drop off fee is £5 for 15 minutes', 'Rapid drop-off: £8 for 10 minutes and £1 for every minute thereafter'); figures recorded here come from the dedicated Pick Up & Drop Off and Turn Up and Park pages. Mid Stay 3 'each additional day' (£65) is higher than the first-day rate (£50), recorded as published. Lost Chip Coin: full day rate plus £5. FAQ: shuttle to Long Stay 2 'won't operate 1 November - 31 March'."
+}

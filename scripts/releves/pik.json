@@ -1,0 +1,195 @@
+{
+  "code": "PIK",
+  "id": "pik",
+  "nom": "Glasgow Prestwick",
+  "ville": "Prestwick",
+  "nation": "Scotland",
+  "lisible": true,
+  "raison": null,
+  "retrieved": "2026-12-06",
+  "sources": {
+    "pikParking": {
+      "url": "https://www.glasgowprestwick.com/parking/",
+      "label": "Glasgow Prestwick Airport — Parking (prices as of 01 April 26)",
+      "published": "2026-04-01"
+    },
+    "pikTerms": {
+      "url": "https://www.glasgowprestwick.com/parking/car-parking-terms-and-conditions/",
+      "label": "Glasgow Prestwick Airport — Car parking terms and conditions",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Drop-off and Pick-up area directly outside the terminal building in Car Park 1",
+    "grille": [
+      {
+        "a": 60,
+        "prix": 4.5
+      },
+      {
+        "a": 120,
+        "prix": 8.5
+      },
+      {
+        "a": 240,
+        "prix": 14.5
+      },
+      {
+        "a": 720,
+        "prix": 21.0
+      },
+      {
+        "a": 1440,
+        "prix": 33.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Cashless: card/contactless at the car park exit barrier or pay stations",
+    "amende": "not published",
+    "source": "pikParking",
+    "citation": "Our Drop-off and Pick-up area is conveniently located directly outside our terminal building in Car Park 1. There is a £4.50 charge for 60 minutes to use this service. Payments, including contactless, can be made at the car park exit barrier or at the car park pay stations. [...] Duration / Terminal Drop Off and Pick Up Gate / Price as of 01 April 26: Up to 60 minutes £4.50 | 1-2 hours £8.50 | 2-4 hours £14.50 | 4-12 hours £21.00 | 12-24 hours £33.00"
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Drop-off and Pick-up area directly outside the terminal building in Car Park 1",
+    "grille": [
+      {
+        "a": 60,
+        "prix": 4.5
+      },
+      {
+        "a": 120,
+        "prix": 8.5
+      },
+      {
+        "a": 240,
+        "prix": 14.5
+      },
+      {
+        "a": 720,
+        "prix": 21.0
+      },
+      {
+        "a": 1440,
+        "prix": 33.0
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Cashless: card/contactless at the car park exit barrier or pay stations",
+    "amende": "not published",
+    "source": "pikParking",
+    "citation": "Our Drop-off and Pick-up area is conveniently located directly outside our terminal building in Car Park 1. There is a £4.50 charge for 60 minutes to use this service. Payments, including contactless, can be made at the car park exit barrier or at the car park pay stations. [...] Duration / Terminal Drop Off and Pick Up Gate / Price as of 01 April 26: Up to 60 minutes £4.50 | 1-2 hours £8.50 | 2-4 hours £14.50 | 4-12 hours £21.00 | 12-24 hours £33.00"
+  },
+  "gratuit": {
+    "statut": "none",
+    "ou": "No free drop-off for the general public; Blue Badge holders only: up to 30 minutes free",
+    "minutes_gratuites": null,
+    "navette": null,
+    "source": "pikParking",
+    "citation": "Blue Badge holders are permitted up to 30 minutes free to pick up and drop off – please scan your Blue Badge at the exit barrier to validate your stay. Stays longer than 30 minutes will be subject to our normal car park rates."
+  },
+  "parkings": [
+    {
+      "id": "pik-cp1",
+      "nom": "Car Park One (Premium)",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 1440,
+          "prix": 42.0
+        },
+        {
+          "a": 2880,
+          "prix": 60.0
+        },
+        {
+          "a": 4320,
+          "prix": 74.0
+        },
+        {
+          "a": 5760,
+          "prix": 86.5
+        },
+        {
+          "a": 7200,
+          "prix": 98.5
+        },
+        {
+          "a": 8640,
+          "prix": 109.5
+        },
+        {
+          "a": 10080,
+          "prix": 120.0
+        },
+        {
+          "a": 11520,
+          "prix": 129.0
+        }
+      ],
+      "jour": 9.0,
+      "source": "pikParking",
+      "citation": "Car Park One (Premium) Turn Up Prices / Price as of 01 April 26: 1 Day £42.00 | 2 Days £60.00 | 3 Days £74.00 | 4 Days £86.50 | 5 Days £98.50 | 6 Days £109.50 | 7 Days £120.00 | 8 Days £129.00 | Per day thereafter £9.00",
+      "note": "Turn-up price; directly in front of the terminal. Stays under 24 h: the Drop Off and Pick Up Gate tariff (same car park) is the hourly scale."
+    },
+    {
+      "id": "pik-cp2",
+      "nom": "Car Park Two",
+      "type": "mid",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 1440,
+          "prix": 37.5
+        },
+        {
+          "a": 2880,
+          "prix": 44.5
+        },
+        {
+          "a": 4320,
+          "prix": 66.5
+        },
+        {
+          "a": 5760,
+          "prix": 75.5
+        },
+        {
+          "a": 7200,
+          "prix": 85.5
+        },
+        {
+          "a": 8640,
+          "prix": 94.5
+        },
+        {
+          "a": 10080,
+          "prix": 103.5
+        },
+        {
+          "a": 11520,
+          "prix": 112.0
+        }
+      ],
+      "jour": 8.0,
+      "source": "pikParking",
+      "citation": "Car Park Two Turn Up Prices / Price as of 01 April 26: 1 Day £37.50 | 2 Days £44.50 | 3 Days £66.50 | 4 Days £75.50 | 5 Days £85.50 | 6 Days £94.50 | 7 Days £103.50 | 8 Days £112.00 | Per day thereafter £8.00",
+      "note": "Turn-up price; two-minute walk to the terminal. 2→3 days jump (£44.50→£66.50) is as published."
+    }
+  ],
+  "hist": [],
+  "retires": [
+    {
+      "nom": "Car Park Three",
+      "raison": "pre-book only (closed end October to beginning of March), no turn-up tariff"
+    },
+    {
+      "nom": "Mini Bus and Coach Parking",
+      "raison": "no price published on the page"
+    }
+  ],
+  "prebook": "If pre-booking you must book at least 2 hours in advance.",
+  "notes": "Prices labelled 'Price as of 01 April 26' but previous prices are not published, so no hist entry. Car park 1 is height-limited to 2.2 m. Lost ticket fee £25 (terms). All payments cashless. Penalty for drop-off not published."
+}

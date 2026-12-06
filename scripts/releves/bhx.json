@@ -1,0 +1,19 @@
+{
+  "code": "BHX",
+  "id": "bhx",
+  "nom": "Birmingham",
+  "ville": "Birmingham",
+  "nation": "England",
+  "lisible": false,
+  "raison": "www.birminghamairport.co.uk answers 403 (Cloudflare 'Just a moment' challenge) to curl and WebFetch; other official hosts tried (airport., careers., authoring., prebook.birminghamairport.co.uk, /important-updates-premium-set-down-and-drop-off-car-park-tariffs/, /customer-support/car-parking/) all 403 or unreachable",
+  "retrieved": "2026-12-06",
+  "sources": {},
+  "dropoff": null,
+  "pickup": null,
+  "gratuit": null,
+  "parkings": [],
+  "hist": [],
+  "retires": [],
+  "prebook": null,
+  "notes": "No figure recorded: official site unreadable without browser/header tricks (forbidden). Search snippets showed figures but they may not be used."
+}

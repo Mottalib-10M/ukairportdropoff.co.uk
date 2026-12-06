@@ -1,0 +1,237 @@
+{
+  "code": "EXT",
+  "id": "ext",
+  "retrieved": "2026-12-06",
+  "nom": "Exeter",
+  "ville": "Exeter",
+  "nation": "England",
+  "lisible": true,
+  "raison": null,
+  "sources": {
+    "extPark": {
+      "url": "https://exeter-airport.co.uk/car-parking/",
+      "label": "Exeter Airport — Car Parking (Drop-off & Pick-up Procedures, Car Park Tariff (not booked))",
+      "published": null
+    }
+  },
+  "dropoff": {
+    "statut": "charged",
+    "ou": "Drop-off and pick-up bays in Car Park P1, opposite the Main Terminal (P1 short-stay tariff)",
+    "grille": [
+      {
+        "a": 15,
+        "prix": 8
+      },
+      {
+        "a": 30,
+        "prix": 15
+      },
+      {
+        "a": 60,
+        "prix": 15
+      },
+      {
+        "a": 240,
+        "prix": 20
+      },
+      {
+        "a": 720,
+        "prix": 30
+      },
+      {
+        "a": 1440,
+        "prix": 50
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Card payment machine at the exit barrier or other payment methods at the pay stations",
+    "amende": "not published",
+    "source": "extPark",
+    "citation": "If you’re dropping friends, colleagues or loved ones at the airport or picking them up, you can park for up to 30 mins for free in Car Park P4 or £8 for stays up to 15 minutes in Car Park P1, allowing you time to wave them off or greet them on return. Please see below ‘Car Park tariff (not booked)’ for parking charges over 15 minutes. Car Park P1 has drop-off and pick-up bays opposite the Main Terminal . Please use card payment machine at the Exit Barrier or other payment methods at the Pay Stations. [...] Stopping is not permitted on airport terminal approach roads. Airport Bylaw 4 (6) || Tariff: Stay Length | Car Park P1 | Car Park P2 | Car Park P4 / 0 – 15 minutes £8.00 £15.00 FREE / 15 – 30 minutes £15.00 £15.00 FREE / 30 – 60 minutes £15.00 £15.00 £2.00 / 1 – 4 Hours £20.00 £20.00 £5.00 / 4 – 12 Hours £30.00 £30.00 £12.00 / 12 – 24 Hours £50.00 £40.00 £25.00 / Per additional 24 hours (or part thereof) £50.00 £40.00 £30.00"
+  },
+  "pickup": {
+    "statut": "charged",
+    "ou": "Drop-off and pick-up bays in Car Park P1, opposite the Main Terminal (P1 short-stay tariff)",
+    "grille": [
+      {
+        "a": 15,
+        "prix": 8
+      },
+      {
+        "a": 30,
+        "prix": 15
+      },
+      {
+        "a": 60,
+        "prix": 15
+      },
+      {
+        "a": 240,
+        "prix": 20
+      },
+      {
+        "a": 720,
+        "prix": 30
+      },
+      {
+        "a": 1440,
+        "prix": 50
+      }
+    ],
+    "max_minutes": null,
+    "payer": "Card payment machine at the exit barrier or other payment methods at the pay stations",
+    "amende": "not published",
+    "source": "extPark",
+    "citation": "If you’re dropping friends, colleagues or loved ones at the airport or picking them up, you can park for up to 30 mins for free in Car Park P4 or £8 for stays up to 15 minutes in Car Park P1, allowing you time to wave them off or greet them on return. Please see below ‘Car Park tariff (not booked)’ for parking charges over 15 minutes. Car Park P1 has drop-off and pick-up bays opposite the Main Terminal . Please use card payment machine at the Exit Barrier or other payment methods at the Pay Stations. [...] Stopping is not permitted on airport terminal approach roads. Airport Bylaw 4 (6) || Tariff: Stay Length | Car Park P1 | Car Park P2 | Car Park P4 / 0 – 15 minutes £8.00 £15.00 FREE / 15 – 30 minutes £15.00 £15.00 FREE / 30 – 60 minutes £15.00 £15.00 £2.00 / 1 – 4 Hours £20.00 £20.00 £5.00 / 4 – 12 Hours £30.00 £30.00 £12.00 / 12 – 24 Hours £50.00 £40.00 £25.00 / Per additional 24 hours (or part thereof) £50.00 £40.00 £30.00"
+  },
+  "gratuit": {
+    "statut": "free",
+    "ou": "Car Park P4, free for up to 30 minutes for dropping off or picking up",
+    "minutes_gratuites": 30,
+    "navette": null,
+    "source": "extPark",
+    "citation": "you can park for up to 30 mins for free in Car Park P4 [...] Car Park P4: 0 – 15 minutes FREE / 15 – 30 minutes FREE / 30 – 60 minutes £2.00"
+  },
+  "parkings": [
+    {
+      "id": "ext-p1",
+      "nom": "Car Park P1",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 15,
+          "prix": 8
+        },
+        {
+          "a": 30,
+          "prix": 15
+        },
+        {
+          "a": 60,
+          "prix": 15
+        },
+        {
+          "a": 240,
+          "prix": 20
+        },
+        {
+          "a": 720,
+          "prix": 30
+        },
+        {
+          "a": 1440,
+          "prix": 50
+        }
+      ],
+      "jour": 50,
+      "source": "extPark",
+      "citation": "Stay Length | Car Park P1 | Car Park P2 | Car Park P4 / 0 – 15 minutes £8.00 £15.00 FREE / 15 – 30 minutes £15.00 £15.00 FREE / 30 – 60 minutes £15.00 £15.00 £2.00 / 1 – 4 Hours £20.00 £20.00 £5.00 / 4 – 12 Hours £30.00 £30.00 £12.00 / 12 – 24 Hours £50.00 £40.00 £25.00 / Per additional 24 hours (or part thereof) £50.00 £40.00 £30.00 / Car Park P1 – £50 per day or part thereof",
+      "note": "drive-up (non-booked) price; online price may be lower"
+    },
+    {
+      "id": "ext-p2",
+      "nom": "Car Park P2",
+      "type": "short",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 15,
+          "prix": 15
+        },
+        {
+          "a": 30,
+          "prix": 15
+        },
+        {
+          "a": 60,
+          "prix": 15
+        },
+        {
+          "a": 240,
+          "prix": 20
+        },
+        {
+          "a": 720,
+          "prix": 30
+        },
+        {
+          "a": 1440,
+          "prix": 40
+        }
+      ],
+      "jour": 40,
+      "source": "extPark",
+      "citation": "Stay Length | Car Park P1 | Car Park P2 | Car Park P4 / 0 – 15 minutes £8.00 £15.00 FREE / 15 – 30 minutes £15.00 £15.00 FREE / 30 – 60 minutes £15.00 £15.00 £2.00 / 1 – 4 Hours £20.00 £20.00 £5.00 / 4 – 12 Hours £30.00 £30.00 £12.00 / 12 – 24 Hours £50.00 £40.00 £25.00 / Per additional 24 hours (or part thereof) £50.00 £40.00 £30.00 / Car Park P2 – £40 per day or part thereof",
+      "note": "drive-up (non-booked) price; online price may be lower"
+    },
+    {
+      "id": "ext-p3",
+      "nom": "Car Park P3",
+      "type": "long",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 1440,
+          "prix": 30
+        },
+        {
+          "a": 2880,
+          "prix": 55
+        },
+        {
+          "a": 4320,
+          "prix": 70
+        },
+        {
+          "a": 5760,
+          "prix": 100
+        },
+        {
+          "a": 7200,
+          "prix": 130
+        }
+      ],
+      "jour": 30,
+      "source": "extPark",
+      "citation": "The following tariffs apply to standard drive-up parking (non-booked) for Car Park 3 only. Stay Length Car Park P3 / 1 Day £30.00 / 2 Days £55.00 / 3 Days £70.00 / 4 Days £100.00 / 5 Days £130.00 / Per additional 24 hours (or part thereof) £30.00",
+      "note": "drive-up (non-booked) price; day-based only; walking access not stated on the page"
+    },
+    {
+      "id": "ext-p4",
+      "nom": "Car Park P4",
+      "type": "long",
+      "acces": "walk",
+      "grille": [
+        {
+          "a": 30,
+          "prix": 0
+        },
+        {
+          "a": 60,
+          "prix": 2
+        },
+        {
+          "a": 240,
+          "prix": 5
+        },
+        {
+          "a": 720,
+          "prix": 12
+        },
+        {
+          "a": 1440,
+          "prix": 25
+        }
+      ],
+      "jour": 30,
+      "source": "extPark",
+      "citation": "Stay Length | Car Park P1 | Car Park P2 | Car Park P4 / 0 – 15 minutes £8.00 £15.00 FREE / 15 – 30 minutes £15.00 £15.00 FREE / 30 – 60 minutes £15.00 £15.00 £2.00 / 1 – 4 Hours £20.00 £20.00 £5.00 / 4 – 12 Hours £30.00 £30.00 £12.00 / 12 – 24 Hours £50.00 £40.00 £25.00 / Per additional 24 hours (or part thereof) £50.00 £40.00 £30.00 / Car Park P4 – £30 per day or part thereof",
+      "note": "drive-up (non-booked) price; first 30 minutes free"
+    }
+  ],
+  "hist": [],
+  "retires": [],
+  "prebook": "Whether you're heading off on holiday or travelling for business, enjoy the peace of mind that comes with pre-booking your official airport parking with us. [...] Book as early as possible to secure the best rates",
+  "notes": "Access mode of car parks (walk/shuttle) is not stated on the page; 'walk' assumed (on-site car parks, no shuttle mentioned). Blue Badge holders: up to 4 hours at the 15-minute rate in P1/P2 after validation. No price history found on official pages. Viewing in P4: £5 for up to 4 hours (special events)."
+}
